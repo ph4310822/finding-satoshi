@@ -1,0 +1,42 @@
+[
+  {
+    "file": "profiles/niels_ferguson/wikipedia_ferguson.json",
+    "url": "https://en.wikipedia.org/api/rest_v1/page/summary/Niels_Ferguson",
+    "status": 200,
+    "bytes": 1957,
+    "sha256": "44984bca4780f2cbcec31a82dbe930b01fd72ce34d2799afc1a4b3a5f85d0722",
+    "fetched_utc": "2026-12-29T12:05:25.742505+00:00"
+  },
+  {
+    "file": "profiles/niels_ferguson/wikidata_ferguson.json",
+    "url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Niels+Ferguson&language=en&format=json",
+    "status": 200,
+    "bytes": 485,
+    "sha256": "bb1fbc8668b36b04328817d75c11b28404fd675860fb1742e76fa85d7ad131af",
+    "fetched_utc": "2026-12-29T12:05:28.670581+00:00"
+  },
+  {
+    "file": "profiles/niels_ferguson/crossref_ferguson.json",
+    "url": "https://api.crossref.org/works?query.author=Niels+Ferguson&rows=40",
+    "status": 200,
+    "bytes": 274614,
+    "sha256": "905044c9ea7585775eb88ddcef771763cd28c04f7229dc1632e1b2ec1fb813de",
+    "fetched_utc": "2026-12-29T12:05:31.239439+00:00"
+  },
+  {
+    "file": "profiles/niels_ferguson/schneier_skein.html",
+    "url": "https://www.schneier.com/academic/skein/",
+    "status": 200,
+    "bytes": 58455,
+    "sha256": "89de17f3fbb589b2055a4996f336ff11d68ba735cea34726a4ec0735250c425d",
+    "fetched_utc": "2026-12-29T12:05:57.576439+00:00"
+  },
+  {
+    "file": "profiles/niels_ferguson/skein_paper_1_1.pdf",
+    "url": "https://www.schneier.com/wp-content/uploads/2016/02/skein1.1.pdf",
+    "status": "ERROR: HTTP Error 404: Not Found",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T12:06:00.829456+00:00"
+  }
+]

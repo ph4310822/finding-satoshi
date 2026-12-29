@@ -31,6 +31,7 @@
 | [profiles/05-daniel-brown-profile.md](profiles/05-daniel-brown-profile.md) | **候选人全景档案 #05：Dr. Daniel R. L. Brown**（SECG `secp256k1` 主编、滑铁卢 Putnam 冠军、2008–2010 IETF 39 次草稿时间线反证与 *Bitcoin Magazine* 公开引文核查） |
 | [profiles/06-andrei-serjantov-profile.md](profiles/06-andrei-serjantov-profile.md) | **候选人全景档案 #06：Dr. Andrei Alekseevich Serjantov**（1979-02 生剑桥匿名/P2P 博士、伦敦 BNP Paribas 信贷量化与 Nym CFO、162 页博士论文英美混拼实测） |
 | [profiles/07-sean-rhea-profile.md](profiles/07-sean-rhea-profile.md) | **候选人全景档案 #07：Dr. Sean Christopher Rhea**（1976–2025 伯克利 P2P/BFT 博士、Meraki `LittleTable`、2009–2010 300 条 GoldenCheetah 提交与 C++/Qt 源码四维降权实证） |
+| [profiles/08-niels-ferguson-profile.md](profiles/08-niels-ferguson-profile.md) | **候选人全景档案 #08：Niels T. Ferguson**（DigiCash / `SHA256d` / BitLocker / `Dual_EC_DRBG`、1993 Cypherpunks 亲发 PGP 邮件实测与 `2008-10-31` Skein SHA-3 四重负荷降权） |
 | [data/phase2_expansion_pool.csv](data/phase2_expansion_pool.csv) / [phase2_shortlist.csv](data/phase2_shortlist.csv) / [tier_s_deep_audit.csv](data/tier_s_deep_audit.csv) | Phase 2 扩容数据池、15 名短名单与 9 名 Tier S 深度核验表 |
 
 ## 执行进度
