@@ -29,6 +29,7 @@
 | [profiles/03-todd-parnell-profile.md](profiles/03-todd-parnell-profile.md) | **候选人全景档案 #03：Todd C. Parnell**（1977 年生 MIT 非 PhD 工程硕本、FC '99 匿名群认证、Apache JIRA `tparnell@vecna.com` 负二项分布原始补丁与 2006 后全网蒸发核查） |
 | [profiles/04-moses-liskov-profile.md](profiles/04-moses-liskov-profile.md) | **候选人全景档案 #04：Dr. Moses D. Liskov**（1975 年生 Harvard/MIT 密码博士、*Amortized E-Cash* 与 BFT 存储重构、2009 离校入职 MITRE 联邦安全顾问与纯理论工程栈张力） |
 | [profiles/05-daniel-brown-profile.md](profiles/05-daniel-brown-profile.md) | **候选人全景档案 #05：Dr. Daniel R. L. Brown**（SECG `secp256k1` 主编、滑铁卢 Putnam 冠军、2008–2010 IETF 39 次草稿时间线反证与 *Bitcoin Magazine* 公开引文核查） |
+| [profiles/06-andrei-serjantov-profile.md](profiles/06-andrei-serjantov-profile.md) | **候选人全景档案 #06：Dr. Andrei Alekseevich Serjantov**（1979-02 生剑桥匿名/P2P 博士、伦敦 BNP Paribas 信贷量化与 Nym CFO、162 页博士论文英美混拼实测） |
 | [data/phase2_expansion_pool.csv](data/phase2_expansion_pool.csv) / [phase2_shortlist.csv](data/phase2_shortlist.csv) / [tier_s_deep_audit.csv](data/tier_s_deep_audit.csv) | Phase 2 扩容数据池、15 名短名单与 9 名 Tier S 深度核验表 |
 
 ## 执行进度

@@ -1,0 +1,34 @@
+[
+  {
+    "file": "profiles/andrei_serjantov/ucam_cl_tr_604.html",
+    "url": "https://www.cl.cam.ac.uk/techreports/UCAM-CL-TR-604.html",
+    "status": 200,
+    "bytes": 7657,
+    "sha256": "e5082a81b032dc982988d8896f80525f359ef00b1a5af8b6bbb28ee4a4c950c3",
+    "fetched_utc": "2026-12-29T11:56:41.299818+00:00"
+  },
+  {
+    "file": "profiles/andrei_serjantov/ucam_cl_tr_604.pdf",
+    "url": "https://www.cl.cam.ac.uk/techreports/UCAM-CL-TR-604.pdf",
+    "status": 200,
+    "bytes": 940548,
+    "sha256": "480134637f991e8785f6a73c61155679582bf45919cd030d0b44204a17de1b42",
+    "fetched_utc": "2026-12-29T11:56:43.497024+00:00"
+  },
+  {
+    "file": "profiles/andrei_serjantov/crossref_serjantov.json",
+    "url": "https://api.crossref.org/works?query.author=Andrei+Serjantov&rows=40",
+    "status": 200,
+    "bytes": 210304,
+    "sha256": "10fcc7577f47e54e81324edbcc938ced74dac5353737819cfb9c34c4278cd2d3",
+    "fetched_utc": "2026-12-29T11:56:47.368339+00:00"
+  },
+  {
+    "file": "profiles/andrei_serjantov/wikidata_serjantov.json",
+    "url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Andrei+Serjantov&language=en&format=json",
+    "status": 200,
+    "bytes": 68,
+    "sha256": "3531b2e26e517dd652bf2e5b38c5168d1ead3f0a53777505ad33850509b1f75b",
+    "fetched_utc": "2026-12-29T11:56:54.408536+00:00"
+  }
+]
