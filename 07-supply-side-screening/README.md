@@ -24,6 +24,7 @@
 | [reports/stage4-dossier-verification.md](reports/stage4-dossier-verification.md) | **Stage 4 最终核验报告**：Top 10 一手档案、Tier S/A 分级与后续扩容方向 |
 | [reports/phase2-blind-spot-expansion-report.md](reports/phase2-blind-spot-expansion-report.md) | **Phase 2 盲区扩容报告**：Cambridge `UCAM-CL-TR`（591 份）、UC Berkeley `1990–2008`（2,695 份）、Putnam `1989–1993` 缺失波峰与工业界 ECC/电子现金专利池（合并总池 **4,960 人**，新增 **5 名 Tier S + 7 名 Tier A** 净新增档案） |
 | [reports/tier-s-deep-forensic-audit.md](reports/tier-s-deep-forensic-audit.md) | **Tier S 9 人深度一手核验报告**：精确出生年、2008–2011 开源代码/RFC/ePrint/会议时间线重叠与硬冲突核查（审后分出 Group 1 Top 3） |
+| [reports/tier-a-10-candidate-forensic-audit.md](reports/tier-a-10-candidate-forensic-audit.md) | **Tier A 10 人一手取证深审报告**：MIT 1998 `MicroMint` Win32 DLL 原件（Burstein 1975）与 `michaeljamesonmoney.com` 98 篇 2009–2010 博文双空格/英联邦拼写实测（Michael J. Wiener），新晋 2 名 Group 1B |
 | [profiles/README.md](profiles/README.md) | **Tier S 9 名候选人全景档案总索引（#01–#09 全部建档完毕）** |
 | [profiles/01-michael-szydlo-profile.md](profiles/01-michael-szydlo-profile.md) | **候选人全景档案 #01：Dr. Michael Gregory Szydlo**（全网社媒 OSINT、同名消歧、履历/专利/发表全集、Windows XP 元数据与一手文风实测） |
 | [profiles/02-bennet-yee-profile.md](profiles/02-bennet-yee-profile.md) | **候选人全景档案 #02：Dr. Bennet S. Yee（余仕斌）**（GitHub/Mastodon/博客 10 年静默窗、微软不可追踪电子现金专利、1997 Haber & Stornetta 直连与 94%–100% 句末双空格实测） |

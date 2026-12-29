@@ -1,0 +1,186 @@
+[
+  {
+    "file": "tier_a/burstein_dspace.html",
+    "url": "https://dspace.mit.edu/handle/1721.1/46203",
+    "status": 200,
+    "bytes": 554643,
+    "sha256": "215626a4ef11deb72000e8d7363924c2fe2ef68d2fb3becb034eccfafcddd6e0",
+    "fetched_utc": "2026-12-29T13:16:17.797816+00:00"
+  },
+  {
+    "file": "tier_a/burstein_eprint.html",
+    "url": "https://eprint.iacr.org/search?q=Jeffrey+Burstein",
+    "status": 200,
+    "bytes": 17475,
+    "sha256": "b2bc5bf9fc7099ba2d3eecc170006e481d44b144d75ade5483fa2d201ee6114e",
+    "fetched_utc": "2026-12-29T13:16:22.822541+00:00"
+  },
+  {
+    "file": "tier_a/wiener_blog.html",
+    "url": "https://www.michaeljamesonmoney.com/",
+    "status": 200,
+    "bytes": 191976,
+    "sha256": "79ad310957ab288c3e580042ed9586ec4bd6345f4d121d7666babb931b21d0bf",
+    "fetched_utc": "2026-12-29T13:16:23.825159+00:00"
+  },
+  {
+    "file": "tier_a/wiener_eprint.html",
+    "url": "https://eprint.iacr.org/search?q=Michael+Wiener",
+    "status": 200,
+    "bytes": 21214,
+    "sha256": "0fea703c2fa43e05d17b9910b13668e772627831699b6ad93ca6f64eedea640a",
+    "fetched_utc": "2026-12-29T13:16:26.138058+00:00"
+  },
+  {
+    "file": "tier_a/wiener_crossref.json",
+    "url": "https://api.crossref.org/works?query.author=Michael+J.+Wiener&rows=25",
+    "status": 200,
+    "bytes": 101874,
+    "sha256": "d5f2678838a6d5a1ac5111dc9334c3988ff37160ebd18e2dadfb365ea3ef4903",
+    "fetched_utc": "2026-12-29T13:16:27.229394+00:00"
+  },
+  {
+    "file": "tier_a/stubblebine_eprint.html",
+    "url": "https://eprint.iacr.org/search?q=Stuart+Stubblebine",
+    "status": 200,
+    "bytes": 17480,
+    "sha256": "ab7e93f00f83433861ffb029aac28b66fe6429973309e59ad7671afc888882f5",
+    "fetched_utc": "2026-12-29T13:16:38.265088+00:00"
+  },
+  {
+    "file": "tier_a/stubblebine_crossref.json",
+    "url": "https://api.crossref.org/works?query.author=Stuart+Stubblebine&rows=30",
+    "status": 200,
+    "bytes": 188003,
+    "sha256": "f767d5dde796452d584d28b8b9d1f3c7c7fe9686a63a05df0976bfa3a91ca335",
+    "fetched_utc": "2026-12-29T13:16:39.361984+00:00"
+  },
+  {
+    "file": "tier_a/deegan_home.html",
+    "url": "https://www.phlegethon.org/~tjd/",
+    "status": "ERROR: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.phlegethon.org'. (_ssl.c:1129)>",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T13:16:47.085775+00:00"
+  },
+  {
+    "file": "tier_a/deegan_xen_commits_2009.json",
+    "url": "https://api.github.com/repos/xen-project/xen/commits?author=Tim+Deegan&since=2008-10-01T00:00:00Z&until=2011-05-01T00:00:00Z&per_page=100",
+    "status": 200,
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "fetched_utc": "2026-12-29T13:16:48.248536+00:00"
+  },
+  {
+    "file": "tier_a/gallant_eprint.html",
+    "url": "https://eprint.iacr.org/search?q=Robert+Gallant",
+    "status": 200,
+    "bytes": 19991,
+    "sha256": "a3e0803c99714a40f71fee86ccc62866f721f07669bb26631e991abecfa5951c",
+    "fetched_utc": "2026-12-29T13:16:49.645395+00:00"
+  },
+  {
+    "file": "tier_a/lambert_eprint.html",
+    "url": "https://eprint.iacr.org/search?q=Robert+Lambert",
+    "status": 200,
+    "bytes": 18813,
+    "sha256": "2be55b6910796e8e9ead858bde142958a61ecf26a7067cb2f39844dc6f0d7e4c",
+    "fetched_utc": "2026-12-29T13:16:50.749067+00:00"
+  },
+  {
+    "file": "tier_a/gallant_crossref.json",
+    "url": "https://api.crossref.org/works?query.author=Robert+Gallant&rows=20",
+    "status": 200,
+    "bytes": 36597,
+    "sha256": "6e2adc293bd120ee4efbe329bf24819b4149f08c34b77eca0a4478e59b6e7d9c",
+    "fetched_utc": "2026-12-29T13:16:51.934455+00:00"
+  },
+  {
+    "file": "tier_a/lambert_crossref.json",
+    "url": "https://api.crossref.org/works?query.author=Robert+J.+Lambert&rows=20",
+    "status": 200,
+    "bytes": 119581,
+    "sha256": "3bedaaac5ca26ec9ddca1fd3eb0069c7351aa5201cf0e92b00c79a85857ccc1f",
+    "fetched_utc": "2026-12-29T13:16:58.088070+00:00"
+  },
+  {
+    "file": "tier_a/bond_cl_home.html",
+    "url": "https://www.cl.cam.ac.uk/~mkb23/",
+    "status": "ERROR: HTTP Error 404: Not Found",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T13:17:11.955076+00:00"
+  },
+  {
+    "file": "tier_a/bond_eprint.html",
+    "url": "https://eprint.iacr.org/search?q=Mike+Bond",
+    "status": 200,
+    "bytes": 19002,
+    "sha256": "b6505cd1a9f77cbbf75fe403a832ddcff8b7c47de7c4f48420e22a9b4d3234ff",
+    "fetched_utc": "2026-12-29T13:17:15.094720+00:00"
+  },
+  {
+    "file": "tier_a/bond_crossref.json",
+    "url": "https://api.crossref.org/works?query.author=Mike+Bond&rows=25",
+    "status": 200,
+    "bytes": 83236,
+    "sha256": "193376c952b9f604afd5ae655c77d34ad44fc50769e152e4134024cd0d1715d1",
+    "fetched_utc": "2026-12-29T13:17:16.164676+00:00"
+  },
+  {
+    "file": "tier_a/hurd_gilith.html",
+    "url": "https://www.gilith.com/",
+    "status": 200,
+    "bytes": 5226,
+    "sha256": "58744f3b30f186e633ee04f3d2e243c5ce404c7ee74e5cde84dc4404793233f9",
+    "fetched_utc": "2026-12-29T13:17:25.348476+00:00"
+  },
+  {
+    "file": "tier_a/hurd_crossref.json",
+    "url": "https://api.crossref.org/works?query.author=Joe+Hurd&rows=30",
+    "status": 200,
+    "bytes": 179445,
+    "sha256": "0289e8ab84de08a4d4d9b01a1992eaf638a650652eb17ac779701e0c690e76a6",
+    "fetched_utc": "2026-12-29T13:17:26.717148+00:00"
+  },
+  {
+    "file": "tier_a/waddle_eprint.html",
+    "url": "https://eprint.iacr.org/search?q=Jason+Waddle",
+    "status": 200,
+    "bytes": 17458,
+    "sha256": "5e388877db975dcbe7da2d6ceba5769237dd22a48c3d92155c72df42be68b339",
+    "fetched_utc": "2026-12-29T13:17:35.476607+00:00"
+  },
+  {
+    "file": "tier_a/waddle_crossref.json",
+    "url": "https://api.crossref.org/works?query.author=Jason+Waddle&rows=20",
+    "status": 200,
+    "bytes": 81427,
+    "sha256": "8831321f41fe1595655cdc2c1b0f0ce22cf564c88da8092f3f35cfd235efefe8",
+    "fetched_utc": "2026-12-29T13:17:36.476338+00:00"
+  },
+  {
+    "file": "tier_a/wei_whopay_tr.html",
+    "url": "https://www2.eecs.berkeley.edu/Pubs/TechRpts/2005/CSD-05-1386.html",
+    "status": "ERROR: HTTP Error 404: Not Found",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T13:17:46.870076+00:00"
+  },
+  {
+    "file": "tier_a/wei_whopay_tr.pdf",
+    "url": "https://www2.eecs.berkeley.edu/Pubs/TechRpts/2005/CSD-05-1386.pdf",
+    "status": 200,
+    "bytes": 361057,
+    "sha256": "60d1fdae4e44dbda3a3293fd3c0f6d88a1c8ef5a4b0ad72bfc8c32bbce001cb8",
+    "fetched_utc": "2026-12-29T13:17:48.564337+00:00"
+  },
+  {
+    "file": "tier_a/wei_crossref.json",
+    "url": "https://api.crossref.org/works?query.author=Kai+Wei&query.title=WhoPay&rows=10",
+    "status": 200,
+    "bytes": 4999,
+    "sha256": "43bd6f3c99c86de67070e34a1104c410536d7f2fae8277ab5175cd364841156f",
+    "fetched_utc": "2026-12-29T13:17:53.215742+00:00"
+  }
+]
