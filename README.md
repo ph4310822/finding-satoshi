@@ -22,6 +22,7 @@ satoshi/
 建议从这里开始阅读，包含基准画像、打分表、长名单以及综合研究主报告：
 
 - `satoshi-profile.md` — 中本聪基准画像（书写指纹、沟通人格、代码风格）
+- `satoshi-confidence-synthesis-and-pool-estimation.md` — 全项目高把握信息综合、目标人群规模费米估算算法与「主动风格伪装」再审视
 - `satoshi-fingerprint-comparison.md` — 代码指纹 × 文字指纹 × 密码朋克参与度三轴对照
 - `profile-vs-candidates.md` — 画像与候选名单逐轴比对
 - `candidate-scorecard.md` — 候选人量化评分卡
