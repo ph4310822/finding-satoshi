@@ -93,4 +93,5 @@ satoshi/
 - `README.md` — 外部文章与参考资料总索引
 - `karenz-crypto-stories-04-satoshi-opsec.md` — 《加密故事会④｜中本聪，互联网反侦查大师？》（KarenZ / Foresight News, X Article）
 - `karenz-crypto-stories-03-satoshi-wallet-mystery.md` — 《加密故事会③｜中本聪的钱包之谜：百万枚比特币，真是他的？》
+- `zigher-finding-satoshi-code-summary.md` — Zigher Research《Finding Satoshi》（Edition 20）全站与 `#code` 模块工作总结
 - `references/` — 《加密故事会④》引用的参考资料归档（Conor Grogan PDF ID 破解、Bitslog 2014、BitcoinTalk WHOIS 与最后发帖、AnonymousSpeech 2008 存档、Business Insider 2014、The Chain Bulletin 2020、Bitcoin Institute 2026 IP 分析、Martti Malmi 邮件关键摘录、Guvnir / Gavin Andresen `alert key` 邮件等）
