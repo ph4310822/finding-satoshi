@@ -1,0 +1,32 @@
+# Oxford ORA 1990–2008 Continuation: Computer/Security/Distributed/Networking/Software Doctoral Records
+
+## Strict Criteria and Deduplication
+
+This round uses only official Oxford ORA object pages; the pages directly provide `citation_author`, full `citation_title`, `citation_date`, and in citation/APA/MLA or Bibliographic Details provide `PhD thesis`, `Type of award: DPhil`, and `Level of award: Doctoral`. Years are restricted to 1990–2008 (inclusive). Existing Oxford files in the workspace, `bitcoin-prehistory-findings/current-findings-and-conclusions.md`, and related summaries have been read and full-text searched, and deduplicated by author/title/year/UUID; the main file is not modified.
+
+## New Additions in This Round (5 Entries)
+
+| Year | ORA Author Field | Full Title | Four-Field Evidence (Official ORA Object Page) | Field and Deduplication Result |
+|---:|---|---|---|---|
+| 2004 | Drape, S | *Obfuscation of Abstract Data−Types* | [ORA Object Page](https://ora.ox.ac.uk/objects/uuid:fa574ce9-4ed2-41f5-86d8-78113828b9ab): `citation_author=Drape, S`; `citation_title=Obfuscation of Abstract Data−Types`; `citation_date=2004`; citation/APA/MLA=`PhD thesis`, `Type of award=DPhil`, `Level of award=Doctoral` | Data-type obfuscation, directly in the computer security/software domain. Full-text deduplication found no matching author, title, or UUID; newly added. |
+| 2005 | Nakrani, S | *Biomimetic and autonomic server ensemble orchestration* | [ORA Object Page](https://ora.ox.ac.uk/objects/uuid:289d186f-c426-42a8-812e-51d7b856d5e5): `citation_author=Nakrani, S`; `citation_title=Biomimetic and autonomic server ensemble orchestration`; `citation_date=2005`; citation/APA/MLA=`PhD thesis`, `Type of award=DPhil`, `Level of award=Doctoral` | Server ensemble orchestration, distributed/autonomic systems. Older workspace files only listed this entry as pending verification (due to unconfirmed degree fields) without formal inclusion; newly added in this round after completing the ORA doctoral fields. |
+| 2007 | de Hoog, J | *Machine Learning Techniques Applied to Multi−Agent Cooperation* | [ORA Object Page](https://ora.ox.ac.uk/objects/uuid:5095a7a8-992e-4f4b-819b-845fddb5960d): `citation_author=de Hoog, J`; `citation_title=Machine Learning Techniques Applied to Multi−Agent Cooperation`; `citation_date=2007`; citation/APA/MLA=`PhD thesis`, `Type of award=DPhil`, `Level of award=Doctoral` | Multi-agent cooperation, adjacent to computer science/distributed agents. Full-text search found no matching title, author, or UUID; newly added. |
+| 2007 | Barany, V | *Automatic Presentations of Infinite Structures* | [ORA Object Page](https://ora.ox.ac.uk/objects/uuid:389dd272-035c-46a8-927b-3481823bbd11): `citation_author=Barany, V`; `citation_title=Automatic Presentations of Infinite Structures`; `citation_date=2007`; citation/APA/MLA=`PhD thesis`, `Type of award=DPhil`, `Level of award=Doctoral` | Automatic presentations of structures, theoretical computer science/formal systems; falls under broad computer science, though not a monograph specifically on security or networking. Full-text deduplication found no matching record; newly added. |
+| 2004 | Dolbear, C; Catherine Dolbear | *Personalised information filtering using event causality* | [ORA Object Page](https://ora.ox.ac.uk/objects/uuid:31e94de4-5dda-4312-968b-d0ef34dea8e2): page contains two `citation_author` tags (`Dolbear, C`, `Dolbear, Catherine`); `citation_title=Personalised information filtering using event causality`; `citation_date=2004`; citation/APA/MLA=`PhD thesis`, `Type of award=DPhil`, `Level of award=Doctoral` | Personalised information filtering, software/information retrieval in computer science; not a monograph specifically on security or distributed systems. Full-text search found no matching title, author, or UUID; newly added. |
+
+## Verified but Excluded from New Additions
+
+- **Cornelius Namiluko**, *Trusted Infrastructure for the Campus Grid* (2008) and **P. Ng**, *Link-directionalities in carrier sense wireless networks* (2008) were already recorded in the workspace main file/`oxford-ora-new-round.md` and excluded as duplicates.
+- **D. Faitelson**, *Program synthesis from domain specific object models* (2008), **Adetoye, A**, *Design and Implementation of a Network Intrusion Detection and Active−Response System* (2003), and **Ian Stokes-Rees** (2006) already appeared in previous Oxford rounds or the main file and were excluded as duplicates.
+- **Y. Lau**, *Towards a unified methodology for the design and development of distributed control system software* (1991) is a topical candidate, but the ORA page only provides initials and the workspace already has a pending-verification note for it; this round did not redundantly promote it.
+- **Human−centred computer security** (Roscoe, A; 2006), **Securing web services for deployment in health grids** (Power et al.; 2006), and **Computationally-intensive econometrics using a distributed matrix-programming language** (Doornik et al.; 2002) can be found via ORA search, but their current object pages do not directly display the complete `PhD thesis`/DPhil/Doctoral field combination and are excluded under the strict threshold.
+
+## Conclusions and Coverage Gaps
+
+Under strict criteria, this round adds **5 entries**, so it is not an empty result: Drape (2004), Nakrani (2005), de Hoog (2007), Barany (2007), and Dolbear (2004). Among them, the most directly security/systems-relevant are Drape (data-type obfuscation) and Nakrani (server ensemble orchestration); de Hoog, Barany, and Dolbear are adjacent records under broad computer science. All newly added entries retain their official ORA object pages as direct four-field verification URLs and have been full-text deduplicated against the workspace; the main file was not modified.
+
+Remaining search gaps: ORA's `citation_author` only provides initials for most historical objects (this file faithfully retains the official fields and does not pass off external name expansions as ORA fields); nor does this round claim to have enumerated all Oxford doctoral records from 1990–2008. Search hits lacking direct doctoral fields continue to be treated as excluded/pending verification rather than counted as new additions.
+
+## Final Status
+
+**New additions: 5 entries. Gaps: full enumeration not completed, though this round is not without new additions.** Main file not modified.

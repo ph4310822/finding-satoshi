@@ -1,18 +1,22 @@
 # Satoshi 研究工作区目录导航
 
-本目录按研究脉络与资料类型整理为六大模块，所有原始文件均已无损归类，未删除任何历史记录。
+**Language**: 中文 | [English](README.en.md)
+
+本目录按研究脉络与资料类型整理为六大模块，所有原始文件均已无损归类，未删除任何历史记录。英文全套译文镜像位于 [en/](en/)（英文导航见 [README.en.md](README.en.md)）。
 
 ## 目录总览
 
 ```text
 satoshi/
-├── README.md                          # 本索引文件
+├── README.md                          # 本索引文件（中文）
+├── README.en.md                       # 英文导航索引（English）
 ├── 01-profile-and-synthesis/          # 核心画像、候选总表与阶段性结论
 ├── 02-p2p-candidates/                 # 2008 年前 P2P 项目与开发者逐项复核
 ├── 03-phd-directory-audits/           # 1990–2008 欧美高校博士论文库审计与原始快照
 ├── 04-pre2008-oss-and-stylometry/     # 2008 年前开源协作假设、代码盲筛与文体指纹报告
 ├── 05-experiments-and-data/           # 实验脚本、原始邮件语料与开源源码样本
-└── 06-external-references/            # 外部文章与一手参考资料全文归档
+├── 06-external-references/            # 外部文章与一手参考资料全文归档
+└── en/                                # 全仓库中文文档的完整英文镜像译文（194 份）
 ```
 
 ---
