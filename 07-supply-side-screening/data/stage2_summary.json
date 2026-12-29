@@ -1,0 +1,1827 @@
+{
+  "total_input": 4864,
+  "tier_counts": {
+    "TIER_1_MULTI_CHANNEL_VANISHING": 137,
+    "TIER_2A_MIT_ENG_MASTERS_BLINDSPOT": 45,
+    "TIER_2B_INTERDISCIPLINARY_VANISHING": 262,
+    "TIER_3_BROAD_RESERVE": 4237,
+    "CONTROL_ACADEMIC_OR_PUBLIC": 177,
+    "EXCLUDED_REGION": 4,
+    "EXCLUDED_AGE_OR_SENIOR": 2
+  },
+  "net_new_by_tier": {
+    "TIER_1_MULTI_CHANNEL_VANISHING": 92,
+    "TIER_2A_MIT_ENG_MASTERS_BLINDSPOT": 45,
+    "TIER_2B_INTERDISCIPLINARY_VANISHING": 261,
+    "TIER_3_BROAD_RESERVE": 3796,
+    "CONTROL_ACADEMIC_OR_PUBLIC": 156,
+    "EXCLUDED_REGION": 4,
+    "EXCLUDED_AGE_OR_SENIOR": 2
+  },
+  "age_counts": {
+    "VERIFIED_IN_WINDOW": 32,
+    "PUTNAM_IN_WINDOW": 446,
+    "PROXY_IN_WINDOW": 4372,
+    "BORDERLINE_AGE": 8,
+    "UNKNOWN_AGE": 4,
+    "EXCLUDED_AGE": 2
+  },
+  "region_counts": {
+    "VERIFIED_WEST": 996,
+    "UNKNOWN_REGION": 3864,
+    "EXCLUDED_REGION_EAST_AU": 4
+  },
+  "exposure_counts": {
+    "VANISHING_ENG_DEGREE": 50,
+    "LOW_EXPOSURE": 1134,
+    "VANISHING_SPARSE_PRE2008": 3391,
+    "MODERATE_EXPOSURE": 111,
+    "CONTROL_KNOWN_FIGURE": 95,
+    "PROLIFIC_ACADEMIC": 83
+  },
+  "tier1_top25": [
+    {
+      "name": "Moses Liskov",
+      "score": 138.0,
+      "in_repo": false,
+      "channels": [
+        "CH1_Citation",
+        "CH2_CryptoVenue",
+        "CH3_MIT_Thesis"
+      ],
+      "domains": [
+        "crypto",
+        "monetary",
+        "probability",
+        "systems_p2p"
+      ],
+      "years": [
+        2001,
+        2007
+      ],
+      "birth": 1975,
+      "inst": [
+        "Massachusetts Institute of Technology"
+      ],
+      "degrees": [
+        "S.M."
+      ],
+      "works": 4,
+      "sample_title": "Amortized E-cash"
+    },
+    {
+      "name": "Zulfikar Amin Ramzan",
+      "score": 127.0,
+      "in_repo": false,
+      "channels": [
+        "CH1_Citation",
+        "CH2_CryptoVenue",
+        "CH3_MIT_Thesis"
+      ],
+      "domains": [
+        "crypto",
+        "monetary",
+        "systems_p2p"
+      ],
+      "years": [
+        1999,
+        2006
+      ],
+      "birth": 1975,
+      "inst": [
+        "Massachusetts Institute of Technology"
+      ],
+      "degrees": [
+        "S.M."
+      ],
+      "works": 5,
+      "sample_title": "Group blind digital signatures : theory and applications"
+    },
+    {
+      "name": "David Y. Jao",
+      "score": 93.0,
+      "in_repo": false,
+      "channels": [
+        "CH2_CryptoVenue",
+        "CH3_Putnam",
+        "CH5_arXiv"
+      ],
+      "domains": [
+        "crypto",
+        "probability"
+      ],
+      "years": [
+        1995,
+        2004
+      ],
+      "birth": "1975-1978",
+      "inst": [
+        "Massachusetts Institute of Technology"
+      ],
+      "degrees": [],
+      "works": 4,
+      "sample_title": "Putnam 1995 — Putnam Honorable Mention (Massachusetts Institute of Technology)"
+    },
+    {
+      "name": "Dilsun Kaynar",
+      "score": 91.0,
+      "in_repo": false,
+      "channels": [
+        "CH1_Citation",
+        "CH2_CryptoVenue"
+      ],
+      "domains": [
+        "crypto",
+        "monetary",
+        "probability",
+        "systems_p2p"
+      ],
+      "years": [
+        2005,
+        2008
+      ],
+      "birth": null,
+      "inst": [],
+      "degrees": [],
+      "works": 4,
+      "sample_title": "Using Probabilistic I/O Automata to Analyze an Oblivious Transfer Protocol"
+    },
+    {
+      "name": "Ling Cheung",
+      "score": 91.0,
+      "in_repo": false,
+      "channels": [
+        "CH1_Citation",
+        "CH2_CryptoVenue"
+      ],
+      "domains": [
+        "crypto",
+        "monetary",
+        "probability",
+        "systems_p2p"
+      ],
+      "years": [
+        2005,
+        2008
+      ],
+      "birth": null,
+      "inst": [],
+      "degrees": [],
+      "works": 4,
+      "sample_title": "Using Probabilistic I/O Automata to Analyze an Oblivious Transfer Protocol"
+    },
+    {
+      "name": "Olivier Pereira",
+      "score": 91.0,
+      "in_repo": false,
+      "channels": [
+        "CH1_Citation",
+        "CH2_CryptoVenue"
+      ],
+      "domains": [
+        "crypto",
+        "monetary",
+        "probability",
+        "systems_p2p"
+      ],
+      "years": [
+        2005,
+        2008
+      ],
+      "birth": null,
+      "inst": [],
+      "degrees": [],
+      "works": 5,
+      "sample_title": "Using Probabilistic I/O Automata to Analyze an Oblivious Transfer Protocol"
+    },
+    {
+      "name": "Bogdan Carbunar",
+      "score": 80.0,
+      "in_repo": false,
+      "channels": [
+        "CH1_Citation",
+        "CH2_CryptoVenue"
+      ],
+      "domains": [
+        "crypto",
+        "monetary",
+        "systems_p2p"
+      ],
+      "years": [
+        2007,
+        2007
+      ],
+      "birth": null,
+      "inst": [],
+      "degrees": [],
+      "works": 3,
+      "sample_title": "Verifiable Credit Based Transfers In Wireless Ad Hoc Networks"
+    },
+    {
+      "name": "Hoeteck Wee",
+      "score": 80.0,
+      "in_repo": false,
+      "channels": [
+        "CH2_CryptoVenue",
+        "CH3_Putnam"
+      ],
+      "domains": [
+        "crypto",
+        "probability"
+      ],
+      "years": [
+        1998,
+        2005
+      ],
+      "birth": "1978-1981",
+      "inst": [
+        "Massachusetts Institute of Technology"
+      ],
+      "degrees": [],
+      "works": 5,
+      "sample_title": "Putnam 1998 — Putnam Honorable Mention (Massachusetts Institute of Technology)"
+    },
+    {
+      "name": "Venu Vasudevan",
+      "score": 80.0,
+      "in_repo": false,
+      "channels": [
+        "CH1_Citation",
+        "CH2_CryptoVenue"
+      ],
+      "domains": [
+        "crypto",
+        "monetary",
+        "systems_p2p"
+      ],
+      "years": [
+        2007,
+        2007
+      ],
+      "birth": null,
+      "inst": [],
+      "degrees": [],
+      "works": 2,
+      "sample_title": "Verifiable Credit Based Transfers In Wireless Ad Hoc Networks"
+    },
+    {
+      "name": "Yacov Yacobi",
+      "score": 80.0,
+      "in_repo": false,
+      "channels": [
+        "CH1_Citation",
+        "CH2_CryptoVenue"
+      ],
+      "domains": [
+        "crypto",
+        "monetary",
+        "systems_p2p"
+      ],
+      "years": [
+        1999,
+        2002
+      ],
+      "birth": null,
+      "inst": [],
+      "degrees": [],
+      "works": 3,
+      "sample_title": "Risk Management For E-Cash Systems With Partial Real-Time Audit"
+    },
+    {
+      "name": "David Turner",
+      "score": 79.0,
+      "in_repo": true,
+      "channels": [
+        "CH1_Citation",
+        "CH2_CryptoVenue",
+        "CH3_11Univ_PhD"
+      ],
+      "domains": [
+        "crypto",
+        "monetary"
+      ],
+      "years": [
+        2005,
+        2008
+      ],
+      "birth": null,
+      "inst": [
+        "Cambridge"
+      ],
+      "degrees": [],
+      "works": 3,
+      "sample_title": "Generic On-Line/Off-Line Threshold Signatures"
+    },
+    {
+      "name": "Eric M. Smith",
+      "score": 78.0,
+      "in_repo": false,
+      "channels": [
+        "CH3_Putnam",
+        "CH5_arXiv"
+      ],
+      "domains": [
+        "monetary",
+        "probability"
+      ],
+      "years": [
+        1994,
+        2002
+      ],
+      "birth": "1972-1977",
+      "inst": [
+        "University Of Nebraska, Lincoln"
+      ],
+      "degrees": [],
+      "works": 2,
+      "sample_title": "Putnam 1994 — Putnam Honorable Mention Team (University Of Nebraska, Lincoln)"
+    },
+    {
+      "name": "Victor Marius Costan",
+      "score": 78.0,
+      "in_repo": false,
+      "channels": [
+        "CH1_Citation",
+        "CH3_MIT_Thesis"
+      ],
+      "domains": [
+        "crypto"
+      ],
+      "years": [
+        2008,
+        2008
+      ],
+      "birth": null,
+      "inst": [
+        "Massachusetts Institute of Technology"
+      ],
+      "degrees": [
+        "M.Eng."
+      ],
+      "works": 2,
+      "sample_title": "The Trusted Execution Module: Commodity General-Purpose Trusted Computing"
+    },
+    {
+      "name": "Petros Maniatis",
+      "score": 77.0,
+      "in_repo": true,
+      "channels": [
+        "CH1_Citation",
+        "CH3_11Univ_PhD",
+        "CH5_arXiv"
+      ],
+      "domains": [
+        "crypto",
+        "systems_p2p"
+      ],
+      "years": [
+        2001,
+        2007
+      ],
+      "birth": null,
+      "inst": [
+        "Stanford"
+      ],
+      "degrees": [],
+      "works": 7,
+      "sample_title": "Enabling the Long-Term Archival of Signed Documents through Time Stamping"
+    },
+    {
+      "name": "Sean W. Smith",
+      "score": 77.0,
+      "in_repo": true,
+      "channels": [
+        "CH1_Citation",
+        "CH2_CryptoVenue",
+        "CH3_11Univ_PhD"
+      ],
+      "domains": [
+        "crypto",
+        "systems_p2p"
+      ],
+      "years": [
+        1993,
+        2007
+      ],
+      "birth": null,
+      "inst": [
+        "Stanford 相关馆藏/博士论文"
+      ],
+      "degrees": [],
+      "works": 4,
+      "sample_title": "Stanford 相关馆藏/博士论文 PhD (1993): Secure Distributed Time for Secure Distributed Protocols；密码学、安全分"
+    },
+    {
+      "name": "Tyler Moore",
+      "score": 77.0,
+      "in_repo": true,
+      "channels": [
+        "CH1_Citation",
+        "CH2_CryptoVenue",
+        "CH3_11Univ_PhD"
+      ],
+      "domains": [
+        "crypto",
+        "systems_p2p"
+      ],
+      "years": [
+        2007,
+        2008
+      ],
+      "birth": null,
+      "inst": [
+        "Cambridge"
+      ],
+      "degrees": [],
+      "works": 3,
+      "sample_title": "Secure Path-Key Revocation For Symmetric Key Pre-distribution Schemes In Sensor Networks"
+    },
+    {
+      "name": "Eric H. Kuo",
+      "score": 76.0,
+      "in_repo": false,
+      "channels": [
+        "CH2_CryptoVenue",
+        "CH3_Putnam"
+      ],
+      "domains": [
+        "crypto",
+        "probability"
+      ],
+      "years": [
+        1995,
+        2008
+      ],
+      "birth": "1976-1978",
+      "inst": [
+        "Massachusetts Institute of Technology"
+      ],
+      "degrees": [],
+      "works": 6,
+      "sample_title": "Putnam 1995 — Putnam Honorable Mention (Massachusetts Institute of Technology)"
+    },
+    {
+      "name": "Joe Kilian",
+      "score": 76.0,
+      "in_repo": false,
+      "channels": [
+        "CH2_CryptoVenue",
+        "CH3_MIT_Thesis"
+      ],
+      "domains": [
+        "crypto",
+        "monetary",
+        "systems_p2p"
+      ],
+      "years": [
+        1989,
+        2001
+      ],
+      "birth": null,
+      "inst": [
+        "Massachusetts Institute of Technology"
+      ],
+      "degrees": [
+        "Ph.D."
+      ],
+      "works": 4,
+      "sample_title": "Uses of randomness in algorithms and protocols"
+    },
+    {
+      "name": "Nikos Triandopoulos",
+      "score": 76.0,
+      "in_repo": false,
+      "channels": [
+        "CH1_Citation",
+        "CH2_CryptoVenue"
+      ],
+      "domains": [
+        "crypto",
+        "monetary",
+        "systems_p2p"
+      ],
+      "years": [
+        2003,
+        2008
+      ],
+      "birth": null,
+      "inst": [],
+      "degrees": [],
+      "works": 3,
+      "sample_title": "Authenticated Data Structures For Graph And Geometric Searching"
+    },
+    {
+      "name": "Radu Sion",
+      "score": 76.0,
+      "in_repo": false,
+      "channels": [
+        "CH1_Citation",
+        "CH2_CryptoVenue"
+      ],
+      "domains": [
+        "crypto",
+        "monetary",
+        "systems_p2p"
+      ],
+      "years": [
+        2007,
+        2008
+      ],
+      "birth": null,
+      "inst": [],
+      "degrees": [],
+      "works": 3,
+      "sample_title": "Conditional E-Cash"
+    },
+    {
+      "name": "Bryan Ford",
+      "score": 75.0,
+      "in_repo": false,
+      "channels": [
+        "CH3_MIT_Thesis",
+        "CH5_arXiv"
+      ],
+      "domains": [
+        "crypto",
+        "systems_p2p"
+      ],
+      "years": [
+        2006,
+        2008
+      ],
+      "birth": 1973,
+      "inst": [
+        "Massachusetts Institute of Technology"
+      ],
+      "degrees": [
+        "Ph.D."
+      ],
+      "works": 3,
+      "sample_title": "Peer-to-Peer Communication Across Network Address Translators"
+    },
+    {
+      "name": "Vinod Vaikuntanathan",
+      "score": 73.0,
+      "in_repo": false,
+      "channels": [
+        "CH2_CryptoVenue",
+        "CH3_MIT_Thesis"
+      ],
+      "domains": [
+        "crypto",
+        "systems_p2p"
+      ],
+      "years": [
+        2005,
+        2007
+      ],
+      "birth": null,
+      "inst": [
+        "Massachusetts Institute of Technology"
+      ],
+      "degrees": [
+        "S.M."
+      ],
+      "works": 3,
+      "sample_title": "Distributed computing with imperfect randomness"
+    },
+    {
+      "name": "Ramarathnam Venkatesan",
+      "score": 72.0,
+      "in_repo": false,
+      "channels": [
+        "CH1_Citation",
+        "CH2_CryptoVenue",
+        "CH5_arXiv"
+      ],
+      "domains": [
+        "crypto",
+        "systems_p2p"
+      ],
+      "years": [
+        1998,
+        2008
+      ],
+      "birth": null,
+      "inst": [],
+      "degrees": [],
+      "works": 7,
+      "sample_title": "New Constructions For Secure Hash Functions"
+    },
+    {
+      "name": "Shishir Nagaraja",
+      "score": 72.0,
+      "in_repo": true,
+      "channels": [
+        "CH2_CryptoVenue",
+        "CH3_11Univ_PhD",
+        "CH5_arXiv"
+      ],
+      "domains": [
+        "crypto",
+        "probability",
+        "systems_p2p"
+      ],
+      "years": [
+        2006,
+        2008
+      ],
+      "birth": null,
+      "inst": [
+        "Cambridge"
+      ],
+      "degrees": [],
+      "works": 4,
+      "sample_title": "The topology of covert conflict"
+    },
+    {
+      "name": "Mary Louise Gray Baker",
+      "score": 71.0,
+      "in_repo": true,
+      "channels": [
+        "CH1_Citation",
+        "CH3_11Univ_PhD",
+        "CH5_arXiv"
+      ],
+      "domains": [
+        "crypto",
+        "systems_p2p"
+      ],
+      "years": [
+        1994,
+        2005
+      ],
+      "birth": null,
+      "inst": [],
+      "degrees": [],
+      "works": 6,
+      "sample_title": "11-Univ PhD (1994): Fast Crash Recovery in Distributed File Systems；分布式文件系统、恢复"
+    },
+    {
+      "name": "Nicolas Christin",
+      "score": 71.0,
+      "in_repo": false,
+      "channels": [
+        "CH2_CryptoVenue",
+        "CH5_arXiv"
+      ],
+      "domains": [
+        "crypto",
+        "monetary",
+        "probability",
+        "systems_p2p"
+      ],
+      "years": [
+        2004,
+        2008
+      ],
+      "birth": null,
+      "inst": [],
+      "degrees": [],
+      "works": 2,
+      "sample_title": "Near Rationality and Competitive Equilibria in Networked Systems"
+    },
+    {
+      "name": "Sattam S. Al-Riyami",
+      "score": 71.0,
+      "in_repo": false,
+      "channels": [
+        "CH1_Citation",
+        "CH2_CryptoVenue"
+      ],
+      "domains": [
+        "crypto",
+        "systems_p2p"
+      ],
+      "years": [
+        2002,
+        2003
+      ],
+      "birth": null,
+      "inst": [],
+      "degrees": [],
+      "works": 3,
+      "sample_title": "Renewing Cryptographic Timestamps"
+    },
+    {
+      "name": "Shin'ichiro Matsuo",
+      "score": 71.0,
+      "in_repo": false,
+      "channels": [
+        "CH1_Citation",
+        "CH2_CryptoVenue"
+      ],
+      "domains": [
+        "crypto",
+        "systems_p2p"
+      ],
+      "years": [
+        2003,
+        2005
+      ],
+      "birth": null,
+      "inst": [],
+      "degrees": [],
+      "works": 2,
+      "sample_title": "Divisible Voting Scheme"
+    },
+    {
+      "name": "Stuart G Stubblebine",
+      "score": 71.0,
+      "in_repo": false,
+      "channels": [
+        "CH1_Citation",
+        "CH2_CryptoVenue"
+      ],
+      "domains": [
+        "crypto",
+        "systems_p2p"
+      ],
+      "years": [
+        2003,
+        2005
+      ],
+      "birth": null,
+      "inst": [],
+      "degrees": [],
+      "works": 3,
+      "sample_title": "Certifying Data From Multiple Sources [Extended Abstract]"
+    },
+    {
+      "name": "Toshihiko Matsuo",
+      "score": 71.0,
+      "in_repo": false,
+      "channels": [
+        "CH1_Citation",
+        "CH2_CryptoVenue"
+      ],
+      "domains": [
+        "crypto",
+        "systems_p2p"
+      ],
+      "years": [
+        2005,
+        2007
+      ],
+      "birth": null,
+      "inst": [],
+      "degrees": [],
+      "works": 2,
+      "sample_title": "On Universal Composable Security of Time-Stamping Protocols"
+    }
+  ],
+  "tier2a_top25": [
+    {
+      "name": "Josh Cates",
+      "score": 53.0,
+      "in_repo": false,
+      "channels": [
+        "CH3_MIT_Thesis"
+      ],
+      "domains": [
+        "crypto",
+        "systems_p2p"
+      ],
+      "years": [
+        2003,
+        2003
+      ],
+      "birth": 1977,
+      "inst": [
+        "Massachusetts Institute of Technology"
+      ],
+      "degrees": [
+        "M.Eng."
+      ],
+      "works": 1,
+      "sample_title": "Robust and efficient data management for a distributed hash table"
+    },
+    {
+      "name": "Zheng Yang",
+      "score": 53.0,
+      "in_repo": false,
+      "channels": [
+        "CH3_MIT_Thesis"
+      ],
+      "domains": [
+        "crypto",
+        "systems_p2p"
+      ],
+      "years": [
+        1999,
+        1999
+      ],
+      "birth": 1973,
+      "inst": [
+        "Massachusetts Institute of Technology"
+      ],
+      "degrees": [
+        "S.M."
+      ],
+      "works": 1,
+      "sample_title": "Using a Byzantine-fault-tolerant algorithm to provide a secure DNS"
+    },
+    {
+      "name": "Binh D Vo",
+      "score": 43.0,
+      "in_repo": false,
+      "channels": [
+        "CH3_MIT_Thesis"
+      ],
+      "domains": [
+        "crypto",
+        "monetary"
+      ],
+      "years": [
+        2007,
+        2007
+      ],
+      "birth": null,
+      "inst": [
+        "Massachusetts Institute of Technology"
+      ],
+      "degrees": [
+        "M.Eng."
+      ],
+      "works": 1,
+      "sample_title": "A fair payment system with online anonymous transfer"
+    },
+    {
+      "name": "Dion M. Edge",
+      "score": 42.0,
+      "in_repo": false,
+      "channels": [
+        "CH3_MIT_Thesis"
+      ],
+      "domains": [
+        "systems_p2p"
+      ],
+      "years": [
+        2004,
+        2004
+      ],
+      "birth": 1975,
+      "inst": [
+        "Massachusetts Institute of Technology"
+      ],
+      "degrees": [
+        "S.M."
+      ],
+      "works": 1,
+      "sample_title": "Architecture and optimization for a peer-to-peer content management system"
+    },
+    {
+      "name": "Hsias Y. Leung",
+      "score": 42.0,
+      "in_repo": false,
+      "channels": [
+        "CH3_MIT_Thesis"
+      ],
+      "domains": [
+        "crypto"
+      ],
+      "years": [
+        2002,
+        2002
+      ],
+      "birth": 1978,
+      "inst": [
+        "Massachusetts Institute of Technology"
+      ],
+      "degrees": [
+        "M.Eng."
+      ],
+      "works": 1,
+      "sample_title": "Ensuring anonymity and privacy in an online mental health community"
+    },
+    {
+      "name": "James Robertson",
+      "score": 42.0,
+      "in_repo": false,
+      "channels": [
+        "CH3_MIT_Thesis"
+      ],
+      "domains": [
+        "systems_p2p"
+      ],
+      "years": [
+        2003,
+        2003
+      ],
+      "birth": 1977,
+      "inst": [
+        "Massachusetts Institute of Technology"
+      ],
+      "degrees": [
+        "M.Eng."
+      ],
+      "works": 1,
+      "sample_title": "Melody : a distributed music-sharing system"
+    },
+    {
+      "name": "Jeffrey Burstein",
+      "score": 42.0,
+      "in_repo": false,
+      "channels": [
+        "CH3_MIT_Thesis"
+      ],
+      "domains": [
+        "monetary"
+      ],
+      "years": [
+        1998,
+        1998
+      ],
+      "birth": 1975,
+      "inst": [
+        "Massachusetts Institute of Technology"
+      ],
+      "degrees": [
+        "M.Eng."
+      ],
+      "works": 1,
+      "sample_title": "An implementation of MicroMint"
+    },
+    {
+      "name": "May K. Tse",
+      "score": 42.0,
+      "in_repo": false,
+      "channels": [
+        "CH3_MIT_Thesis"
+      ],
+      "domains": [
+        "crypto"
+      ],
+      "years": [
+        2000,
+        2000
+      ],
+      "birth": 1977,
+      "inst": [
+        "Massachusetts Institute of Technology"
+      ],
+      "degrees": [
+        "M.Eng."
+      ],
+      "works": 1,
+      "sample_title": "A security model for authentication on high-end servers using digital signatures"
+    },
+    {
+      "name": "Shih-Yu Wang",
+      "score": 42.0,
+      "in_repo": false,
+      "channels": [
+        "CH3_MIT_Thesis"
+      ],
+      "domains": [
+        "monetary"
+      ],
+      "years": [
+        1999,
+        1999
+      ],
+      "birth": 1976,
+      "inst": [
+        "Massachusetts Institute of Technology"
+      ],
+      "degrees": [
+        "M.Eng.",
+        "S.B."
+      ],
+      "works": 1,
+      "sample_title": "Automating the United States payment system"
+    },
+    {
+      "name": "Stanley Hu",
+      "score": 42.0,
+      "in_repo": false,
+      "channels": [
+        "CH3_MIT_Thesis"
+      ],
+      "domains": [
+        "systems_p2p"
+      ],
+      "years": [
+        2001,
+        2001
+      ],
+      "birth": 1978,
+      "inst": [
+        "Massachusetts Institute of Technology"
+      ],
+      "degrees": [
+        "M.Eng."
+      ],
+      "works": 1,
+      "sample_title": "Fast failure detection in distributed software radio applications"
+    },
+    {
+      "name": "Todd C. Parnell",
+      "score": 42.0,
+      "in_repo": false,
+      "channels": [
+        "CH3_MIT_Thesis"
+      ],
+      "domains": [
+        "crypto"
+      ],
+      "years": [
+        1999,
+        1999
+      ],
+      "birth": 1977,
+      "inst": [
+        "Massachusetts Institute of Technology"
+      ],
+      "degrees": [
+        "M.Eng.",
+        "S.B."
+      ],
+      "works": 2,
+      "sample_title": "Anonymous authentication of membership in dynamic groups"
+    },
+    {
+      "name": "William Robert Schneider",
+      "score": 42.0,
+      "in_repo": false,
+      "channels": [
+        "CH3_MIT_Thesis"
+      ],
+      "domains": [
+        "monetary"
+      ],
+      "years": [
+        1999,
+        1999
+      ],
+      "birth": 1976,
+      "inst": [
+        "Massachusetts Institute of Technology"
+      ],
+      "degrees": [
+        "M.Eng.",
+        "S.B."
+      ],
+      "works": 1,
+      "sample_title": "Enforcing honest bahavior in agent economics"
+    },
+    {
+      "name": "Xavier F. Brucker",
+      "score": 42.0,
+      "in_repo": false,
+      "channels": [
+        "CH3_MIT_Thesis"
+      ],
+      "domains": [
+        "monetary"
+      ],
+      "years": [
+        2002,
+        2002
+      ],
+      "birth": 1976,
+      "inst": [
+        "Massachusetts Institute of Technology"
+      ],
+      "degrees": [
+        "S.M."
+      ],
+      "works": 1,
+      "sample_title": "Primitive-based payment systems for flexible value transfer in the personal router"
+    },
+    {
+      "name": "Jeffrey Steven Cohen",
+      "score": 41.0,
+      "in_repo": false,
+      "channels": [
+        "CH3_MIT_Thesis"
+      ],
+      "domains": [
+        "crypto",
+        "systems_p2p"
+      ],
+      "years": [
+        2007,
+        2007
+      ],
+      "birth": null,
+      "inst": [
+        "Massachusetts Institute of Technology"
+      ],
+      "degrees": [
+        "M.Eng."
+      ],
+      "works": 2,
+      "sample_title": "Information Slicing: Anonymity Using Unreliable Overlays"
+    },
+    {
+      "name": "Reuben Marbell Sterling",
+      "score": 41.0,
+      "in_repo": false,
+      "channels": [
+        "CH3_MIT_Thesis"
+      ],
+      "domains": [
+        "crypto",
+        "systems_p2p"
+      ],
+      "years": [
+        2006,
+        2006
+      ],
+      "birth": null,
+      "inst": [
+        "Massachusetts Institute of Technology"
+      ],
+      "degrees": [
+        "M.Eng."
+      ],
+      "works": 1,
+      "sample_title": "A synchronous communication system for a software-based Byzantine fault tolerant computer"
+    },
+    {
+      "name": "Rob Figueiredo",
+      "score": 41.0,
+      "in_repo": false,
+      "channels": [
+        "CH3_MIT_Thesis"
+      ],
+      "domains": [
+        "crypto",
+        "systems_p2p"
+      ],
+      "years": [
+        2006,
+        2006
+      ],
+      "birth": null,
+      "inst": [
+        "Massachusetts Institute of Technology"
+      ],
+      "degrees": [
+        "M.Eng."
+      ],
+      "works": 1,
+      "sample_title": "Securing group communication in dynamic, disadvantaged networks : implementation of an elliptic"
+    },
+    {
+      "name": "Carl Ashley Ryden",
+      "score": 37.0,
+      "in_repo": false,
+      "channels": [
+        "CH3_MIT_Thesis"
+      ],
+      "domains": [],
+      "years": [
+        2000,
+        2000
+      ],
+      "birth": 1971,
+      "inst": [
+        "Massachusetts Institute of Technology"
+      ],
+      "degrees": [
+        "S.M."
+      ],
+      "works": 1,
+      "sample_title": "Outsourcing in high volume electronics manufacturing"
+    },
+    {
+      "name": "Frank Dabek",
+      "score": 37.0,
+      "in_repo": false,
+      "channels": [
+        "CH3_MIT_Thesis"
+      ],
+      "domains": [],
+      "years": [
+        2001,
+        2001
+      ],
+      "birth": 1977,
+      "inst": [
+        "Massachusetts Institute of Technology"
+      ],
+      "degrees": [
+        "M.Eng."
+      ],
+      "works": 1,
+      "sample_title": "A cooperative file system"
+    },
+    {
+      "name": "Joseph Timothy Foley",
+      "score": 37.0,
+      "in_repo": false,
+      "channels": [
+        "CH3_MIT_Thesis"
+      ],
+      "domains": [],
+      "years": [
+        2007,
+        2007
+      ],
+      "birth": 1976,
+      "inst": [
+        "Massachusetts Institute of Technology"
+      ],
+      "degrees": [
+        "S.M."
+      ],
+      "works": 1,
+      "sample_title": "Security approaches for Radio Frequency Identification systems"
+    },
+    {
+      "name": "Katherine E. King",
+      "score": 37.0,
+      "in_repo": false,
+      "channels": [
+        "CH3_MIT_Thesis"
+      ],
+      "domains": [],
+      "years": [
+        1998,
+        1998
+      ],
+      "birth": 1975,
+      "inst": [
+        "Massachusetts Institute of Technology"
+      ],
+      "degrees": [
+        "M.Eng.",
+        "S.B."
+      ],
+      "works": 1,
+      "sample_title": "A data collection and analysis system for Yenta"
+    },
+    {
+      "name": "Nikolaos Michalakis",
+      "score": 37.0,
+      "in_repo": false,
+      "channels": [
+        "CH3_MIT_Thesis"
+      ],
+      "domains": [],
+      "years": [
+        2003,
+        2003
+      ],
+      "birth": 1978,
+      "inst": [
+        "Massachusetts Institute of Technology"
+      ],
+      "degrees": [
+        "M.Eng."
+      ],
+      "works": 1,
+      "sample_title": "Location-aware access control for pervasive computing environments"
+    },
+    {
+      "name": "Ellis Y Chi",
+      "score": 35.0,
+      "in_repo": false,
+      "channels": [
+        "CH3_MIT_Thesis"
+      ],
+      "domains": [
+        "monetary",
+        "systems_p2p"
+      ],
+      "years": [
+        1997,
+        1997
+      ],
+      "birth": null,
+      "inst": [
+        "Massachusetts Institute of Technology"
+      ],
+      "degrees": [
+        "M.Eng."
+      ],
+      "works": 1,
+      "sample_title": "Clearninghouse--a payment framework for distributed object systems"
+    },
+    {
+      "name": "Anand Bhadouria",
+      "score": 30.0,
+      "in_repo": false,
+      "channels": [
+        "CH3_MIT_Thesis"
+      ],
+      "domains": [
+        "monetary"
+      ],
+      "years": [
+        2007,
+        2007
+      ],
+      "birth": null,
+      "inst": [
+        "Massachusetts Institute of Technology"
+      ],
+      "degrees": [
+        "S.M."
+      ],
+      "works": 1,
+      "sample_title": "Airborne Internet : market & opportunity"
+    },
+    {
+      "name": "Ariel Lauren Rideout",
+      "score": 30.0,
+      "in_repo": false,
+      "channels": [
+        "CH3_MIT_Thesis"
+      ],
+      "domains": [
+        "crypto"
+      ],
+      "years": [
+        2005,
+        2005
+      ],
+      "birth": null,
+      "inst": [
+        "Massachusetts Institute of Technology"
+      ],
+      "degrees": [
+        "M.Eng."
+      ],
+      "works": 1,
+      "sample_title": "An email spam filtering proxy using secure authentication and micro-bonds"
+    },
+    {
+      "name": "Brendan Anthony O'Connell",
+      "score": 30.0,
+      "in_repo": false,
+      "channels": [
+        "CH3_MIT_Thesis"
+      ],
+      "domains": [
+        "systems_p2p"
+      ],
+      "years": [
+        2007,
+        2007
+      ],
+      "birth": null,
+      "inst": [
+        "Massachusetts Institute of Technology"
+      ],
+      "degrees": [
+        "S.M."
+      ],
+      "works": 1,
+      "sample_title": "Achieving fault tolerance via robust partitioning and N-Modular Redundancy"
+    }
+  ],
+  "tier2b_top20": [
+    {
+      "name": "Supriya Krishnamurthy",
+      "score": 53.0,
+      "in_repo": false,
+      "channels": [
+        "CH5_arXiv"
+      ],
+      "domains": [
+        "crypto",
+        "monetary",
+        "probability",
+        "systems_p2p"
+      ],
+      "years": [
+        2002,
+        2007
+      ],
+      "birth": null,
+      "inst": [],
+      "degrees": [],
+      "works": 3,
+      "sample_title": "Statistical theory of the continuous double auction"
+    },
+    {
+      "name": "Andrew Albrecht",
+      "score": 50.0,
+      "in_repo": false,
+      "channels": [
+        "CH1_Citation"
+      ],
+      "domains": [
+        "crypto",
+        "monetary",
+        "systems_p2p"
+      ],
+      "years": [
+        2006,
+        2006
+      ],
+      "birth": null,
+      "inst": [],
+      "degrees": [],
+      "works": 1,
+      "sample_title": "Trust Establishment In Data Sharing: An Incentive Model For Biodiversity Information Systems"
+    },
+    {
+      "name": "Mehmet Dalkilic",
+      "score": 50.0,
+      "in_repo": false,
+      "channels": [
+        "CH1_Citation"
+      ],
+      "domains": [
+        "crypto",
+        "monetary",
+        "systems_p2p"
+      ],
+      "years": [
+        2006,
+        2006
+      ],
+      "birth": null,
+      "inst": [],
+      "degrees": [],
+      "works": 1,
+      "sample_title": "Trust Establishment In Data Sharing: An Incentive Model For Biodiversity Information Systems"
+    },
+    {
+      "name": "Sukamol Srikwan",
+      "score": 50.0,
+      "in_repo": false,
+      "channels": [
+        "CH1_Citation"
+      ],
+      "domains": [
+        "crypto",
+        "monetary",
+        "systems_p2p"
+      ],
+      "years": [
+        2006,
+        2006
+      ],
+      "birth": null,
+      "inst": [],
+      "degrees": [],
+      "works": 1,
+      "sample_title": "Trust Establishment In Data Sharing: An Incentive Model For Biodiversity Information Systems"
+    },
+    {
+      "name": "Miguel Oom Temudo de Castro",
+      "score": 47.0,
+      "in_repo": false,
+      "channels": [
+        "CH3_MIT_Thesis"
+      ],
+      "domains": [
+        "crypto",
+        "systems_p2p"
+      ],
+      "years": [
+        2001,
+        2001
+      ],
+      "birth": 1967,
+      "inst": [
+        "Massachusetts Institute of Technology"
+      ],
+      "degrees": [
+        "Ph.D."
+      ],
+      "works": 1,
+      "sample_title": "Practical Byzantine fault tolerance"
+    },
+    {
+      "name": "Brett Lindsley",
+      "score": 46.0,
+      "in_repo": false,
+      "channels": [
+        "CH1_Citation"
+      ],
+      "domains": [
+        "crypto",
+        "monetary",
+        "systems_p2p"
+      ],
+      "years": [
+        2007,
+        2007
+      ],
+      "birth": null,
+      "inst": [],
+      "degrees": [],
+      "works": 1,
+      "sample_title": "Verifiable Credit Based Transfers In Wireless Ad Hoc Networks"
+    },
+    {
+      "name": "Michael Pearce",
+      "score": 46.0,
+      "in_repo": false,
+      "channels": [
+        "CH1_Citation"
+      ],
+      "domains": [
+        "crypto",
+        "monetary",
+        "systems_p2p"
+      ],
+      "years": [
+        2007,
+        2007
+      ],
+      "birth": null,
+      "inst": [],
+      "degrees": [],
+      "works": 1,
+      "sample_title": "Verifiable Credit Based Transfers In Wireless Ad Hoc Networks"
+    },
+    {
+      "name": "Vwani P. Roychowdhury",
+      "score": 45.0,
+      "in_repo": false,
+      "channels": [
+        "CH5_arXiv"
+      ],
+      "domains": [
+        "crypto",
+        "monetary",
+        "probability",
+        "systems_p2p"
+      ],
+      "years": [
+        2002,
+        2008
+      ],
+      "birth": null,
+      "inst": [],
+      "degrees": [],
+      "works": 8,
+      "sample_title": "A Random Structure for Optimum Cache Size Distributed hash table (DHT) Peer-to-Peer design"
+    },
+    {
+      "name": "Shoumen Palit Austin Datta",
+      "score": 44.0,
+      "in_repo": false,
+      "channels": [
+        "CH3_MIT_Thesis"
+      ],
+      "domains": [
+        "crypto",
+        "monetary",
+        "systems_p2p"
+      ],
+      "years": [
+        2008,
+        2008
+      ],
+      "birth": null,
+      "inst": [
+        "Massachusetts Institute of Technology"
+      ],
+      "degrees": [],
+      "works": 3,
+      "sample_title": "Will Nano-Butlers Work for Micro-Payments? Innovation in Business Services Model may Reduce Cos"
+    },
+    {
+      "name": "Kai Wei；Yih-Farn Chen；Alan J. Smith；Binh Vo",
+      "score": 43.0,
+      "in_repo": true,
+      "channels": [
+        "CH3_11Univ_PhD"
+      ],
+      "domains": [
+        "crypto",
+        "monetary",
+        "systems_p2p"
+      ],
+      "years": [
+        2005,
+        2005
+      ],
+      "birth": null,
+      "inst": [
+        "Berkeley"
+      ],
+      "degrees": [],
+      "works": 1,
+      "sample_title": "Berkeley PhD (2005): WhoPay: a Scalable and Anonymous Payment System for Peer-to-Peer Environme"
+    },
+    {
+      "name": "Anton Bovier",
+      "score": 42.0,
+      "in_repo": false,
+      "channels": [
+        "CH5_arXiv"
+      ],
+      "domains": [
+        "crypto",
+        "monetary",
+        "probability"
+      ],
+      "years": [
+        1999,
+        2007
+      ],
+      "birth": null,
+      "inst": [],
+      "degrees": [],
+      "works": 3,
+      "sample_title": "Sample path large deviations for a class of Markov chains related to disordered mean field mode"
+    },
+    {
+      "name": "David Margrave",
+      "score": 42.0,
+      "in_repo": false,
+      "channels": [
+        "CH2_CryptoVenue"
+      ],
+      "domains": [
+        "crypto",
+        "monetary",
+        "probability"
+      ],
+      "years": [
+        2005,
+        2005
+      ],
+      "birth": null,
+      "inst": [],
+      "degrees": [],
+      "works": 1,
+      "sample_title": "Probabilistic Escrow of Financial Transactions with Cumulative Threshold Disclosure"
+    },
+    {
+      "name": "Dongdai Lin",
+      "score": 42.0,
+      "in_repo": false,
+      "channels": [
+        "CH2_CryptoVenue"
+      ],
+      "domains": [
+        "crypto",
+        "monetary",
+        "systems_p2p"
+      ],
+      "years": [
+        2006,
+        2007
+      ],
+      "birth": null,
+      "inst": [],
+      "degrees": [],
+      "works": 3,
+      "sample_title": "Concurrently Non-Malleable Zero Knowledge in the Authenticated Public-Key Model"
+    },
+    {
+      "name": "Erik Nordlander",
+      "score": 42.0,
+      "in_repo": false,
+      "channels": [
+        "CH2_CryptoVenue"
+      ],
+      "domains": [
+        "crypto",
+        "monetary",
+        "probability"
+      ],
+      "years": [
+        2005,
+        2005
+      ],
+      "birth": null,
+      "inst": [],
+      "degrees": [],
+      "works": 1,
+      "sample_title": "Probabilistic Escrow of Financial Transactions with Cumulative Threshold Disclosure"
+    },
+    {
+      "name": "Experiences Views",
+      "score": 42.0,
+      "in_repo": false,
+      "channels": [
+        "CH2_CryptoVenue"
+      ],
+      "domains": [
+        "crypto",
+        "monetary",
+        "probability"
+      ],
+      "years": [
+        2005,
+        2005
+      ],
+      "birth": null,
+      "inst": [],
+      "degrees": [],
+      "works": 1,
+      "sample_title": "Probabilistic Escrow of Financial Transactions with Cumulative Threshold Disclosure"
+    },
+    {
+      "name": "Felix Brandt",
+      "score": 42.0,
+      "in_repo": false,
+      "channels": [
+        "CH2_CryptoVenue"
+      ],
+      "domains": [
+        "crypto",
+        "monetary",
+        "systems_p2p"
+      ],
+      "years": [
+        2005,
+        2005
+      ],
+      "birth": null,
+      "inst": [],
+      "degrees": [],
+      "works": 1,
+      "sample_title": "Efficient Privacy-Preserving Protocols for Multi-Unit Auctions"
+    },
+    {
+      "name": "Jeffrey I. Schiller",
+      "score": 42.0,
+      "in_repo": false,
+      "channels": [
+        "CH2_CryptoVenue"
+      ],
+      "domains": [
+        "crypto",
+        "monetary",
+        "probability"
+      ],
+      "years": [
+        2005,
+        2005
+      ],
+      "birth": null,
+      "inst": [],
+      "degrees": [],
+      "works": 1,
+      "sample_title": "Probabilistic Escrow of Financial Transactions with Cumulative Threshold Disclosure"
+    },
+    {
+      "name": "Jiang Shaoquan",
+      "score": 42.0,
+      "in_repo": false,
+      "channels": [
+        "CH2_CryptoVenue"
+      ],
+      "domains": [
+        "crypto",
+        "monetary",
+        "systems_p2p"
+      ],
+      "years": [
+        2002,
+        2002
+      ],
+      "birth": null,
+      "inst": [],
+      "degrees": [],
+      "works": 1,
+      "sample_title": "Partial Key Escrow Monitoring Scheme"
+    },
+    {
+      "name": "Jiri Cerny",
+      "score": 42.0,
+      "in_repo": false,
+      "channels": [
+        "CH5_arXiv"
+      ],
+      "domains": [
+        "crypto",
+        "monetary",
+        "probability"
+      ],
+      "years": [
+        2004,
+        2007
+      ],
+      "birth": null,
+      "inst": [],
+      "degrees": [],
+      "works": 2,
+      "sample_title": "The Opinion Game: Stock price evolution from microscopic market modelling"
+    },
+    {
+      "name": "Marius Silaghi",
+      "score": 42.0,
+      "in_repo": false,
+      "channels": [
+        "CH2_CryptoVenue"
+      ],
+      "domains": [
+        "crypto",
+        "monetary",
+        "systems_p2p"
+      ],
+      "years": [
+        2007,
+        2007
+      ],
+      "birth": null,
+      "inst": [],
+      "degrees": [],
+      "works": 1,
+      "sample_title": "Guarantees for Customers of Incentive Anonymizing Networks"
+    }
+  ]
+}

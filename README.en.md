@@ -97,4 +97,18 @@ Preserves internal script relative paths (already in English; large re-downloada
 - [`karenz-crypto-stories-04-satoshi-opsec.md`](en/06-external-references/karenz-crypto-stories-04-satoshi-opsec.md) — *Crypto Storytime ④ | Satoshi Nakamoto, Master of Internet Counter-Surveillance?* (KarenZ / Foresight News, X Article)
 - [`karenz-crypto-stories-03-satoshi-wallet-mystery.md`](en/06-external-references/karenz-crypto-stories-03-satoshi-wallet-mystery.md) — *Crypto Storytime ③ | The Mystery of Satoshi Nakamoto's Wallets: Are the Million Bitcoins Really His?*
 - [`zigher-finding-satoshi-code-summary.md`](en/06-external-references/zigher-finding-satoshi-code-summary.md) — Summary of Zigher Research *Finding Satoshi* (Edition 20) and `#code` module
+- [`zigher-archive-first-pool-methodology-pr0duct-cypher.md`](en/06-external-references/zigher-archive-first-pool-methodology-pr0duct-cypher.md) — Zigher Research's Archive-First candidate pool construction & adversarial falsification methodology (Pr0duct Cypher → Mike Ingle)
 - Primary English references in [`06-external-references/references/`](06-external-references/references/) (`01`–`10`, original English texts) plus translated [`en/06-external-references/references/11-unfetched-references.md`](en/06-external-references/references/11-unfetched-references.md)
+
+---
+
+## 7. [`en/07-supply-side-screening/`](en/07-supply-side-screening/) — Supply-Side Interdisciplinary Screening (Stage 1–4)
+
+Shifts from Archive-First public stylometry to **upstream supply-side capability screening** (pre-2008 cryptography + probability + monetary/payment capability × 1965–1978 birth cohort × Western time zones UTC-8 to UTC+0), targeting **industry-pivot and non-PhD academic vanishing nodes**:
+
+- [`README.md`](en/07-supply-side-screening/README.md) & [`methodology-and-plan.md`](en/07-supply-side-screening/methodology-and-plan.md) — 5-channel supply-side methodology and Stage 1–4 funnel
+- [`reports/stage1-pool-construction-report.md`](en/07-supply-side-screening/reports/stage1-pool-construction-report.md) — Stage 1 pool construction (**4,864 unique persons / 4,356 net-new** across 93 SHA-256 archived primary sources)
+- [`reports/stage2-hard-filter-and-vanishing-nodes.md`](en/07-supply-side-screening/reports/stage2-hard-filter-and-vanishing-nodes.md) — Stage 2 hard-field filtering (**444 priority pool**: 92 net-new multi-channel vanishing nodes + 45 MIT non-PhD engineering blind spots)
+- [`reports/stage3-cross-tagging-and-shortlist.md`](en/07-supply-side-screening/reports/stage3-cross-tagging-and-shortlist.md) — Stage 3 capability/industry cross-tagging, homonym & hard-exclusion cleanup, and Top 10 shortlist
+- [`reports/stage4-dossier-verification.md`](en/07-supply-side-screening/reports/stage4-dossier-verification.md) — Stage 4 primary-source dossier verification (**4 Tier S + 3 Tier A** net-new high-fit retained samples)
+- Reproducible scripts & structured CSVs in [`07-supply-side-screening/scripts/`](07-supply-side-screening/scripts/) and [`07-supply-side-screening/data/`](07-supply-side-screening/data/)

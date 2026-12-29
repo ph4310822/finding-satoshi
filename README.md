@@ -16,6 +16,7 @@ satoshi/
 ├── 04-pre2008-oss-and-stylometry/     # 2008 年前开源协作假设、代码盲筛与文体指纹报告
 ├── 05-experiments-and-data/           # 实验脚本、原始邮件语料与开源源码样本
 ├── 06-external-references/            # 外部文章与一手参考资料全文归档
+├── 07-supply-side-screening/          # 供给侧跨学科初筛方案、脚本、证据与 Stage 1–4 报告
 └── en/                                # 全仓库中文文档的完整英文镜像译文（194 份）
 ```
 
@@ -99,4 +100,15 @@ satoshi/
 - `karenz-crypto-stories-04-satoshi-opsec.md` — 《加密故事会④｜中本聪，互联网反侦查大师？》（KarenZ / Foresight News, X Article）
 - `karenz-crypto-stories-03-satoshi-wallet-mystery.md` — 《加密故事会③｜中本聪的钱包之谜：百万枚比特币，真是他的？》
 - `zigher-finding-satoshi-code-summary.md` — Zigher Research《Finding Satoshi》（Edition 20）全站与 `#code` 模块工作总结
+- `zigher-archive-first-pool-methodology-pr0duct-cypher.md` — Zigher Research 候选池构造与对抗性证伪方法论（Pr0duct Cypher → Mike Ingle 案例）
 - `references/` — 《加密故事会④》引用的参考资料归档（Conor Grogan PDF ID 破解、Bitslog 2014、BitcoinTalk WHOIS 与最后发帖、AnonymousSpeech 2008 存档、Business Insider 2014、The Chain Bulletin 2020、Bitcoin Institute 2026 IP 分析、Martti Malmi 邮件关键摘录、Guvnir / Gavin Andresen `alert key` 邮件等）
+
+---
+
+## 7. `07-supply-side-screening/` — 供给侧跨学科初筛与实证复核
+
+从“密码学 + 概率论 + 货币/支付文献跨学科能力 + 1965–1978 世代 + 欧美时区”出发，执行 Stage 1–4 供给侧建池与复核：
+
+- `README.md` — 模块目录与阶段进度
+- `methodology-and-plan.md` — 五大供给侧渠道与 Stage 1–4 完整方案
+- `scripts/`、`raw/`、`data/`、`reports/` — 可复现脚本、原始 API 证据、结构化名单及阶段报告

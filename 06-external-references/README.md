@@ -9,6 +9,7 @@
 | [karenz-crypto-stories-04-satoshi-opsec.md](karenz-crypto-stories-04-satoshi-opsec.md) | 加密故事会④｜中本聪，互联网反侦查大师？ | KarenZ，Foresight News (`@KarenZh30739159`) | 2026-12-28 | https://x.com/KarenZh30739159/status/2137525764543467536 |
 | [karenz-crypto-stories-03-satoshi-wallet-mystery.md](karenz-crypto-stories-03-satoshi-wallet-mystery.md) | 加密故事会③｜中本聪的钱包之谜：百万枚比特币，真是他的？ | KarenZ，Foresight News | 2026-12-09 | https://foresightnews.pro/article/detail/102241 |
 | [zigher-finding-satoshi-code-summary.md](zigher-finding-satoshi-code-summary.md) | Zigher Research《Finding Satoshi》工作总结（Edition 20，重点：`#code` 源码与构建取证） | Zigher Research（总结归档） | 2026-12-28 | https://satoshi.zigher.xyz/#code |
+| [zigher-archive-first-pool-methodology-pr0duct-cypher.md](zigher-archive-first-pool-methodology-pr0duct-cypher.md) | Zigher Research 候选池构造与对抗性证伪方法论（以 Pr0duct Cypher → Mike Ingle 为例） | Zigher Research / `@zectrillionaire`（方法论整理） | 2026-12-24 | https://x.com/zectrillionaire/status/2136036567458431140 |
 
 ## 《加密故事会④》参考资料全文归档（`references/`）
 

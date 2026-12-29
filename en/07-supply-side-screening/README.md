@@ -1,0 +1,32 @@
+# 07 · Supply-Side Interdisciplinary Screening
+
+> **Language / 语言**: English | [中文](../../07-supply-side-screening/README.md)
+
+This directory documents the **supply-side capability-profile screening methodology**, reproducible collection and stratification scripts, SHA-256 raw primary-source provenance manifest, and Stage 1–4 audit reports.
+
+## Core Idea
+
+Instead of starting from public e-cash/P2P figures or public writing/code stylometry (which suffers from survivorship bias and fails if Satoshi was a closed-source industry engineer, a silent lurker, or practiced active stylistic isolation), this track starts from **upstream supply-side constraints**: individuals who **before 2008** possessed the verifiable interdisciplinary capability to read and integrate **cryptography + probability theory (Feller 1957) + monetary/payment literature**, born roughly **1965–1978**, in **Western time zones (UTC-8 to UTC+0)**—with specific focus on **"academic vanishing nodes"** (researchers who left academia for closed-source industry, or non-PhD `M.Eng.`/`S.M.`/`S.B.` engineering graduates).
+
+## Directory & Deliverables Index
+
+| Path | Description |
+|---|---|
+| [`methodology-and-plan.md`](methodology-and-plan.md) | Full methodology, 5 upstream supply channels, Stage 1–4 funnel, and evidence discipline |
+| [`../../07-supply-side-screening/raw/provenance_manifest.json`](../../07-supply-side-screening/raw/provenance_manifest.json) | Provenance manifest (URL, HTTP status, UTC timestamp, SHA-256) for 93 raw primary-source snapshots (15.22 MB; raw blobs gitignored and reproducible via scripts) |
+| [`../../07-supply-side-screening/scripts/`](../../07-supply-side-screening/scripts/) | Reproducible Stage 1–3 fetch, parse, filter, and shortlist scripts |
+| [`../../07-supply-side-screening/data/stage1_pool.csv`](../../07-supply-side-screening/data/stage1_pool.csv) / [`stage1_summary.json`](../../07-supply-side-screening/data/stage1_summary.json) | Stage 1 supply-side pool (**4,864 unique persons**, including **4,356 net-new** relative to prior repo audits) |
+| [`../../07-supply-side-screening/data/stage2_filtered.csv`](../../07-supply-side-screening/data/stage2_filtered.csv) / [`stage2_summary.json`](../../07-supply-side-screening/data/stage2_summary.json) | Stage 2 stratified pool (**444 priority candidates**: **92 net-new multi-channel vanishing nodes** + **45 MIT non-PhD engineering blind spots** + **261 three-domain/citation nodes**) |
+| [`../../07-supply-side-screening/data/stage3_shortlist.csv`](../../07-supply-side-screening/data/stage3_shortlist.csv) / [`stage3_shortlist.json`](../../07-supply-side-screening/data/stage3_shortlist.json) | Stage 3 cross-tagged shortlist (34 evaluated net-new candidates → Top 10 advancing to Stage 4) |
+| [`reports/stage1-pool-construction-report.md`](reports/stage1-pool-construction-report.md) | **Stage 1 Report**: Multi-channel collection scale, pairwise overlap matrix, and transparent API gap log |
+| [`reports/stage2-hard-filter-and-vanishing-nodes.md`](reports/stage2-hard-filter-and-vanishing-nodes.md) | **Stage 2 Report**: Putnam cold-intersection calibration, hard-field stratification funnel, and MIT M.Eng. blind-spot discoveries |
+| [`reports/stage3-cross-tagging-and-shortlist.md`](reports/stage3-cross-tagging-and-shortlist.md) | **Stage 3 Report**: Hard-exclusion & homonym cleanup and Top 10 net-new shortlist |
+| [`reports/stage4-dossier-verification.md`](reports/stage4-dossier-verification.md) | **Stage 4 Final Verification Report**: Primary-source dossiers for Top 10 candidates, Tier S/A triage, and Phase 2 expansion roadmap |
+
+## Execution Progress
+
+- [x] Methodology & plan documented (`methodology-and-plan.md`)
+- [x] Stage 1: Multi-channel candidate pool built with SHA-256 provenance (4,738 works / 4,864 unique persons / 93 raw snapshots)
+- [x] Stage 2: Hard-field filtering & academic vanishing-node stratification (444 priority pool / 398 net-new)
+- [x] Stage 3: Capability & industry cross-tagging, homonym/hard-exclusion cleanup, and Top 10 shortlist
+- [x] Stage 4: Primary-source dossier verification (4 Tier S + 3 Tier A net-new high-fit retained samples)

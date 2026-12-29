@@ -1,0 +1,636 @@
+{
+  "total_works_parsed": 4738,
+  "total_unique_persons": 4864,
+  "works_by_channel": {
+    "CH1_CITATION": 255,
+    "CH2_EPRINT": 2079,
+    "CH2_VENUE": 311,
+    "CH3_MIT_DSPACE": 121,
+    "CH3_PUTNAM": 922,
+    "CH3_REPO_PHD": 508,
+    "CH5_ARXIV": 542
+  },
+  "persons_by_channel": {
+    "CH1_CITATION": 490,
+    "CH2_VENUE": 707,
+    "CH3_REPO_PHD": 508,
+    "CH5_ARXIV": 918,
+    "CH2_EPRINT": 1999,
+    "CH3_MIT_DSPACE": 127,
+    "CH3_PUTNAM": 446
+  },
+  "persons_by_macro_channel_count": {
+    "1": 4675,
+    "2": 163,
+    "3": 25,
+    "4": 1
+  },
+  "pairwise_overlaps": {
+    "CH1_Citation ∩ CH2_CryptoVenue": 86,
+    "CH2_CryptoVenue ∩ CH3_11Univ_PhD": 47,
+    "CH2_CryptoVenue ∩ CH5_arXiv": 39,
+    "CH1_Citation ∩ CH3_11Univ_PhD": 16,
+    "CH2_CryptoVenue ∩ CH3_MIT_Thesis": 16,
+    "CH1_Citation ∩ CH5_arXiv": 8,
+    "CH3_11Univ_PhD ∩ CH5_arXiv": 6,
+    "CH1_Citation ∩ CH3_MIT_Thesis": 6,
+    "CH2_CryptoVenue ∩ CH3_Putnam": 6,
+    "CH3_11Univ_PhD ∩ CH3_MIT_Thesis": 6,
+    "CH3_Putnam ∩ CH5_arXiv": 4,
+    "CH3_11Univ_PhD ∩ CH3_Putnam": 3,
+    "CH3_MIT_Thesis ∩ CH5_arXiv": 1
+  },
+  "verified_birth_year_count": 42,
+  "putnam_birth_window_count": 446,
+  "in_existing_repo_count": 508,
+  "net_new_persons_count": 4356,
+  "top_multi_channel_sample": [
+    {
+      "name": "Michael K. Reiter",
+      "macro_channels": [
+        "CH1_Citation",
+        "CH2_CryptoVenue",
+        "CH3_11Univ_PhD",
+        "CH5_arXiv"
+      ],
+      "work_count": 5,
+      "years": [
+        1993,
+        2007
+      ],
+      "birth": null,
+      "in_repo": true
+    },
+    {
+      "name": "Moses Liskov",
+      "macro_channels": [
+        "CH1_Citation",
+        "CH2_CryptoVenue",
+        "CH3_MIT_Thesis"
+      ],
+      "work_count": 4,
+      "years": [
+        2001,
+        2007
+      ],
+      "birth": 1975,
+      "in_repo": false
+    },
+    {
+      "name": "Nancy A. Lynch",
+      "macro_channels": [
+        "CH1_Citation",
+        "CH2_CryptoVenue",
+        "CH3_MIT_Thesis"
+      ],
+      "work_count": 8,
+      "years": [
+        1989,
+        2008
+      ],
+      "birth": 1948,
+      "in_repo": false
+    },
+    {
+      "name": "Shishir Nagaraja",
+      "macro_channels": [
+        "CH2_CryptoVenue",
+        "CH3_11Univ_PhD",
+        "CH5_arXiv"
+      ],
+      "work_count": 4,
+      "years": [
+        2006,
+        2008
+      ],
+      "birth": null,
+      "in_repo": true
+    },
+    {
+      "name": "Zulfikar Amin Ramzan",
+      "macro_channels": [
+        "CH1_Citation",
+        "CH2_CryptoVenue",
+        "CH3_MIT_Thesis"
+      ],
+      "work_count": 5,
+      "years": [
+        1999,
+        2006
+      ],
+      "birth": 1975,
+      "in_repo": false
+    },
+    {
+      "name": "Ian A. Goldberg",
+      "macro_channels": [
+        "CH2_CryptoVenue",
+        "CH3_11Univ_PhD",
+        "CH3_Putnam"
+      ],
+      "work_count": 8,
+      "years": [
+        1994,
+        2008
+      ],
+      "birth": "1972-1977",
+      "in_repo": true
+    },
+    {
+      "name": "Silvio Micali",
+      "macro_channels": [
+        "CH1_Citation",
+        "CH2_CryptoVenue",
+        "CH3_MIT_Thesis"
+      ],
+      "work_count": 9,
+      "years": [
+        1998,
+        2003
+      ],
+      "birth": null,
+      "in_repo": false
+    },
+    {
+      "name": "Susan Rae Hohenberger",
+      "macro_channels": [
+        "CH2_CryptoVenue",
+        "CH3_11Univ_PhD",
+        "CH3_MIT_Thesis"
+      ],
+      "work_count": 12,
+      "years": [
+        2005,
+        2008
+      ],
+      "birth": 1978,
+      "in_repo": true
+    },
+    {
+      "name": "Anna Lysyanskaya",
+      "macro_channels": [
+        "CH2_CryptoVenue",
+        "CH3_11Univ_PhD",
+        "CH3_MIT_Thesis"
+      ],
+      "work_count": 17,
+      "years": [
+        2000,
+        2008
+      ],
+      "birth": null,
+      "in_repo": true
+    },
+    {
+      "name": "Yevgeniy Dodis",
+      "macro_channels": [
+        "CH2_CryptoVenue",
+        "CH3_11Univ_PhD",
+        "CH3_Putnam"
+      ],
+      "work_count": 25,
+      "years": [
+        1994,
+        2008
+      ],
+      "birth": "1973-1977",
+      "in_repo": true
+    },
+    {
+      "name": "David Turner",
+      "macro_channels": [
+        "CH1_Citation",
+        "CH2_CryptoVenue",
+        "CH3_11Univ_PhD"
+      ],
+      "work_count": 3,
+      "years": [
+        2005,
+        2008
+      ],
+      "birth": null,
+      "in_repo": true
+    },
+    {
+      "name": "Tyler Moore",
+      "macro_channels": [
+        "CH1_Citation",
+        "CH2_CryptoVenue",
+        "CH3_11Univ_PhD"
+      ],
+      "work_count": 3,
+      "years": [
+        2007,
+        2008
+      ],
+      "birth": null,
+      "in_repo": true
+    },
+    {
+      "name": "David Y. Jao",
+      "macro_channels": [
+        "CH2_CryptoVenue",
+        "CH3_Putnam",
+        "CH5_arXiv"
+      ],
+      "work_count": 4,
+      "years": [
+        1995,
+        2004
+      ],
+      "birth": "1975-1978",
+      "in_repo": false
+    },
+    {
+      "name": "Michael J. Freedman",
+      "macro_channels": [
+        "CH2_CryptoVenue",
+        "CH3_11Univ_PhD",
+        "CH3_MIT_Thesis"
+      ],
+      "work_count": 4,
+      "years": [
+        2002,
+        2004
+      ],
+      "birth": 1979,
+      "in_repo": true
+    },
+    {
+      "name": "Sean W. Smith",
+      "macro_channels": [
+        "CH1_Citation",
+        "CH2_CryptoVenue",
+        "CH3_11Univ_PhD"
+      ],
+      "work_count": 4,
+      "years": [
+        1993,
+        2007
+      ],
+      "birth": null,
+      "in_repo": true
+    },
+    {
+      "name": "Dahlia Malkhi",
+      "macro_channels": [
+        "CH1_Citation",
+        "CH2_CryptoVenue",
+        "CH5_arXiv"
+      ],
+      "work_count": 5,
+      "years": [
+        1999,
+        2007
+      ],
+      "birth": null,
+      "in_repo": false
+    },
+    {
+      "name": "James Aspnes",
+      "macro_channels": [
+        "CH1_Citation",
+        "CH2_CryptoVenue",
+        "CH5_arXiv"
+      ],
+      "work_count": 5,
+      "years": [
+        2003,
+        2007
+      ],
+      "birth": null,
+      "in_repo": false
+    },
+    {
+      "name": "Mary Louise Gray Baker",
+      "macro_channels": [
+        "CH1_Citation",
+        "CH3_11Univ_PhD",
+        "CH5_arXiv"
+      ],
+      "work_count": 6,
+      "years": [
+        1994,
+        2005
+      ],
+      "birth": null,
+      "in_repo": true
+    },
+    {
+      "name": "Dawn Song",
+      "macro_channels": [
+        "CH1_Citation",
+        "CH2_CryptoVenue",
+        "CH3_11Univ_PhD"
+      ],
+      "work_count": 7,
+      "years": [
+        2001,
+        2008
+      ],
+      "birth": null,
+      "in_repo": true
+    },
+    {
+      "name": "Petros Maniatis",
+      "macro_channels": [
+        "CH1_Citation",
+        "CH3_11Univ_PhD",
+        "CH5_arXiv"
+      ],
+      "work_count": 7,
+      "years": [
+        2001,
+        2007
+      ],
+      "birth": null,
+      "in_repo": true
+    },
+    {
+      "name": "Ramarathnam Venkatesan",
+      "macro_channels": [
+        "CH1_Citation",
+        "CH2_CryptoVenue",
+        "CH5_arXiv"
+      ],
+      "work_count": 7,
+      "years": [
+        1998,
+        2008
+      ],
+      "birth": null,
+      "in_repo": false
+    },
+    {
+      "name": "Adam Davison Smith",
+      "macro_channels": [
+        "CH2_CryptoVenue",
+        "CH3_11Univ_PhD",
+        "CH5_arXiv"
+      ],
+      "work_count": 8,
+      "years": [
+        2001,
+        2008
+      ],
+      "birth": null,
+      "in_repo": true
+    },
+    {
+      "name": "Ahmad-Reza Sadeghi",
+      "macro_channels": [
+        "CH1_Citation",
+        "CH2_CryptoVenue",
+        "CH3_11Univ_PhD"
+      ],
+      "work_count": 11,
+      "years": [
+        2000,
+        2008
+      ],
+      "birth": null,
+      "in_repo": true
+    },
+    {
+      "name": "David Wagner",
+      "macro_channels": [
+        "CH1_Citation",
+        "CH2_CryptoVenue",
+        "CH3_11Univ_PhD"
+      ],
+      "work_count": 11,
+      "years": [
+        2002,
+        2007
+      ],
+      "birth": null,
+      "in_repo": true
+    },
+    {
+      "name": "Robert Timothy Johnson",
+      "macro_channels": [
+        "CH1_Citation",
+        "CH2_CryptoVenue",
+        "CH3_11Univ_PhD"
+      ],
+      "work_count": 3,
+      "years": [
+        2002,
+        2006
+      ],
+      "birth": null,
+      "in_repo": true
+    },
+    {
+      "name": "Peeter Laud",
+      "macro_channels": [
+        "CH1_Citation",
+        "CH2_CryptoVenue",
+        "CH3_11Univ_PhD"
+      ],
+      "work_count": 5,
+      "years": [
+        2000,
+        2008
+      ],
+      "birth": null,
+      "in_repo": true
+    },
+    {
+      "name": "Nicolas Christin",
+      "macro_channels": [
+        "CH2_CryptoVenue",
+        "CH5_arXiv"
+      ],
+      "work_count": 2,
+      "years": [
+        2004,
+        2008
+      ],
+      "birth": null,
+      "in_repo": false
+    },
+    {
+      "name": "Tuomas Sandholm",
+      "macro_channels": [
+        "CH2_CryptoVenue",
+        "CH5_arXiv"
+      ],
+      "work_count": 3,
+      "years": [
+        2002,
+        2005
+      ],
+      "birth": null,
+      "in_repo": false
+    },
+    {
+      "name": "Dilsun Kaynar",
+      "macro_channels": [
+        "CH1_Citation",
+        "CH2_CryptoVenue"
+      ],
+      "work_count": 4,
+      "years": [
+        2005,
+        2008
+      ],
+      "birth": null,
+      "in_repo": false
+    },
+    {
+      "name": "Ling Cheung",
+      "macro_channels": [
+        "CH1_Citation",
+        "CH2_CryptoVenue"
+      ],
+      "work_count": 4,
+      "years": [
+        2005,
+        2008
+      ],
+      "birth": null,
+      "in_repo": false
+    },
+    {
+      "name": "Olivier Pereira",
+      "macro_channels": [
+        "CH1_Citation",
+        "CH2_CryptoVenue"
+      ],
+      "work_count": 5,
+      "years": [
+        2005,
+        2008
+      ],
+      "birth": null,
+      "in_repo": false
+    },
+    {
+      "name": "Ran Canetti",
+      "macro_channels": [
+        "CH1_Citation",
+        "CH2_CryptoVenue"
+      ],
+      "work_count": 35,
+      "years": [
+        1996,
+        2008
+      ],
+      "birth": null,
+      "in_repo": false
+    },
+    {
+      "name": "Venu Vasudevan",
+      "macro_channels": [
+        "CH1_Citation",
+        "CH2_CryptoVenue"
+      ],
+      "work_count": 2,
+      "years": [
+        2007,
+        2007
+      ],
+      "birth": null,
+      "in_repo": false
+    },
+    {
+      "name": "Bogdan Carbunar",
+      "macro_channels": [
+        "CH1_Citation",
+        "CH2_CryptoVenue"
+      ],
+      "work_count": 3,
+      "years": [
+        2007,
+        2007
+      ],
+      "birth": null,
+      "in_repo": false
+    },
+    {
+      "name": "Jaap-Henk Hoepman",
+      "macro_channels": [
+        "CH2_CryptoVenue",
+        "CH5_arXiv"
+      ],
+      "work_count": 3,
+      "years": [
+        2004,
+        2008
+      ],
+      "birth": null,
+      "in_repo": false
+    },
+    {
+      "name": "Nikos Triandopoulos",
+      "macro_channels": [
+        "CH1_Citation",
+        "CH2_CryptoVenue"
+      ],
+      "work_count": 3,
+      "years": [
+        2003,
+        2008
+      ],
+      "birth": null,
+      "in_repo": false
+    },
+    {
+      "name": "Radu Sion",
+      "macro_channels": [
+        "CH1_Citation",
+        "CH2_CryptoVenue"
+      ],
+      "work_count": 3,
+      "years": [
+        2007,
+        2008
+      ],
+      "birth": null,
+      "in_repo": false
+    },
+    {
+      "name": "Yacov Yacobi",
+      "macro_channels": [
+        "CH1_Citation",
+        "CH2_CryptoVenue"
+      ],
+      "work_count": 3,
+      "years": [
+        1999,
+        2002
+      ],
+      "birth": null,
+      "in_repo": false
+    },
+    {
+      "name": "Edith Elkind",
+      "macro_channels": [
+        "CH2_CryptoVenue",
+        "CH5_arXiv"
+      ],
+      "work_count": 4,
+      "years": [
+        2002,
+        2006
+      ],
+      "birth": null,
+      "in_repo": false
+    },
+    {
+      "name": "Joe Kilian",
+      "macro_channels": [
+        "CH2_CryptoVenue",
+        "CH3_MIT_Thesis"
+      ],
+      "work_count": 4,
+      "years": [
+        1989,
+        2001
+      ],
+      "birth": null,
+      "in_repo": false
+    }
+  ]
+}

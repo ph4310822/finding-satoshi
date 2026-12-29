@@ -1,0 +1,35 @@
+archetype,display_name,stage2_tier,stage2_score,macro_channels,first_year,last_year,birth,degrees,sample_work
+A_Putnam_Crypto,David Y. Jao,TIER_1_MULTI_CHANNEL_VANISHING,93.0,CH2_CryptoVenue;CH3_Putnam;CH5_arXiv,1995,2004,1975-1978,,Putnam 1995 — Putnam Honorable Mention (Massachusetts Institute of Technology)
+A_Putnam_Crypto,Eric H. Kuo,TIER_1_MULTI_CHANNEL_VANISHING,76.0,CH2_CryptoVenue;CH3_Putnam,1995,2008,1976-1978,,Putnam 1995 — Putnam Honorable Mention (Massachusetts Institute of Technology)
+A_Putnam_Crypto,Eric M. Smith,TIER_1_MULTI_CHANNEL_VANISHING,78.0,CH3_Putnam;CH5_arXiv,1994,2002,1972-1977,,"Putnam 1994 — Putnam Honorable Mention Team (University Of Nebraska, Lincoln)"
+A_Putnam_Crypto,Hoeteck Wee,TIER_1_MULTI_CHANNEL_VANISHING,80.0,CH2_CryptoVenue;CH3_Putnam,1998,2005,1978-1981,,Putnam 1998 — Putnam Honorable Mention (Massachusetts Institute of Technology)
+A_Putnam_Crypto,David R. Steinsaltz,TIER_1_MULTI_CHANNEL_VANISHING,69.0,CH3_Putnam;CH5_arXiv,1985,2006,1964-1968,,Putnam 1985 — Putnam Honorable Mention Team (Yale University)
+B_MultiChannel_Crypto_ECash,Moses Liskov,TIER_1_MULTI_CHANNEL_VANISHING,138.0,CH1_Citation;CH2_CryptoVenue;CH3_MIT_Thesis,2001,2007,1975,S.M.,Amortized E-cash
+B_MultiChannel_Crypto_ECash,Zulfikar Amin Ramzan,TIER_1_MULTI_CHANNEL_VANISHING,127.0,CH1_Citation;CH2_CryptoVenue;CH3_MIT_Thesis,1999,2006,1975,S.M.,Group blind digital signatures : theory and applications
+B_MultiChannel_Crypto_ECash,Bryan Ford,TIER_1_MULTI_CHANNEL_VANISHING,75.0,CH3_MIT_Thesis;CH5_arXiv,2006,2008,1973,Ph.D.,Peer-to-Peer Communication Across Network Address Translators
+B_MultiChannel_Crypto_ECash,Sattam S. Al-Riyami,TIER_1_MULTI_CHANNEL_VANISHING,71.0,CH1_Citation;CH2_CryptoVenue,2002,2003,,,Renewing Cryptographic Timestamps
+B_MultiChannel_Crypto_ECash,Michael J. Wiener,TIER_1_MULTI_CHANNEL_VANISHING,60.0,CH1_Citation;CH2_CryptoVenue,1992,2005,,,Authentication And Authenticated Key Exchanges
+B_MultiChannel_Crypto_ECash,Aleksandr Yampolskiy,TIER_1_MULTI_CHANNEL_VANISHING,52.0,CH1_Citation;CH2_CryptoVenue,2004,2007,,,Towards A Theory Of Data Entanglement
+B_MultiChannel_Crypto_ECash,Gerrit Bleumer,TIER_1_MULTI_CHANNEL_VANISHING,67.0,CH1_Citation;CH2_CryptoVenue,1991,1998,,,A Remark On A Signature Scheme Where Forgery Can Be Proved
+B_MultiChannel_Crypto_ECash,Stuart G Stubblebine,TIER_1_MULTI_CHANNEL_VANISHING,71.0,CH1_Citation;CH2_CryptoVenue,2003,2005,,,Certifying Data From Multiple Sources [Extended Abstract]
+B_MultiChannel_Crypto_ECash,Yacov Yacobi,TIER_1_MULTI_CHANNEL_VANISHING,80.0,CH1_Citation;CH2_CryptoVenue,1999,2002,,,Risk Management For E-Cash Systems With Partial Real-Time Audit
+B_MultiChannel_Crypto_ECash,Chris Crutchfield,TIER_1_MULTI_CHANNEL_VANISHING,56.0,CH1_Citation;CH2_CryptoVenue,2005,2006,,,Generic On-Line/Off-Line Threshold Signatures
+B_MultiChannel_Crypto_ECash,David Andrew Schultz,TIER_1_MULTI_CHANNEL_VANISHING,62.0,CH2_CryptoVenue;CH3_MIT_Thesis,2005,2007,,S.M.,The Program Counter Security Model: Automatic Detection and Removal of Control-Flow Side Channel Attacks
+B_MultiChannel_Crypto_ECash,Bennet S Yee,TIER_1_MULTI_CHANNEL_VANISHING,60.0,CH1_Citation;CH2_CryptoVenue,1999,2001,,,A Sanctuary For Mobile Agents
+B_MultiChannel_Crypto_ECash,Venu Vasudevan,TIER_1_MULTI_CHANNEL_VANISHING,80.0,CH1_Citation;CH2_CryptoVenue,2007,2007,,,Verifiable Credit Based Transfers In Wireless Ad Hoc Networks
+C_MIT_Eng_BlindSpot,Jeffrey Burstein,TIER_2A_MIT_ENG_MASTERS_BLINDSPOT,42.0,CH3_MIT_Thesis,1998,1998,1975,M.Eng.,An implementation of MicroMint
+C_MIT_Eng_BlindSpot,William Robert Schneider,TIER_2A_MIT_ENG_MASTERS_BLINDSPOT,42.0,CH3_MIT_Thesis,1999,1999,1976,M.Eng.;S.B.,Enforcing honest bahavior in agent economics
+C_MIT_Eng_BlindSpot,Xavier F. Brucker,TIER_2A_MIT_ENG_MASTERS_BLINDSPOT,42.0,CH3_MIT_Thesis,2002,2002,1976,S.M.,Primitive-based payment systems for flexible value transfer in the personal router
+C_MIT_Eng_BlindSpot,Binh D Vo,TIER_2A_MIT_ENG_MASTERS_BLINDSPOT,43.0,CH3_MIT_Thesis,2007,2007,,M.Eng.,A fair payment system with online anonymous transfer
+C_MIT_Eng_BlindSpot,Josh Cates,TIER_2A_MIT_ENG_MASTERS_BLINDSPOT,53.0,CH3_MIT_Thesis,2003,2003,1977,M.Eng.,Robust and efficient data management for a distributed hash table
+C_MIT_Eng_BlindSpot,Todd C. Parnell,TIER_2A_MIT_ENG_MASTERS_BLINDSPOT,42.0,CH3_MIT_Thesis,1999,1999,1977,M.Eng.;S.B.,Anonymous authentication of membership in dynamic groups
+C_MIT_Eng_BlindSpot,Shih-Yu Wang,TIER_2A_MIT_ENG_MASTERS_BLINDSPOT,42.0,CH3_MIT_Thesis,1999,1999,1976,M.Eng.;S.B.,Automating the United States payment system
+C_MIT_Eng_BlindSpot,Ariel Lauren Rideout,TIER_2A_MIT_ENG_MASTERS_BLINDSPOT,30.0,CH3_MIT_Thesis,2005,2005,,M.Eng.,An email spam filtering proxy using secure authentication and micro-bonds
+C_MIT_Eng_BlindSpot,Ellis Y Chi,TIER_2A_MIT_ENG_MASTERS_BLINDSPOT,35.0,CH3_MIT_Thesis,1997,1997,,M.Eng.,Clearninghouse--a payment framework for distributed object systems
+C_MIT_Eng_BlindSpot,Reuben Marbell Sterling,TIER_2A_MIT_ENG_MASTERS_BLINDSPOT,41.0,CH3_MIT_Thesis,2006,2006,,M.Eng.,A synchronous communication system for a software-based Byzantine fault tolerant computer
+C_MIT_Eng_BlindSpot,Jeffrey Steven Cohen,TIER_2A_MIT_ENG_MASTERS_BLINDSPOT,41.0,CH3_MIT_Thesis,2007,2007,,M.Eng.,Information Slicing: Anonymity Using Unreliable Overlays
+C_MIT_Eng_BlindSpot,Mark A Herschberg,TIER_2A_MIT_ENG_MASTERS_BLINDSPOT,25.0,CH3_MIT_Thesis,1997,1997,,M.Eng.,Secure electronic voting over the World Wide Web
+D_SingleChannel_3Domain,Michael Szydlo,TIER_2B_INTERDISCIPLINARY_VANISHING,42.0,CH2_CryptoVenue,2002,2005,,,"A Two-Server, Sealed-Bid Auction Protocol"
+D_SingleChannel_3Domain,David Margrave,TIER_2B_INTERDISCIPLINARY_VANISHING,42.0,CH2_CryptoVenue,2005,2005,,,Probabilistic Escrow of Financial Transactions with Cumulative Threshold Disclosure
+D_SingleChannel_3Domain,Erik Nordlander,TIER_2B_INTERDISCIPLINARY_VANISHING,42.0,CH2_CryptoVenue,2005,2005,,,Probabilistic Escrow of Financial Transactions with Cumulative Threshold Disclosure
+D_SingleChannel_3Domain,Andrew Albrecht,TIER_2B_INTERDISCIPLINARY_VANISHING,50.0,CH1_Citation,2006,2006,,,Trust Establishment In Data Sharing: An Incentive Model For Biodiversity Information Systems

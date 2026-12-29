@@ -1,0 +1,1002 @@
+[
+  {
+    "file": "coci_haber1991.json",
+    "url": "https://opencitations.net/index/coci/api/v1/citations/10.1007/BF00196791",
+    "status": 200,
+    "bytes": 207895,
+    "sha256": "e85ee670acc9d23a11a4be3b0f6a3393d39aa79762d97c0943e0902828ab26c3",
+    "fetched_utc": "2026-12-29T08:42:57.701248+00:00"
+  },
+  {
+    "file": "coci_bayer1993.json",
+    "url": "https://opencitations.net/index/coci/api/v1/citations/10.1007/978-1-4613-9323-8_24",
+    "status": 200,
+    "bytes": 60270,
+    "sha256": "0a4a6c0e9daeffd5068335f9da6376be13d167f203d2a3f1628466b228009977",
+    "fetched_utc": "2026-12-29T08:43:02.556681+00:00"
+  },
+  {
+    "file": "coci_haber1997.json",
+    "url": "https://opencitations.net/index/coci/api/v1/citations/10.1145/266420.266430",
+    "status": 200,
+    "bytes": 18819,
+    "sha256": "d27c4fc4a21cde1d07baa193435ed88d058e103c80881694a94292ca6b944157",
+    "fetched_utc": "2026-12-29T08:43:06.197324+00:00"
+  },
+  {
+    "file": "coci_merkle1980.json",
+    "url": "https://opencitations.net/index/coci/api/v1/citations/10.1109/SP.1980.10006",
+    "status": 200,
+    "bytes": 220606,
+    "sha256": "1b60c8ed821b0a82e5c8e45cef9d547473d6f1963950cd99d6b8e3870a4d1c8e",
+    "fetched_utc": "2026-12-29T08:43:14.130905+00:00"
+  },
+  {
+    "file": "cr_coci_batch_0.json",
+    "url": "https://api.crossref.org/works?filter=doi%3A10.1002%2F047134608x.w4202%2Cdoi%3A10.1002%2F9780470443521.ch12%2Cdoi%3A10.1002%2Fecja.4410730503%2Cdoi%3A10.1002%2Fsec.60%2Cdoi%3A10.1007%2F0-306-46998-7_10%2Cdoi%3A10.1007%2F1-4020-8070-0_4%2Cdoi%3A10.1007%2F10719724_9%2Cdoi%3A10.1007%2F10721064_27%2Cdoi%3A10.1007%2F10929179_46%2Cdoi%3A10.1007%2F10958513_2%2Cdoi%3A10.1007%2F11507840_20%2Cdoi%3A10.1007%2F11533733_17%2Cdoi%3A10.1007%2F11537878_8%2Cdoi%3A10.1007%2F11552055_40%2Cdoi%3A10.1007%2F11556992_26%2Cdoi%3A10.1007%2F11596042_92%2Cdoi%3A10.1007%2F11596370_5%2Cdoi%3A10.1007%2F11689522_27%2Cdoi%3A10.1007%2F11733836_30%2Cdoi%3A10.1007%2F11745853_5%2Cdoi%3A10.1007%2F11751595_43%2Cdoi%3A10.1007%2F11751595_53%2Cdoi%3A10.1007%2F11766155_35%2Cdoi%3A10.1007%2F11767480_4%2Cdoi%3A10.1007%2F11774716_5%2Cdoi%3A10.1007%2F11807964_29%2Cdoi%3A10.1007%2F11807964_31%2Cdoi%3A10.1007%2F11814856_48%2Cdoi%3A10.1007%2F11824633_22%2Cdoi%3A10.1007%2F11847083_26%2Cdoi%3A10.1007%2F11958239_14%2Cdoi%3A10.1007%2F3-540-36532-x_6%2Cdoi%3A10.1007%2F3-540-36563-x_20%2Cdoi%3A10.1007%2F3-540-44586-2_29%2Cdoi%3A10.1007%2F3-540-45370-9_13&rows=100&mailto=research%40example.org",
+    "status": "ERROR: HTTP Error 429: Too Many Requests",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T08:43:20.308727+00:00"
+  },
+  {
+    "file": "cr_coci_batch_1.json",
+    "url": "https://api.crossref.org/works?filter=doi%3A10.1007%2F3-540-45446-2_24%2Cdoi%3A10.1007%2F3-540-45760-7_17%2Cdoi%3A10.1007%2F3-540-45811-5_28%2Cdoi%3A10.1007%2F3-540-45811-5_29%2Cdoi%3A10.1007%2F3-540-46088-8_1%2Cdoi%3A10.1007%2F3-540-46766-1_38%2Cdoi%3A10.1007%2F3-540-46877-3_39%2Cdoi%3A10.1007%2F3-540-47555-9_30%2Cdoi%3A10.1007%2F3-540-47719-5_29%2Cdoi%3A10.1007%2F3-540-47870-1_11%2Cdoi%3A10.1007%2F3-540-48071-4_2%2Cdoi%3A10.1007%2F3-540-48184-2_18%2Cdoi%3A10.1007%2F3-540-48285-7_24%2Cdoi%3A10.1007%2F3-540-48390-x_5%2Cdoi%3A10.1007%2F3-540-48405-1_35%2Cdoi%3A10.1007%2F3-540-48749-2_12%2Cdoi%3A10.1007%2F3-540-48892-8_6%2Cdoi%3A10.1007%2F3-540-48969-x_7%2Cdoi%3A10.1007%2F3-540-49162-7_23%2Cdoi%3A10.1007%2F3-540-57341-0_54%2Cdoi%3A10.1007%2F3-540-61770-1_32%2Cdoi%3A10.1007%2F3-540-62494-5_15%2Cdoi%3A10.1007%2F3-540-69710-1_11%2Cdoi%3A10.1007%2F978-0-387-35612-9_2%2Cdoi%3A10.1007%2F978-0-387-35612-9_22%2Cdoi%3A10.1007%2F978-0-387-72367-9_14%2Cdoi%3A10.1007%2F978-1-4613-9323-8_24%2Cdoi%3A10.1007%2F978-3-322-89817-3_4%2Cdoi%3A10.1007%2F978-3-540-24632-9_27%2Cdoi%3A10.1007%2F978-3-540-24747-0_24%2Cdoi%3A10.1007%2F978-3-540-25980-0_26%2Cdoi%3A10.1007%2F978-3-540-27809-2_3%2Cdoi%3A10.1007%2F978-3-540-28628-8_28%2Cdoi%3A10.1007%2F978-3-540-30073-1_4%2Cdoi%3A10.1007%2F978-3-540-30079-3_26&rows=100&mailto=research%40example.org",
+    "status": "ERROR: HTTP Error 429: Too Many Requests",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T08:43:25.066100+00:00"
+  },
+  {
+    "file": "cr_coci_batch_2.json",
+    "url": "https://api.crossref.org/works?filter=doi%3A10.1007%2F978-3-540-30108-0_11%2Cdoi%3A10.1007%2F978-3-540-30121-9_83%2Cdoi%3A10.1007%2F978-3-540-30183-7_4%2Cdoi%3A10.1007%2F978-3-540-30539-2_35%2Cdoi%3A10.1007%2F978-3-540-30582-8_86%2Cdoi%3A10.1007%2F978-3-540-31979-5_31%2Cdoi%3A10.1007%2F978-3-540-39650-5_12%2Cdoi%3A10.1007%2F978-3-540-39962-9_93%2Cdoi%3A10.1007%2F978-3-540-46588-1_20%2Cdoi%3A10.1007%2F978-3-540-47942-0_19%2Cdoi%3A10.1007%2F978-3-540-75670-5_9%2Cdoi%3A10.1007%2F978-3-540-79409-7_13%2Cdoi%3A10.1007%2F978-3-540-85361-9_12%2Cdoi%3A10.1007%2F978-3-540-85893-5_10%2Cdoi%3A10.1007%2F978-3-540-88313-5_6%2Cdoi%3A10.1007%2F978-3-540-88625-9_19%2Cdoi%3A10.1007%2F978-3-540-88733-1_18%2Cdoi%3A10.1007%2F978-3-540-89862-7_8%2Cdoi%3A10.1007%2F978-3-7091-2786-5_19%2Cdoi%3A10.1007%2F978-94-015-9978-8_4%2Cdoi%3A10.1007%2Fbf00124891%2Cdoi%3A10.1007%2Fbf03219928%2Cdoi%3A10.1007%2Fbfb0013889%2Cdoi%3A10.1007%2Fbfb0052227%2Cdoi%3A10.1007%2Fbfb0055749%2Cdoi%3A10.1007%2Fs10207-004-0061-9%2Cdoi%3A10.1007%2Fs10660-008-9017-x%2Cdoi%3A10.1016%2Fb978-012088469-8.50046-2%2Cdoi%3A10.1016%2Fj.adhoc.2007.02.001%2Cdoi%3A10.1016%2Fj.amc.2004.10.094%2Cdoi%3A10.1016%2Fj.comcom.2006.08.006%2Cdoi%3A10.1016%2Fj.comcom.2007.04.009%2Cdoi%3A10.1016%2Fj.comnet.2005.11.007%2Cdoi%3A10.1016%2Fj.comnet.2007.04.001%2Cdoi%3A10.1016%2Fj.elerap.2005.12.003&rows=100&mailto=research%40example.org",
+    "status": "ERROR: HTTP Error 429: Too Many Requests",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T08:43:29.741586+00:00"
+  },
+  {
+    "file": "cr_coci_batch_3.json",
+    "url": "https://api.crossref.org/works?filter=doi%3A10.1016%2Fj.ic.2006.02.007%2Cdoi%3A10.1016%2Fj.jcss.2003.10.003%2Cdoi%3A10.1016%2Fj.jcss.2006.01.001%2Cdoi%3A10.1016%2Fj.simpat.2003.10.003%2Cdoi%3A10.1016%2Fj.tcs.2007.07.021%2Cdoi%3A10.1016%2Fs0140-3664%2800%2900253-x%2Cdoi%3A10.1016%2Fs0140-3664%2899%2900031-6%2Cdoi%3A10.1016%2Fs0167-4048%2800%2906029-6%2Cdoi%3A10.1016%2Fs0167-4048%2801%2900313-3%2Cdoi%3A10.1016%2Fs0169-7552%2898%2900068-3%2Cdoi%3A10.1016%2Fs1570-8705%2803%2900019-2%2Cdoi%3A10.1023%2Fa%3A1011403312992%2Cdoi%3A10.1023%2Fb%3Aelec.0000045976.24984.48%2Cdoi%3A10.1049%2Fel%3A19971085%2Cdoi%3A10.1049%2Fip-cdt%3A20000888%2Cdoi%3A10.1049%2Fip-vis%3A20020372%2Cdoi%3A10.1080%2F00987913.1995.10764273%2Cdoi%3A10.1080%2F02564602.2002.11417010%2Cdoi%3A10.1108%2Fs0065-2830%281995%290000019010%2Cdoi%3A10.1109%2F49.780355%2Cdoi%3A10.1109%2F5.771069%2Cdoi%3A10.1109%2F69.273037%2Cdoi%3A10.1109%2Faina.2008.111%2Cdoi%3A10.1109%2Fapcc.1999.820427%2Cdoi%3A10.1109%2Fares.2006.108%2Cdoi%3A10.1109%2Fares.2008.126%2Cdoi%3A10.1109%2Fccgrid.2008.98%2Cdoi%3A10.1109%2Fcolcom.2006.361904%2Cdoi%3A10.1109%2Fcomst.2005.1593277%2Cdoi%3A10.1109%2Fcomst.2008.4625802%2Cdoi%3A10.1109%2Fcrisis.2008.4757479%2Cdoi%3A10.1109%2Fdsn.2007.9%2Cdoi%3A10.1109%2Feit.2008.4554258%2Cdoi%3A10.1109%2Ficc.2006.255109%2Cdoi%3A10.1109%2Ficc.2006.255122&rows=100&mailto=research%40example.org",
+    "status": "ERROR: HTTP Error 429: Too Many Requests",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T08:43:34.572662+00:00"
+  },
+  {
+    "file": "cr_coci_batch_4.json",
+    "url": "https://api.crossref.org/works?filter=doi%3A10.1109%2Ficc.2006.255641%2Cdoi%3A10.1109%2Ficc.2008.292%2Cdoi%3A10.1109%2Ficdcs.2008.20%2Cdoi%3A10.1109%2Ficdew.2006.155%2Cdoi%3A10.1109%2Ficds.2007.26%2Cdoi%3A10.1109%2Ficme.2003.1221016%2Cdoi%3A10.1109%2Fieeegcc.2006.5686234%2Cdoi%3A10.1109%2Finfocom.2006.233%2Cdoi%3A10.1109%2Fipdps.2007.370249%2Cdoi%3A10.1109%2Fipsn.2008.12%2Cdoi%3A10.1109%2Fisa.2008.54%2Cdoi%3A10.1109%2Fisi.2007.379522%2Cdoi%3A10.1109%2Fisi.2008.4565044%2Cdoi%3A10.1109%2Fissnip.2005.1595554%2Cdoi%3A10.1109%2Fiwqos.2007.376562%2Cdoi%3A10.1109%2Fjproc.2004.827358%2Cdoi%3A10.1109%2Fjsac.2005.861394%2Cdoi%3A10.1109%2Flcn.2008.4664310%2Cdoi%3A10.1109%2Flcomm.2007.061513%2Cdoi%3A10.1109%2Fmcom.2007.4290317%2Cdoi%3A10.1109%2Fmobiquitous.2005.49%2Cdoi%3A10.1109%2Fmsp.2004.1%2Cdoi%3A10.1109%2Fmsp.2007.25%2Cdoi%3A10.1109%2Fpdp.2007.30%2Cdoi%3A10.1109%2Fsahcn.2007.4292834%2Cdoi%3A10.1109%2Fseccom.2007.4550372%2Cdoi%3A10.1109%2Fseccomw.2006.359564%2Cdoi%3A10.1109%2Fsecpri.1998.674825%2Cdoi%3A10.1109%2Fspca.2006.297488%2Cdoi%3A10.1109%2Ftdsc.2005.37%2Cdoi%3A10.1109%2Ftmc.2006.12%2Cdoi%3A10.1109%2Ftvlsi.2007.912036%2Cdoi%3A10.1109%2Ftwc.2007.060255%2Cdoi%3A10.1109%2Fwowmom.2008.4594923%2Cdoi%3A10.1109%2Fwowmom.2008.4594927&rows=100&mailto=research%40example.org",
+    "status": "ERROR: HTTP Error 429: Too Many Requests",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T08:43:39.334863+00:00"
+  },
+  {
+    "file": "cr_coci_batch_5.json",
+    "url": "https://api.crossref.org/works?filter=doi%3A10.1136%2Fjamia.1996.97084514%2Cdoi%3A10.1142%2Fs0218194002000937%2Cdoi%3A10.1145%2F1062689.1062698%2Cdoi%3A10.1145%2F1089803.1089996%2Cdoi%3A10.1145%2F1102120.1102139%2Cdoi%3A10.1145%2F1103022.1103037%2Cdoi%3A10.1145%2F1107622.1107625%2Cdoi%3A10.1145%2F1128817.1128840%2Cdoi%3A10.1145%2F1128817.1128864%2Cdoi%3A10.1145%2F1133572.1133585%2Cdoi%3A10.1145%2F1165389.945464%2Cdoi%3A10.1145%2F1180345.1180364%2Cdoi%3A10.1145%2F1180405.1180442%2Cdoi%3A10.1145%2F1217935.1217950%2Cdoi%3A10.1145%2F1218063.1217950%2Cdoi%3A10.1145%2F1288783.1288786%2Cdoi%3A10.1145%2F1294261.1294280%2Cdoi%3A10.1145%2F1314354.1314364%2Cdoi%3A10.1145%2F1314466.1314479%2Cdoi%3A10.1145%2F1315245.1315294%2Cdoi%3A10.1145%2F1323293.1294280%2Cdoi%3A10.1145%2F1346281.1346284%2Cdoi%3A10.1145%2F1352533.1352546%2Cdoi%3A10.1145%2F1353534.1346284%2Cdoi%3A10.1145%2F1353535.1346284%2Cdoi%3A10.1145%2F1353536.1346284%2Cdoi%3A10.1145%2F1368310.1368362%2Cdoi%3A10.1145%2F1389586.1389635%2Cdoi%3A10.1145%2F1412331.1412342%2Cdoi%3A10.1145%2F1456424.1456428%2Cdoi%3A10.1145%2F266420.266424%2Cdoi%3A10.1145%2F266420.266430%2Cdoi%3A10.1145%2F303297.303305%2Cdoi%3A10.1145%2F352600.352604%2Cdoi%3A10.1145%2F501983.501988&rows=100&mailto=research%40example.org",
+    "status": "ERROR: HTTP Error 429: Too Many Requests",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T08:43:44.168283+00:00"
+  },
+  {
+    "file": "cr_coci_batch_6.json",
+    "url": "https://api.crossref.org/works?filter=doi%3A10.1145%2F505680.505684%2Cdoi%3A10.1145%2F511446.511517%2Cdoi%3A10.1145%2F779928.779963%2Cdoi%3A10.1145%2F881978.882002%2Cdoi%3A10.1145%2F945445.945464%2Cdoi%3A10.1145%2F94574.94579%2Cdoi%3A10.1145%2F948109.948133%2Cdoi%3A10.1145%2F958491.958521%2Cdoi%3A10.1201%2F9780849379253.ch16%2Cdoi%3A10.1201%2F9780849379253.ch7%2Cdoi%3A10.1201%2F9781420013610.pt3%2Cdoi%3A10.1201%2F9781420049763.ch97%2Cdoi%3A10.2139%2Fssrn.3440802%2Cdoi%3A10.2139%2Fssrn.348941%2Cdoi%3A10.3745%2Fkipstc.2002.9c.6.817%2Cdoi%3A10.3745%2Fkipstc.2005.12c.5.623&rows=100&mailto=research%40example.org",
+    "status": "ERROR: HTTP Error 429: Too Many Requests",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T08:43:49.002992+00:00"
+  },
+  {
+    "file": "cr_kw_massias_ts.json",
+    "url": "https://api.crossref.org/works?query=Massias+timestamping+minimal+trust&filter=from-pub-date%3A1993%2Cuntil-pub-date%3A2008&rows=150&mailto=research%40example.org",
+    "status": "ERROR: HTTP Error 429: Too Many Requests",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T08:43:53.833708+00:00"
+  },
+  {
+    "file": "cr_kw_hashcash_pow.json",
+    "url": "https://api.crossref.org/works?query=hashcash+proof+of+work+denial+of+service&filter=from-pub-date%3A1993%2Cuntil-pub-date%3A2008&rows=150&mailto=research%40example.org",
+    "status": "ERROR: HTTP Error 429: Too Many Requests",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T08:43:58.543639+00:00"
+  },
+  {
+    "file": "cr_kw_bmoney_ecash.json",
+    "url": "https://api.crossref.org/works?query=b-money+electronic+cash+anonymous&filter=from-pub-date%3A1993%2Cuntil-pub-date%3A2008&rows=150&mailto=research%40example.org",
+    "status": "ERROR: HTTP Error 429: Too Many Requests",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T08:44:03.339531+00:00"
+  },
+  {
+    "file": "cr_kw_ecash_double_spend.json",
+    "url": "https://api.crossref.org/works?query=electronic+cash+double+spending+blind+signature&filter=from-pub-date%3A1993%2Cuntil-pub-date%3A2008&rows=150&mailto=research%40example.org",
+    "status": "ERROR: HTTP Error 429: Too Many Requests",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T08:44:08.253167+00:00"
+  },
+  {
+    "file": "cr_kw_digital_timestamp.json",
+    "url": "https://api.crossref.org/works?query=digital+timestamping+cryptographic+hash+chain&filter=from-pub-date%3A1993%2Cuntil-pub-date%3A2008&rows=150&mailto=research%40example.org",
+    "status": "ERROR: HTTP Error 429: Too Many Requests",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T08:44:12.980129+00:00"
+  },
+  {
+    "file": "cr_kw_ecash_p2p.json",
+    "url": "https://api.crossref.org/works?query=digital+cash+peer-to-peer+micropayment&filter=from-pub-date%3A1993%2Cuntil-pub-date%3A2008&rows=150&mailto=research%40example.org",
+    "status": "ERROR: HTTP Error 429: Too Many Requests",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T08:44:17.701496+00:00"
+  },
+  {
+    "file": "cr_venue_fc.json",
+    "url": "https://api.crossref.org/works?query.container-title=Financial+Cryptography&filter=from-pub-date%3A1996%2Cuntil-pub-date%3A2008%2Ctype%3Aproceedings-article&rows=500&mailto=research%40example.org",
+    "status": "ERROR: HTTP Error 429: Too Many Requests",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T08:44:22.453893+00:00"
+  },
+  {
+    "file": "cr_venue_iptps.json",
+    "url": "https://api.crossref.org/works?query.container-title=Peer-to-Peer+Systems&filter=from-pub-date%3A1996%2Cuntil-pub-date%3A2008%2Ctype%3Aproceedings-article&rows=500&mailto=research%40example.org",
+    "status": "ERROR: HTTP Error 429: Too Many Requests",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T08:44:27.564731+00:00"
+  },
+  {
+    "file": "cr_venue_pet.json",
+    "url": "https://api.crossref.org/works?query.container-title=Privacy+Enhancing+Technologies&filter=from-pub-date%3A1996%2Cuntil-pub-date%3A2008%2Ctype%3Aproceedings-article&rows=500&mailto=research%40example.org",
+    "status": 200,
+    "bytes": 1808450,
+    "sha256": "4edacfda6032c8241758c4bfc98b6e6939e7495ab14d01f47c46bc4d97a3122d",
+    "fetched_utc": "2026-12-29T08:44:36.302583+00:00"
+  },
+  {
+    "file": "cr_venue_ec.json",
+    "url": "https://api.crossref.org/works?query.container-title=Electronic+Commerce&filter=from-pub-date%3A1996%2Cuntil-pub-date%3A2008%2Ctype%3Aproceedings-article&rows=500&mailto=research%40example.org",
+    "status": "ERROR: HTTP Error 429: Too Many Requests",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T08:44:41.865301+00:00"
+  },
+  {
+    "file": "weis_archive.html",
+    "url": "https://econinfosec.org/weis-archive/",
+    "status": 200,
+    "bytes": 31887,
+    "sha256": "cedcca09444059de8dc5ff68ec7cc45c54cdfbde9542475dcf9b1dc6a8762d1f",
+    "fetched_utc": "2026-12-29T08:44:43.408895+00:00"
+  },
+  {
+    "file": "eprint_1996.html",
+    "url": "https://eprint.iacr.org/1996/",
+    "status": 200,
+    "bytes": 40075,
+    "sha256": "d1b410fc717057231aff9ccd056de05c4ebdf13bd7583311b0fa41b5ddeb3939",
+    "fetched_utc": "2026-12-29T08:44:44.685353+00:00"
+  },
+  {
+    "file": "eprint_1997.html",
+    "url": "https://eprint.iacr.org/1997/",
+    "status": 200,
+    "bytes": 38969,
+    "sha256": "5fe202a29580bec2d287140fe318bfd644d911b4140eb05510d2c0b1a7f37ab7",
+    "fetched_utc": "2026-12-29T08:44:45.495427+00:00"
+  },
+  {
+    "file": "eprint_1998.html",
+    "url": "https://eprint.iacr.org/1998/",
+    "status": 200,
+    "bytes": 67348,
+    "sha256": "5f307b38871902e9a07db5796b3e6a89c609617dbd7f378f95a358dc989a1e6f",
+    "fetched_utc": "2026-12-29T08:44:46.308990+00:00"
+  },
+  {
+    "file": "eprint_1999.html",
+    "url": "https://eprint.iacr.org/1999/",
+    "status": 200,
+    "bytes": 56680,
+    "sha256": "377952f48c1c16704050172f544f99dcd93f96e764604c653b7445924abb7e6d",
+    "fetched_utc": "2026-12-29T08:44:47.144264+00:00"
+  },
+  {
+    "file": "eprint_2000.html",
+    "url": "https://eprint.iacr.org/2000/",
+    "status": 200,
+    "bytes": 156086,
+    "sha256": "c0b20dc02b46f310e9f49df200c2c9386e0c033ff05cec5d6a46cf9aa18ed566",
+    "fetched_utc": "2026-12-29T08:44:47.937090+00:00"
+  },
+  {
+    "file": "eprint_2001.html",
+    "url": "https://eprint.iacr.org/2001/",
+    "status": 200,
+    "bytes": 230320,
+    "sha256": "4ea4b6db8c2805dfc1adce8bf17136581a2fcf4f250463325574fdf916da2a9a",
+    "fetched_utc": "2026-12-29T08:44:48.884586+00:00"
+  },
+  {
+    "file": "eprint_2002.html",
+    "url": "https://eprint.iacr.org/2002/",
+    "status": 200,
+    "bytes": 209719,
+    "sha256": "7722c4d3395a22fd2523537f24835dd2b4d458c1bd460ecef348ed1d13a45293",
+    "fetched_utc": "2026-12-29T08:44:49.714294+00:00"
+  },
+  {
+    "file": "eprint_2003.html",
+    "url": "https://eprint.iacr.org/2003/",
+    "status": 200,
+    "bytes": 221503,
+    "sha256": "6f0d163f54639d516e39ca9654003fdbbf5e9c8b19dfb9ff3e313179d70f1fe8",
+    "fetched_utc": "2026-12-29T08:44:51.297206+00:00"
+  },
+  {
+    "file": "eprint_2004.html",
+    "url": "https://eprint.iacr.org/2004/",
+    "status": 200,
+    "bytes": 219828,
+    "sha256": "10994eaaebe31efbcb1d8be3e31c1a3adf96407fe8ed65e9d7d5e51cf690253c",
+    "fetched_utc": "2026-12-29T08:44:52.206028+00:00"
+  },
+  {
+    "file": "eprint_2005.html",
+    "url": "https://eprint.iacr.org/2005/",
+    "status": 200,
+    "bytes": 222246,
+    "sha256": "07b93656fbc840fac24ded511d26be790d733c6b121a3272e31784ec63b353ef",
+    "fetched_utc": "2026-12-29T08:44:52.994499+00:00"
+  },
+  {
+    "file": "eprint_2006.html",
+    "url": "https://eprint.iacr.org/2006/",
+    "status": 200,
+    "bytes": 223011,
+    "sha256": "a2958ec4396872d6af0996b699ae2f6aaf5e2cf8f7cad051464aaca821608252",
+    "fetched_utc": "2026-12-29T08:44:53.880101+00:00"
+  },
+  {
+    "file": "eprint_2007.html",
+    "url": "https://eprint.iacr.org/2007/",
+    "status": 200,
+    "bytes": 225117,
+    "sha256": "adb5d0647eac9e2bc71bf133a24b150b3e5b07dd93b5808b56bb2a547695bbed",
+    "fetched_utc": "2026-12-29T08:44:55.517526+00:00"
+  },
+  {
+    "file": "eprint_2008.html",
+    "url": "https://eprint.iacr.org/2008/",
+    "status": 200,
+    "bytes": 226710,
+    "sha256": "46c2bb37e95ff0e99e97942b6ecf2bf39ed59fb969f6adac8e6bf5fb15330973",
+    "fetched_utc": "2026-12-29T08:44:56.344605+00:00"
+  },
+  {
+    "file": "mit_mit_ecash.json",
+    "url": "https://dspace.mit.edu/server/api/discover/search/objects?query=electronic+cash+OR+digital+cash+OR+micropayment&size=100",
+    "status": 200,
+    "bytes": 1239467,
+    "sha256": "a93511f6f3edd8921f0adee31fad98356cb611410020b74925a0c2ba4383823c",
+    "fetched_utc": "2026-12-29T08:44:58.397808+00:00"
+  },
+  {
+    "file": "mit_mit_p2p.json",
+    "url": "https://dspace.mit.edu/server/api/discover/search/objects?query=peer-to-peer+security+OR+peer-to-peer+anonymity+OR+peer-to-peer+routing&size=100",
+    "status": 200,
+    "bytes": 1258911,
+    "sha256": "0b7cc6ac5255458474eca7d6bd36f837944f3b9670b349d45889ad5fcd887964",
+    "fetched_utc": "2026-12-29T08:45:00.985915+00:00"
+  },
+  {
+    "file": "mit_mit_crypto_ts.json",
+    "url": "https://dspace.mit.edu/server/api/discover/search/objects?query=cryptography+timestamping+OR+elliptic+curve+OR+anonymous+payment+OR+blind+signature&size=100",
+    "status": 200,
+    "bytes": 1241200,
+    "sha256": "e0d9d0410df654ef746f82129ba64cc2cfcfbc45d7144a71ebe17174c430c70b",
+    "fetched_utc": "2026-12-29T08:45:03.133657+00:00"
+  },
+  {
+    "file": "mit_mit_byzantine.json",
+    "url": "https://dspace.mit.edu/server/api/discover/search/objects?query=byzantine+fault+tolerance+OR+distributed+consensus&size=100",
+    "status": 200,
+    "bytes": 1195706,
+    "sha256": "e79f390359f3d1b2a3966acb8dceb2c8e7d45366bc186a5e7784dcf5a8d0145e",
+    "fetched_utc": "2026-12-29T08:45:05.551539+00:00"
+  },
+  {
+    "file": "putnam_index.html",
+    "url": "https://kskedlaya.org/putnam-archive/",
+    "status": 200,
+    "bytes": 18993,
+    "sha256": "08340baba914e619270391fc2dc66f97a950778d41a339a56890368a15dfe49a",
+    "fetched_utc": "2026-12-29T08:45:06.671944+00:00"
+  },
+  {
+    "file": "arxiv_cscr_cash_p2p.xml",
+    "url": "https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.DC%29+AND+%28all%3A%22electronic+cash%22+OR+all%3A%22digital+cash%22+OR+all%3Ahashcash+OR+all%3Atimestamping+OR+all%3A%22peer-to-peer%22+OR+all%3Abyzantine+OR+all%3Amicropayment%29&start=0&max_results=500&sortBy=submittedDate&sortOrder=ascending",
+    "status": 200,
+    "bytes": 1036449,
+    "sha256": "f5c0355ff9b68a13065f723b1ad02471c56a9eeab07c502e4a1a47d4da1c01ac",
+    "fetched_utc": "2026-12-29T08:45:14.389736+00:00"
+  },
+  {
+    "file": "arxiv_cscr_ecc_anon.xml",
+    "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.CR+AND+%28all%3A%22elliptic+curve%22+OR+all%3Aanonymous+OR+all%3A%22blind+signature%22+OR+all%3A%22proof+of+work%22+OR+all%3Amerkle%29&start=0&max_results=500&sortBy=submittedDate&sortOrder=ascending",
+    "status": 200,
+    "bytes": 964394,
+    "sha256": "15020c8eda667c6f7bee215b79b549d4edb42c150d74672a7b3730d89aa3ffb9",
+    "fetched_utc": "2026-12-29T08:45:21.770111+00:00"
+  },
+  {
+    "file": "arxiv_prob_econ.xml",
+    "url": "https://export.arxiv.org/api/query?search_query=%28cat%3Amath.PR+OR+cat%3Aq-fin%2A+OR+cat%3Acs.GT%29+AND+%28all%3Acryptography+OR+all%3A%22electronic+cash%22+OR+all%3A%22digital+cash%22+OR+all%3A%22gambler%27s+ruin%22+OR+all%3A%22peer-to-peer%22+OR+all%3Amechanism+OR+all%3Aauction%29&start=0&max_results=500&sortBy=submittedDate&sortOrder=ascending",
+    "status": 200,
+    "bytes": 986075,
+    "sha256": "857f424eef7416ab5c575e9f5650f97d26a969cdc457363ac8427e4c405c7c18",
+    "fetched_utc": "2026-12-29T08:45:29.017701+00:00"
+  },
+  {
+    "file": "ocmeta_batch_00.json",
+    "url": "https://opencitations.net/meta/api/v1/metadata/doi:10.1002%2F047134608x.w4202__doi:10.1002%2F9780470443521.ch12__doi:10.1002%2Fecja.4410730503__doi:10.1002%2Fsec.60__doi:10.1007%2F0-306-46998-7_10__doi:10.1007%2F1-4020-8070-0_4__doi:10.1007%2F10719724_9__doi:10.1007%2F10721064_27__doi:10.1007%2F10929179_46__doi:10.1007%2F10958513_2",
+    "status": 200,
+    "bytes": 6808,
+    "sha256": "8e787b6f2d1d2355dec73a351554dcbd559d345b52218131f8e1cf1ab5eef5b8",
+    "fetched_utc": "2026-12-29T08:47:10.990697+00:00"
+  },
+  {
+    "file": "ocmeta_batch_01.json",
+    "url": "https://opencitations.net/meta/api/v1/metadata/doi:10.1007%2F11507840_20__doi:10.1007%2F11533733_17__doi:10.1007%2F11537878_8__doi:10.1007%2F11552055_40__doi:10.1007%2F11556992_26__doi:10.1007%2F11596042_92__doi:10.1007%2F11596370_5__doi:10.1007%2F11689522_27__doi:10.1007%2F11733836_30__doi:10.1007%2F11745853_5",
+    "status": 200,
+    "bytes": 8297,
+    "sha256": "b99341099172cc50a9824fb04cec53fe848fa60672f2726ddd881f2b825f8d84",
+    "fetched_utc": "2026-12-29T08:47:15.964941+00:00"
+  },
+  {
+    "file": "ocmeta_batch_02.json",
+    "url": "https://opencitations.net/meta/api/v1/metadata/doi:10.1007%2F11751595_43__doi:10.1007%2F11751595_53__doi:10.1007%2F11766155_35__doi:10.1007%2F11767480_4__doi:10.1007%2F11774716_5__doi:10.1007%2F11807964_29__doi:10.1007%2F11807964_31__doi:10.1007%2F11814856_48__doi:10.1007%2F11824633_22__doi:10.1007%2F11847083_26",
+    "status": 200,
+    "bytes": 8423,
+    "sha256": "d280be96ffe92d84cbb4e7a5ff96e84a5d9320165c678953ad83d7444f6686d8",
+    "fetched_utc": "2026-12-29T08:47:21.516126+00:00"
+  },
+  {
+    "file": "ocmeta_batch_03.json",
+    "url": "https://opencitations.net/meta/api/v1/metadata/doi:10.1007%2F11958239_14__doi:10.1007%2F3-540-36532-x_6__doi:10.1007%2F3-540-36563-x_20__doi:10.1007%2F3-540-44586-2_29__doi:10.1007%2F3-540-45370-9_13__doi:10.1007%2F3-540-45446-2_24__doi:10.1007%2F3-540-45760-7_17__doi:10.1007%2F3-540-45811-5_28__doi:10.1007%2F3-540-45811-5_29__doi:10.1007%2F3-540-46088-8_1",
+    "status": 200,
+    "bytes": 7365,
+    "sha256": "631ce25a49c92063ea5b1ee30c9f205107437bfc8db00a64c56e00cd0cf5a9a3",
+    "fetched_utc": "2026-12-29T08:47:26.763783+00:00"
+  },
+  {
+    "file": "ocmeta_batch_04.json",
+    "url": "https://opencitations.net/meta/api/v1/metadata/doi:10.1007%2F3-540-46766-1_38__doi:10.1007%2F3-540-46877-3_39__doi:10.1007%2F3-540-47555-9_30__doi:10.1007%2F3-540-47719-5_29__doi:10.1007%2F3-540-47870-1_11__doi:10.1007%2F3-540-48071-4_2__doi:10.1007%2F3-540-48184-2_18__doi:10.1007%2F3-540-48285-7_24__doi:10.1007%2F3-540-48390-x_5__doi:10.1007%2F3-540-48405-1_35",
+    "status": 200,
+    "bytes": 7488,
+    "sha256": "b480ac02412c33b9652c578ca74d8334dda9b548fd2677e489785fc3a19ea841",
+    "fetched_utc": "2026-12-29T08:47:32.499243+00:00"
+  },
+  {
+    "file": "ocmeta_batch_05.json",
+    "url": "https://opencitations.net/meta/api/v1/metadata/doi:10.1007%2F3-540-48749-2_12__doi:10.1007%2F3-540-48892-8_6__doi:10.1007%2F3-540-48969-x_7__doi:10.1007%2F3-540-49162-7_23__doi:10.1007%2F3-540-57341-0_54__doi:10.1007%2F3-540-61770-1_32__doi:10.1007%2F3-540-62494-5_15__doi:10.1007%2F3-540-69710-1_11__doi:10.1007%2F978-0-387-35612-9_2__doi:10.1007%2F978-0-387-35612-9_22",
+    "status": 200,
+    "bytes": 7415,
+    "sha256": "1430157d19d57a51aa2f788b797968353dc150ab48cecfaf7a52ffb33bd4aa37",
+    "fetched_utc": "2026-12-29T08:47:37.585724+00:00"
+  },
+  {
+    "file": "ocmeta_batch_06.json",
+    "url": "https://opencitations.net/meta/api/v1/metadata/doi:10.1007%2F978-0-387-72367-9_14__doi:10.1007%2F978-1-4613-9323-8_24__doi:10.1007%2F978-3-322-89817-3_4__doi:10.1007%2F978-3-540-24632-9_27__doi:10.1007%2F978-3-540-24747-0_24__doi:10.1007%2F978-3-540-25980-0_26__doi:10.1007%2F978-3-540-27809-2_3__doi:10.1007%2F978-3-540-28628-8_28__doi:10.1007%2F978-3-540-30073-1_4__doi:10.1007%2F978-3-540-30079-3_26",
+    "status": 200,
+    "bytes": 7652,
+    "sha256": "64b98f684fd3bdf6091ecb32931c214b9d466aeb5333965339591925a08c5a10",
+    "fetched_utc": "2026-12-29T08:47:42.321931+00:00"
+  },
+  {
+    "file": "ocmeta_batch_07.json",
+    "url": "https://opencitations.net/meta/api/v1/metadata/doi:10.1007%2F978-3-540-30108-0_11__doi:10.1007%2F978-3-540-30121-9_83__doi:10.1007%2F978-3-540-30183-7_4__doi:10.1007%2F978-3-540-30539-2_35__doi:10.1007%2F978-3-540-30582-8_86__doi:10.1007%2F978-3-540-31979-5_31__doi:10.1007%2F978-3-540-39650-5_12__doi:10.1007%2F978-3-540-39962-9_93__doi:10.1007%2F978-3-540-46588-1_20__doi:10.1007%2F978-3-540-47942-0_19",
+    "status": 200,
+    "bytes": 8023,
+    "sha256": "1ce15a0739af7dd31e5ad258817f512296a1a490fcc45d6dcf47ecbb3f488c09",
+    "fetched_utc": "2026-12-29T08:47:47.445283+00:00"
+  },
+  {
+    "file": "ocmeta_batch_08.json",
+    "url": "https://opencitations.net/meta/api/v1/metadata/doi:10.1007%2F978-3-540-75670-5_9__doi:10.1007%2F978-3-540-79409-7_13__doi:10.1007%2F978-3-540-85361-9_12__doi:10.1007%2F978-3-540-85893-5_10__doi:10.1007%2F978-3-540-88313-5_6__doi:10.1007%2F978-3-540-88625-9_19__doi:10.1007%2F978-3-540-88733-1_18__doi:10.1007%2F978-3-540-89862-7_8__doi:10.1007%2F978-3-7091-2786-5_19__doi:10.1007%2F978-94-015-9978-8_4",
+    "status": 200,
+    "bytes": 7918,
+    "sha256": "e336071f0db15c8d80b05cff40f703e0a9075b99717cb062a361aeeda6e83684",
+    "fetched_utc": "2026-12-29T08:47:52.450322+00:00"
+  },
+  {
+    "file": "ocmeta_batch_09.json",
+    "url": "https://opencitations.net/meta/api/v1/metadata/doi:10.1007%2Fbf00124891__doi:10.1007%2Fbf03219928__doi:10.1007%2Fbfb0013889__doi:10.1007%2Fbfb0052227__doi:10.1007%2Fbfb0055749__doi:10.1007%2Fs10207-004-0061-9__doi:10.1007%2Fs10660-008-9017-x__doi:10.1016%2Fb978-012088469-8.50046-2__doi:10.1016%2Fj.adhoc.2007.02.001__doi:10.1016%2Fj.amc.2004.10.094",
+    "status": 200,
+    "bytes": 6865,
+    "sha256": "c6897b509923e5ef6a6e6e2d2fd359d7ec0f300c49cb45c1f016fcb11317857d",
+    "fetched_utc": "2026-12-29T08:47:57.484300+00:00"
+  },
+  {
+    "file": "ocmeta_batch_10.json",
+    "url": "https://opencitations.net/meta/api/v1/metadata/doi:10.1016%2Fj.comcom.2006.08.006__doi:10.1016%2Fj.comcom.2007.04.009__doi:10.1016%2Fj.comnet.2005.11.007__doi:10.1016%2Fj.comnet.2007.04.001__doi:10.1016%2Fj.elerap.2005.12.003__doi:10.1016%2Fj.ic.2006.02.007__doi:10.1016%2Fj.jcss.2003.10.003__doi:10.1016%2Fj.jcss.2006.01.001__doi:10.1016%2Fj.simpat.2003.10.003__doi:10.1016%2Fj.tcs.2007.07.021",
+    "status": 200,
+    "bytes": 7041,
+    "sha256": "c7f7be995d8f94763be6d2155d4f125d123ba8c7370d030d94fddc98db252a10",
+    "fetched_utc": "2026-12-29T08:48:02.492352+00:00"
+  },
+  {
+    "file": "ocmeta_batch_11.json",
+    "url": "https://opencitations.net/meta/api/v1/metadata/doi:10.1016%2Fs0140-3664%2800%2900253-x__doi:10.1016%2Fs0140-3664%2899%2900031-6__doi:10.1016%2Fs0167-4048%2800%2906029-6__doi:10.1016%2Fs0167-4048%2801%2900313-3__doi:10.1016%2Fs0169-7552%2898%2900068-3__doi:10.1016%2Fs1570-8705%2803%2900019-2__doi:10.1023%2Fa%3A1011403312992__doi:10.1023%2Fb%3Aelec.0000045976.24984.48__doi:10.1049%2Fel%3A19971085__doi:10.1049%2Fip-cdt%3A20000888",
+    "status": 200,
+    "bytes": 6612,
+    "sha256": "456af3aabb2628772086ce09200ebd658da856eae7766e3349379eb297be284a",
+    "fetched_utc": "2026-12-29T08:48:07.562581+00:00"
+  },
+  {
+    "file": "ocmeta_batch_12.json",
+    "url": "https://opencitations.net/meta/api/v1/metadata/doi:10.1049%2Fip-vis%3A20020372__doi:10.1080%2F00987913.1995.10764273__doi:10.1080%2F02564602.2002.11417010__doi:10.1108%2Fs0065-2830%281995%290000019010__doi:10.1109%2F49.780355__doi:10.1109%2F5.771069__doi:10.1109%2F69.273037__doi:10.1109%2Faina.2008.111__doi:10.1109%2Fapcc.1999.820427__doi:10.1109%2Fares.2006.108",
+    "status": 200,
+    "bytes": 6746,
+    "sha256": "bc142c78d0e932db48c4dca1a0c6de3361c9658302d3cd427238d28e29ede1aa",
+    "fetched_utc": "2026-12-29T08:48:12.602053+00:00"
+  },
+  {
+    "file": "ocmeta_batch_13.json",
+    "url": "https://opencitations.net/meta/api/v1/metadata/doi:10.1109%2Fares.2008.126__doi:10.1109%2Fccgrid.2008.98__doi:10.1109%2Fcolcom.2006.361904__doi:10.1109%2Fcomst.2005.1593277__doi:10.1109%2Fcomst.2008.4625802__doi:10.1109%2Fcrisis.2008.4757479__doi:10.1109%2Fdsn.2007.9__doi:10.1109%2Feit.2008.4554258__doi:10.1109%2Ficc.2006.255109__doi:10.1109%2Ficc.2006.255122",
+    "status": 200,
+    "bytes": 6911,
+    "sha256": "006972ddba5885c7abb67015010a2edff36f355d266a5a95b3a72f11e87f8ebc",
+    "fetched_utc": "2026-12-29T08:48:17.754470+00:00"
+  },
+  {
+    "file": "ocmeta_batch_14.json",
+    "url": "https://opencitations.net/meta/api/v1/metadata/doi:10.1109%2Ficc.2006.255641__doi:10.1109%2Ficc.2008.292__doi:10.1109%2Ficdcs.2008.20__doi:10.1109%2Ficdew.2006.155__doi:10.1109%2Ficds.2007.26__doi:10.1109%2Ficme.2003.1221016__doi:10.1109%2Fieeegcc.2006.5686234__doi:10.1109%2Finfocom.2006.233__doi:10.1109%2Fipdps.2007.370249__doi:10.1109%2Fipsn.2008.12",
+    "status": 200,
+    "bytes": 6703,
+    "sha256": "ddc65d68c09eb4702a00922a3e87bfd11cbcba5676d487602f43b5f4fed74232",
+    "fetched_utc": "2026-12-29T08:48:22.841072+00:00"
+  },
+  {
+    "file": "ocmeta_batch_15.json",
+    "url": "https://opencitations.net/meta/api/v1/metadata/doi:10.1109%2Fisa.2008.54__doi:10.1109%2Fisi.2007.379522__doi:10.1109%2Fisi.2008.4565044__doi:10.1109%2Fissnip.2005.1595554__doi:10.1109%2Fiwqos.2007.376562__doi:10.1109%2Fjproc.2004.827358__doi:10.1109%2Fjsac.2005.861394__doi:10.1109%2Flcn.2008.4664310__doi:10.1109%2Flcomm.2007.061513__doi:10.1109%2Fmcom.2007.4290317",
+    "status": 200,
+    "bytes": 7106,
+    "sha256": "b8785175937f197011d2f39c8d1b4a9a643b10248228ccf464c0e8093b8587ae",
+    "fetched_utc": "2026-12-29T08:48:28.406502+00:00"
+  },
+  {
+    "file": "ocmeta_batch_16.json",
+    "url": "https://opencitations.net/meta/api/v1/metadata/doi:10.1109%2Fmobiquitous.2005.49__doi:10.1109%2Fmsp.2004.1__doi:10.1109%2Fmsp.2007.25__doi:10.1109%2Fpdp.2007.30__doi:10.1109%2Fsahcn.2007.4292834__doi:10.1109%2Fseccom.2007.4550372__doi:10.1109%2Fseccomw.2006.359564__doi:10.1109%2Fsecpri.1998.674825__doi:10.1109%2Fspca.2006.297488__doi:10.1109%2Ftdsc.2005.37",
+    "status": 200,
+    "bytes": 7324,
+    "sha256": "b0daf53cec373ba7590241755629bc5ee73a6dd0cb9aaca37386e1d2f9139704",
+    "fetched_utc": "2026-12-29T08:48:33.994019+00:00"
+  },
+  {
+    "file": "ocmeta_batch_17.json",
+    "url": "https://opencitations.net/meta/api/v1/metadata/doi:10.1109%2Ftmc.2006.12__doi:10.1109%2Ftvlsi.2007.912036__doi:10.1109%2Ftwc.2007.060255__doi:10.1109%2Fwowmom.2008.4594923__doi:10.1109%2Fwowmom.2008.4594927__doi:10.1136%2Fjamia.1996.97084514__doi:10.1142%2Fs0218194002000937__doi:10.1145%2F1062689.1062698__doi:10.1145%2F1089803.1089996__doi:10.1145%2F1102120.1102139",
+    "status": 200,
+    "bytes": 7205,
+    "sha256": "4ead94fb2b88728f256379d787cefa76b516121e1bd13c775f076cb5a9607287",
+    "fetched_utc": "2026-12-29T08:48:39.331458+00:00"
+  },
+  {
+    "file": "ocmeta_batch_18.json",
+    "url": "https://opencitations.net/meta/api/v1/metadata/doi:10.1145%2F1103022.1103037__doi:10.1145%2F1107622.1107625__doi:10.1145%2F1128817.1128840__doi:10.1145%2F1128817.1128864__doi:10.1145%2F1133572.1133585__doi:10.1145%2F1165389.945464__doi:10.1145%2F1180345.1180364__doi:10.1145%2F1180405.1180442__doi:10.1145%2F1217935.1217950__doi:10.1145%2F1218063.1217950",
+    "status": 200,
+    "bytes": 6988,
+    "sha256": "151ab202c5934fe58dfae7c7082822404b1602247867c48e910ef4e0472b69b2",
+    "fetched_utc": "2026-12-29T08:48:44.442853+00:00"
+  },
+  {
+    "file": "ocmeta_batch_19.json",
+    "url": "https://opencitations.net/meta/api/v1/metadata/doi:10.1145%2F1288783.1288786__doi:10.1145%2F1294261.1294280__doi:10.1145%2F1314354.1314364__doi:10.1145%2F1314466.1314479__doi:10.1145%2F1315245.1315294__doi:10.1145%2F1323293.1294280__doi:10.1145%2F1346281.1346284__doi:10.1145%2F1352533.1352546__doi:10.1145%2F1353534.1346284__doi:10.1145%2F1353535.1346284",
+    "status": 200,
+    "bytes": 7543,
+    "sha256": "d88e3120668b6c6e6f78998803310ab129d1ddfcf665ab0be5a2ea2a36192cb1",
+    "fetched_utc": "2026-12-29T08:48:49.398975+00:00"
+  },
+  {
+    "file": "ocmeta_batch_20.json",
+    "url": "https://opencitations.net/meta/api/v1/metadata/doi:10.1145%2F1353536.1346284__doi:10.1145%2F1368310.1368362__doi:10.1145%2F1389586.1389635__doi:10.1145%2F1412331.1412342__doi:10.1145%2F1456424.1456428__doi:10.1145%2F266420.266424__doi:10.1145%2F266420.266430__doi:10.1145%2F303297.303305__doi:10.1145%2F352600.352604__doi:10.1145%2F501983.501988",
+    "status": 200,
+    "bytes": 7227,
+    "sha256": "fca8fd170211d6327a979f40dae8f2de64c63ce17bd6f426c620e889183dcac8",
+    "fetched_utc": "2026-12-29T08:48:54.413963+00:00"
+  },
+  {
+    "file": "ocmeta_batch_21.json",
+    "url": "https://opencitations.net/meta/api/v1/metadata/doi:10.1145%2F505680.505684__doi:10.1145%2F511446.511517__doi:10.1145%2F779928.779963__doi:10.1145%2F881978.882002__doi:10.1145%2F945445.945464__doi:10.1145%2F94574.94579__doi:10.1145%2F948109.948133__doi:10.1145%2F958491.958521__doi:10.1201%2F9780849379253.ch16__doi:10.1201%2F9780849379253.ch7",
+    "status": 200,
+    "bytes": 6767,
+    "sha256": "0ab98f41475e51b362f6ece796165a94f94ea2e29904c2b6fe3bba9148a9ff53",
+    "fetched_utc": "2026-12-29T08:48:59.856761+00:00"
+  },
+  {
+    "file": "ocmeta_batch_22.json",
+    "url": "https://opencitations.net/meta/api/v1/metadata/doi:10.1201%2F9781420013610.pt3__doi:10.1201%2F9781420049763.ch97__doi:10.2139%2Fssrn.3440802__doi:10.2139%2Fssrn.348941__doi:10.3745%2Fkipstc.2002.9c.6.817__doi:10.3745%2Fkipstc.2005.12c.5.623",
+    "status": 200,
+    "bytes": 3697,
+    "sha256": "0e8d9f3e03a22737243ebcd0bb5e683a47105f73521bf4819470f0082ccdfc79",
+    "fetched_utc": "2026-12-29T08:49:05.021643+00:00"
+  },
+  {
+    "file": "putnam_1985.html",
+    "url": "https://kskedlaya.org/putnam-archive/putnam1985results.html",
+    "status": 200,
+    "bytes": 5201,
+    "sha256": "68a5554e2b4f6d6ac3869594c08bcfa148456b25ee994a2bd14ebd61e25868fc",
+    "fetched_utc": "2026-12-29T08:49:05.996199+00:00"
+  },
+  {
+    "file": "putnam_1986.html",
+    "url": "https://kskedlaya.org/putnam-archive/putnam1986results.html",
+    "status": 200,
+    "bytes": 8725,
+    "sha256": "091f35966b983c86327b577b06ddba12a3207a68d4bc963f9a233ef9418523ea",
+    "fetched_utc": "2026-12-29T08:49:06.909521+00:00"
+  },
+  {
+    "file": "putnam_1987.html",
+    "url": "https://kskedlaya.org/putnam-archive/putnam1987results.html",
+    "status": 200,
+    "bytes": 8887,
+    "sha256": "23bc3aebb5b70fb8fe2d9e9ac79b3d9ddf3fb3794b70cfad269f19b888d2d609",
+    "fetched_utc": "2026-12-29T08:49:07.874761+00:00"
+  },
+  {
+    "file": "putnam_1988.html",
+    "url": "https://kskedlaya.org/putnam-archive/putnam1988results.html",
+    "status": 200,
+    "bytes": 8795,
+    "sha256": "78406cd1a2b4b5d1601a98addbdc8e765324be3b37edbb1f65155dd2b8545677",
+    "fetched_utc": "2026-12-29T08:49:08.968592+00:00"
+  },
+  {
+    "file": "putnam_1994.html",
+    "url": "https://kskedlaya.org/putnam-archive/putnam1994results.html",
+    "status": 200,
+    "bytes": 5450,
+    "sha256": "cf281940940737b68f4d86fa3552424fe82b5c710b5a8e917605a64f6b441b75",
+    "fetched_utc": "2026-12-29T08:49:10.272371+00:00"
+  },
+  {
+    "file": "putnam_1995.html",
+    "url": "https://kskedlaya.org/putnam-archive/putnam1995results.html",
+    "status": 200,
+    "bytes": 6455,
+    "sha256": "71e7d802efad55813ae3ef9800d85cf99a3221e6a85c1fddc0cf6472cc61068f",
+    "fetched_utc": "2026-12-29T08:49:11.143509+00:00"
+  },
+  {
+    "file": "putnam_1996.html",
+    "url": "https://kskedlaya.org/putnam-archive/putnam1996results.html",
+    "status": 200,
+    "bytes": 6347,
+    "sha256": "d61edd7453af46628cb107a57fb0191c487a0c21aea00565834f591824d28a8f",
+    "fetched_utc": "2026-12-29T08:49:12.117553+00:00"
+  },
+  {
+    "file": "putnam_1997.html",
+    "url": "https://kskedlaya.org/putnam-archive/putnam1997results.html",
+    "status": 200,
+    "bytes": 6501,
+    "sha256": "f22252a3f61340adf3cee6d3151f77d05609dcf0d62da7b05f13d184628263fa",
+    "fetched_utc": "2026-12-29T08:49:12.994336+00:00"
+  },
+  {
+    "file": "putnam_1998.html",
+    "url": "https://kskedlaya.org/putnam-archive/putnam1998results.html",
+    "status": 200,
+    "bytes": 7848,
+    "sha256": "f3d27b910b986861813bd4f6f86742c06af9d7ecb372f3bf147aa75f3a96a824",
+    "fetched_utc": "2026-12-29T08:49:13.935694+00:00"
+  },
+  {
+    "file": "putnam_1999.html",
+    "url": "https://kskedlaya.org/putnam-archive/putnam1999results.html",
+    "status": 200,
+    "bytes": 8096,
+    "sha256": "35407489e23e45afd2774a0d3f85e38d72c8d99a37e368b05517c31084ce0da6",
+    "fetched_utc": "2026-12-29T08:49:14.815764+00:00"
+  },
+  {
+    "file": "putnam_2000.html",
+    "url": "https://kskedlaya.org/putnam-archive/putnam2000results.html",
+    "status": 200,
+    "bytes": 8225,
+    "sha256": "680dcc67910fdcb93d170f57cb9cefcb69adb1fd157ee7c2ede6857049f211f6",
+    "fetched_utc": "2026-12-29T08:49:15.798378+00:00"
+  },
+  {
+    "file": "eprint_2001_off100.html",
+    "url": "https://eprint.iacr.org/2001/?offset=100",
+    "status": 200,
+    "bytes": 38488,
+    "sha256": "57db24a19792dfd4b7e8817111e86be3d036ff59a6f3d7865ea9a9b42cf15e4d",
+    "fetched_utc": "2026-12-29T08:49:16.894292+00:00"
+  },
+  {
+    "file": "eprint_2002_off100.html",
+    "url": "https://eprint.iacr.org/2002/?offset=100",
+    "status": 200,
+    "bytes": 216581,
+    "sha256": "54ca7e7d99ba768f4165104bbde3ae410a9962324ad1656555ded5fbfbeb8bc4",
+    "fetched_utc": "2026-12-29T08:49:18.160471+00:00"
+  },
+  {
+    "file": "eprint_2003_off100.html",
+    "url": "https://eprint.iacr.org/2003/?offset=100",
+    "status": 200,
+    "bytes": 219956,
+    "sha256": "525b8812fb8e013f0802ebf38d7ffd3a9a1b0f5c0eef5f7e44a51d668a035e4c",
+    "fetched_utc": "2026-12-29T08:49:19.232128+00:00"
+  },
+  {
+    "file": "eprint_2003_off200.html",
+    "url": "https://eprint.iacr.org/2003/?offset=200",
+    "status": 200,
+    "bytes": 144556,
+    "sha256": "cd23b93ab8473a8c996938dc5d74f1bcc2c96b1fd0d609e5204be33027d5ca88",
+    "fetched_utc": "2026-12-29T08:49:20.301273+00:00"
+  },
+  {
+    "file": "eprint_2004_off100.html",
+    "url": "https://eprint.iacr.org/2004/?offset=100",
+    "status": 200,
+    "bytes": 217868,
+    "sha256": "122bae6bd498f75e253f714c832452114ed4f886a8cdbf5a4c82824cd7c4b7a5",
+    "fetched_utc": "2026-12-29T08:49:21.325938+00:00"
+  },
+  {
+    "file": "eprint_2004_off300.html",
+    "url": "https://eprint.iacr.org/2004/?offset=300",
+    "status": 200,
+    "bytes": 171198,
+    "sha256": "9cca82f688ecda49b7804d3d411a65c54d12ee30f6cf09d1215affbcae44cf93",
+    "fetched_utc": "2026-12-29T08:49:22.543530+00:00"
+  },
+  {
+    "file": "eprint_2005_off100.html",
+    "url": "https://eprint.iacr.org/2005/?offset=100",
+    "status": 200,
+    "bytes": 219925,
+    "sha256": "2d8fb808210d37dca3d2801a726444742bb05d78f5d0ba0fdfacfe6d45310c62",
+    "fetched_utc": "2026-12-29T08:49:23.490568+00:00"
+  },
+  {
+    "file": "eprint_2005_off400.html",
+    "url": "https://eprint.iacr.org/2005/?offset=400",
+    "status": 200,
+    "bytes": 150025,
+    "sha256": "3f172a104d688c49f6f7452398e231305430fdac0e9bc912e4e6bc1ed1286c36",
+    "fetched_utc": "2026-12-29T08:49:24.515920+00:00"
+  },
+  {
+    "file": "eprint_2006_off100.html",
+    "url": "https://eprint.iacr.org/2006/?offset=100",
+    "status": 200,
+    "bytes": 225359,
+    "sha256": "74c5d34da1eedf59ac84d73f7ac3e0f76e12307fc2efdb7a909903e598170978",
+    "fetched_utc": "2026-12-29T08:49:25.535375+00:00"
+  },
+  {
+    "file": "eprint_2006_off400.html",
+    "url": "https://eprint.iacr.org/2006/?offset=400",
+    "status": 200,
+    "bytes": 194554,
+    "sha256": "35d9268fd737db758654d41dbbafbedd52739e8fa7323a0ca0e59167ef5d7594",
+    "fetched_utc": "2026-12-29T08:49:26.713256+00:00"
+  },
+  {
+    "file": "eprint_2007_off100.html",
+    "url": "https://eprint.iacr.org/2007/?offset=100",
+    "status": 200,
+    "bytes": 231245,
+    "sha256": "b21ecdaf74000b580ee03c8d166951d446312a79418a606d5affbf2fa61c5562",
+    "fetched_utc": "2026-12-29T08:49:28.154105+00:00"
+  },
+  {
+    "file": "eprint_2007_off400.html",
+    "url": "https://eprint.iacr.org/2007/?offset=400",
+    "status": 200,
+    "bytes": 191983,
+    "sha256": "563997605daf37ded642f82ea5f12e92e3df7d798e645f23c79a491f1aa3f69f",
+    "fetched_utc": "2026-12-29T08:49:29.391802+00:00"
+  },
+  {
+    "file": "eprint_2008_off100.html",
+    "url": "https://eprint.iacr.org/2008/?offset=100",
+    "status": 200,
+    "bytes": 232945,
+    "sha256": "8c1284311b8a7fd516262897d7ca1c5cc6d3cbc551677f2934bb4bc331f95aea",
+    "fetched_utc": "2026-12-29T08:49:30.714747+00:00"
+  },
+  {
+    "file": "eprint_2008_off500.html",
+    "url": "https://eprint.iacr.org/2008/?offset=500",
+    "status": 200,
+    "bytes": 107507,
+    "sha256": "bd944ed175d0e72f4461faa8fbf4d40634c99ea2677c7f5d8a0f2f3289b56a4c",
+    "fetched_utc": "2026-12-29T08:49:31.593107+00:00"
+  },
+  {
+    "file": "official_fc97.html",
+    "url": "https://ifca.ai/fc97/program.html",
+    "status": "ERROR: HTTP Error 404: Not Found",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T08:49:32.997554+00:00"
+  },
+  {
+    "file": "official_fc98.html",
+    "url": "https://ifca.ai/fc98/program.html",
+    "status": "ERROR: HTTP Error 404: Not Found",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T08:49:34.182751+00:00"
+  },
+  {
+    "file": "official_fc99.html",
+    "url": "https://ifca.ai/fc99/program.html",
+    "status": "ERROR: HTTP Error 404: Not Found",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T08:49:35.321889+00:00"
+  },
+  {
+    "file": "official_fc00.html",
+    "url": "https://ifca.ai/fc00/program.html",
+    "status": 200,
+    "bytes": 4919,
+    "sha256": "628f37cde5984a3a034d18539c44237284484e73b1ae6871702943eaeb446c7a",
+    "fetched_utc": "2026-12-29T08:49:36.479323+00:00"
+  },
+  {
+    "file": "official_fc01.html",
+    "url": "https://ifca.ai/fc01/program.html",
+    "status": "ERROR: HTTP Error 404: Not Found",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T08:49:37.849794+00:00"
+  },
+  {
+    "file": "official_fc02.html",
+    "url": "https://ifca.ai/fc02/program.html",
+    "status": 200,
+    "bytes": 12993,
+    "sha256": "2169808ed87a5f9feeef7314c830cfaa279fc2a295048927bb498f1c75190755",
+    "fetched_utc": "2026-12-29T08:49:39.100424+00:00"
+  },
+  {
+    "file": "official_fc03.html",
+    "url": "https://ifca.ai/fc03/program.html",
+    "status": "ERROR: HTTP Error 404: Not Found",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T08:49:40.394663+00:00"
+  },
+  {
+    "file": "official_fc04.html",
+    "url": "https://ifca.ai/fc04/program.html",
+    "status": "ERROR: HTTP Error 404: Not Found",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T08:49:41.627015+00:00"
+  },
+  {
+    "file": "official_fc05.html",
+    "url": "https://ifca.ai/fc05/program.html",
+    "status": 200,
+    "bytes": 13790,
+    "sha256": "f104718ef612a7638da448d48e21f305910cfaad053bb788637133a33ee71a48",
+    "fetched_utc": "2026-12-29T08:49:42.831330+00:00"
+  },
+  {
+    "file": "official_fc06.html",
+    "url": "https://ifca.ai/fc06/program.html",
+    "status": 200,
+    "bytes": 5184,
+    "sha256": "6718a42b63e2050687f7d08b665a24e5ba2e68ba3ad9c920104effba96491ee0",
+    "fetched_utc": "2026-12-29T08:49:44.144492+00:00"
+  },
+  {
+    "file": "official_fc07.html",
+    "url": "https://ifca.ai/fc07/program.html",
+    "status": 200,
+    "bytes": 15251,
+    "sha256": "3b5f144d20d31bdfdbd61645e106032a6e01fb892c0e3bcfdfc45937fbdfd7f6",
+    "fetched_utc": "2026-12-29T08:49:45.572942+00:00"
+  },
+  {
+    "file": "official_fc08.html",
+    "url": "https://ifca.ai/fc08/program.html",
+    "status": 200,
+    "bytes": 25314,
+    "sha256": "bc363c0d322a77d9c713253be4800c5b6ceb7503da2c08a00a7e629e81938d9f",
+    "fetched_utc": "2026-12-29T08:49:47.030819+00:00"
+  },
+  {
+    "file": "official_pet2000.html",
+    "url": "https://petsymposium.org/2000/program.php",
+    "status": "ERROR: HTTP Error 404: Not Found",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T08:49:48.054060+00:00"
+  },
+  {
+    "file": "official_pet2000_idx.html",
+    "url": "https://petsymposium.org/2000/",
+    "status": 200,
+    "bytes": 3663,
+    "sha256": "be5ae747b81d2aefbd7f04259a9337ff9f4a0a176552bbb75b6439b020e26c4e",
+    "fetched_utc": "2026-12-29T08:49:48.930498+00:00"
+  },
+  {
+    "file": "official_pet2001.html",
+    "url": "https://petsymposium.org/2001/program.php",
+    "status": "ERROR: HTTP Error 404: Not Found",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T08:49:49.982804+00:00"
+  },
+  {
+    "file": "official_pet2001_idx.html",
+    "url": "https://petsymposium.org/2001/",
+    "status": 200,
+    "bytes": 113,
+    "sha256": "3335da35721c482e9db5d2bb601a1dc42a04904e200d7f93344c118dcdbdcd64",
+    "fetched_utc": "2026-12-29T08:49:50.900403+00:00"
+  },
+  {
+    "file": "official_pet2002.html",
+    "url": "https://petsymposium.org/2002/program.php",
+    "status": "ERROR: HTTP Error 404: Not Found",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T08:49:52.207745+00:00"
+  },
+  {
+    "file": "official_pet2002_idx.html",
+    "url": "https://petsymposium.org/2002/",
+    "status": 200,
+    "bytes": 5080,
+    "sha256": "3bcd299392d8b017042d5fb1b48c95d2647ce643de16f8b681dc759440e3c571",
+    "fetched_utc": "2026-12-29T08:49:53.037886+00:00"
+  },
+  {
+    "file": "official_pet2003.html",
+    "url": "https://petsymposium.org/2003/program.php",
+    "status": "ERROR: HTTP Error 404: Not Found",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T08:49:54.063883+00:00"
+  },
+  {
+    "file": "official_pet2003_idx.html",
+    "url": "https://petsymposium.org/2003/",
+    "status": 200,
+    "bytes": 6346,
+    "sha256": "9056c76976a23775b69c612716fab242999f350391b6fb48c36676b9c86b426b",
+    "fetched_utc": "2026-12-29T08:49:55.039149+00:00"
+  },
+  {
+    "file": "official_pet2004.html",
+    "url": "https://petsymposium.org/2004/program.php",
+    "status": "ERROR: HTTP Error 404: Not Found",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T08:49:56.260351+00:00"
+  },
+  {
+    "file": "official_pet2004_idx.html",
+    "url": "https://petsymposium.org/2004/",
+    "status": 200,
+    "bytes": 13470,
+    "sha256": "11bb86121264a6085a5649cf6d90de874c022241810573886521e2cd60a0c4d3",
+    "fetched_utc": "2026-12-29T08:49:57.245531+00:00"
+  },
+  {
+    "file": "official_pet2005.html",
+    "url": "https://petsymposium.org/2005/program.php",
+    "status": "ERROR: HTTP Error 404: Not Found",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T08:49:58.294079+00:00"
+  },
+  {
+    "file": "official_pet2005_idx.html",
+    "url": "https://petsymposium.org/2005/",
+    "status": 200,
+    "bytes": 8621,
+    "sha256": "c6d3d2340d9dd475aea248831192780caea0ae01429213401ad974e6674d3042",
+    "fetched_utc": "2026-12-29T08:49:59.238086+00:00"
+  },
+  {
+    "file": "official_pet2006.html",
+    "url": "https://petsymposium.org/2006/program.php",
+    "status": "ERROR: HTTP Error 404: Not Found",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T08:50:00.212193+00:00"
+  },
+  {
+    "file": "official_pet2006_idx.html",
+    "url": "https://petsymposium.org/2006/",
+    "status": 200,
+    "bytes": 7090,
+    "sha256": "67f646b5dc5dbc0aefcdbe4bba4903b51ae0da7c98686026a0f3161dd22ef07b",
+    "fetched_utc": "2026-12-29T08:50:01.240317+00:00"
+  },
+  {
+    "file": "official_pet2007.html",
+    "url": "https://petsymposium.org/2007/program.php",
+    "status": 200,
+    "bytes": 6671,
+    "sha256": "8bd99672286e4fa83e4c7991ca0f81dd35127ac04482002b595c3df7664644f9",
+    "fetched_utc": "2026-12-29T08:50:02.271284+00:00"
+  },
+  {
+    "file": "official_pet2008.html",
+    "url": "https://petsymposium.org/2008/program.php",
+    "status": 200,
+    "bytes": 9632,
+    "sha256": "abee3b18b3bdb7c84f41ad27e87bd26611e091cce58376af5e4f75ea153b767a",
+    "fetched_utc": "2026-12-29T08:50:03.347166+00:00"
+  },
+  {
+    "file": "official_weis2006.html",
+    "url": "http://weis2006.econinfosec.org/program.html",
+    "status": "ERROR: HTTP Error 404: Not Found",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T08:50:08.223103+00:00"
+  },
+  {
+    "file": "official_weis2006_idx.html",
+    "url": "http://weis2006.econinfosec.org/",
+    "status": "ERROR: HTTP Error 403: Forbidden",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T08:50:10.425904+00:00"
+  },
+  {
+    "file": "official_weis2007.html",
+    "url": "http://weis2007.econinfosec.org/program.html",
+    "status": "ERROR: HTTP Error 500: Internal Server Error",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T08:50:13.234471+00:00"
+  },
+  {
+    "file": "official_weis2007_idx.html",
+    "url": "http://weis2007.econinfosec.org/",
+    "status": "ERROR: HTTP Error 500: Internal Server Error",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T08:50:15.435082+00:00"
+  },
+  {
+    "file": "official_weis2008.html",
+    "url": "http://weis2008.econinfosec.org/program.html",
+    "status": "ERROR: HTTP Error 500: Internal Server Error",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T08:50:18.458838+00:00"
+  },
+  {
+    "file": "official_weis2008_idx.html",
+    "url": "http://weis2008.econinfosec.org/",
+    "status": "ERROR: HTTP Error 500: Internal Server Error",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T08:50:20.592925+00:00"
+  }
+]

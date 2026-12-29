@@ -1,0 +1,2072 @@
+[
+  {
+    "archetype": "D_SingleChannel_3Domain",
+    "canonical_key": "michael szydlo",
+    "display_name": "Michael Szydlo",
+    "stage2_tier": "TIER_2B_INTERDISCIPLINARY_VANISHING",
+    "stage2_score": 42.0,
+    "macro_channels": [
+      "CH2_CryptoVenue"
+    ],
+    "domain_flags": {
+      "crypto": true,
+      "monetary": true,
+      "probability": false,
+      "systems_p2p": true
+    },
+    "work_count": 2,
+    "first_year": 2002,
+    "last_year": 2005,
+    "verified_birth_year": null,
+    "est_birth_min": null,
+    "est_birth_max": null,
+    "institutions": [],
+    "degrees": [],
+    "citation_seeds": [],
+    "works": [
+      {
+        "channel": "CH2_VENUE",
+        "subsource": "official_fc2002",
+        "work_id": "fc2002:A Two-Server, Sealed-Bid Auction Protoco",
+        "year": 2002,
+        "title": "A Two-Server, Sealed-Bid Auction Protocol",
+        "venue": "Financial Cryptography 2002",
+        "raw_file": "official_fc02.html"
+      },
+      {
+        "channel": "CH2_VENUE",
+        "subsource": "official_fc2005",
+        "work_id": "fc2005:Risk Assurance for Hedge Funds using Zer",
+        "year": 2005,
+        "title": "Risk Assurance for Hedge Funds using Zero Knowledge Proofs",
+        "venue": "Financial Cryptography 2005",
+        "raw_file": "official_fc05.html"
+      }
+    ],
+    "stage3_verdict": "STAGE4_TOP10",
+    "stage3_rank": 1,
+    "career_path": "Harvard Math PhD (1999) -> RSA Labs Senior Research Scientist (2000-2007) -> Akamai Senior Software Developer / Manager (2007-2011)",
+    "timezone_region": "US East (Cambridge/Bedford MA, UTC-5) [Verified]",
+    "birth_est": "~1971-1973 (PhD 1999) [Inferred]",
+    "industry_pivot": "YES (exited RSA crypto research into Akamai distributed systems engineering in 2007)",
+    "cpp_systems_signal": "HIGH (Akamai global CDN rate-limiting & distributed controllers; low-space Merkle algorithms)",
+    "exposure_2007_2011": "LOW academic exposure (stopped publishing crypto papers after leaving RSA in 2007)",
+    "hard_exclusion": "NONE"
+  },
+  {
+    "archetype": "B_MultiChannel_Crypto_ECash",
+    "canonical_key": "moses liskov",
+    "display_name": "Moses Liskov",
+    "stage2_tier": "TIER_1_MULTI_CHANNEL_VANISHING",
+    "stage2_score": 138.0,
+    "macro_channels": [
+      "CH1_Citation",
+      "CH2_CryptoVenue",
+      "CH3_MIT_Thesis"
+    ],
+    "domain_flags": {
+      "crypto": true,
+      "monetary": true,
+      "probability": true,
+      "systems_p2p": true
+    },
+    "work_count": 4,
+    "first_year": 2001,
+    "last_year": 2007,
+    "verified_birth_year": 1975,
+    "est_birth_min": 1975,
+    "est_birth_max": 1975,
+    "institutions": [
+      "Massachusetts Institute of Technology"
+    ],
+    "degrees": [
+      "S.M."
+    ],
+    "citation_seeds": [
+      "merkle1980"
+    ],
+    "works": [
+      {
+        "channel": "CH3_MIT_DSPACE",
+        "subsource": "mit_dspace_ecash",
+        "work_id": "http://hdl.handle.net/1721.1/86589",
+        "year": 2001,
+        "title": "Amortized E-cash",
+        "venue": "MIT (S.M.)",
+        "raw_file": "mit_mit_ecash.json"
+      },
+      {
+        "channel": "CH1_CITATION",
+        "subsource": "opencitations_meta",
+        "work_id": "doi:10.1007/3-540-46088-8_1",
+        "year": 2002,
+        "title": "Amortized E-Cash",
+        "venue": "Financial Cryptography",
+        "raw_file": "ocmeta_batch_03.json"
+      },
+      {
+        "channel": "CH2_EPRINT",
+        "subsource": "iacr_eprint_2005",
+        "work_id": "eprint:2005/452",
+        "year": 2005,
+        "title": "Using Probabilistic I/O Automata to Analyze an Oblivious Transfer Protocol",
+        "venue": "IACR ePrint (Uncategorized)",
+        "raw_file": "eprint_2005.html"
+      },
+      {
+        "channel": "CH2_EPRINT",
+        "subsource": "iacr_eprint_2007",
+        "work_id": "eprint:2007/350",
+        "year": 2007,
+        "title": "On Tweaking Luby-Rackoff Blockciphers",
+        "venue": "IACR ePrint (Secret-key cryptography)",
+        "raw_file": "eprint_2007_off100.html"
+      }
+    ],
+    "stage3_verdict": "STAGE4_TOP10",
+    "stage3_rank": 2,
+    "career_path": "MIT CS PhD (2004, Amortized E-Cash w/ Micali; Tweakable Block Ciphers w/ Rivest & Wagner) -> William & Mary Asst Prof -> MITRE Corp (2009)",
+    "timezone_region": "US East (VA/MA, UTC-5) [Verified]",
+    "birth_est": "1975 [Verified: MIT DSpace LC Authority]",
+    "industry_pivot": "YES (left academia in 2009 to join MITRE applied cryptography)",
+    "cpp_systems_signal": "MODERATE/UNVERIFIED (Mobile Proactive Secret Sharing 2008; applied crypto at MITRE)",
+    "exposure_2007_2011": "LOW-MODERATE (transitioned out of faculty role in 2009)",
+    "hard_exclusion": "NONE"
+  },
+  {
+    "archetype": "B_MultiChannel_Crypto_ECash",
+    "canonical_key": "michael wiener",
+    "display_name": "Michael J. Wiener",
+    "stage2_tier": "TIER_1_MULTI_CHANNEL_VANISHING",
+    "stage2_score": 60.0,
+    "macro_channels": [
+      "CH1_Citation",
+      "CH2_CryptoVenue"
+    ],
+    "domain_flags": {
+      "crypto": true,
+      "monetary": false,
+      "probability": false,
+      "systems_p2p": false
+    },
+    "work_count": 3,
+    "first_year": 1992,
+    "last_year": 2005,
+    "verified_birth_year": null,
+    "est_birth_min": null,
+    "est_birth_max": null,
+    "institutions": [],
+    "degrees": [],
+    "citation_seeds": [
+      "haber1991"
+    ],
+    "works": [
+      {
+        "channel": "CH1_CITATION",
+        "subsource": "opencitations_meta",
+        "work_id": "doi:10.1007/bf00124891",
+        "year": 1992,
+        "title": "Authentication And Authenticated Key Exchanges",
+        "venue": "Designs, Codes And Cryptography",
+        "raw_file": "ocmeta_batch_09.json"
+      },
+      {
+        "channel": "CH2_EPRINT",
+        "subsource": "iacr_eprint_2003",
+        "work_id": "eprint:2003/186",
+        "year": 2003,
+        "title": "Safe Prime Generation with a Combined Sieve",
+        "venue": "IACR ePrint (Implementation)",
+        "raw_file": "eprint_2003.html"
+      },
+      {
+        "channel": "CH2_EPRINT",
+        "subsource": "iacr_eprint_2005",
+        "work_id": "eprint:2005/318",
+        "year": 2005,
+        "title": "Bounds on Birthday Attack Times",
+        "venue": "IACR ePrint (Uncategorized)",
+        "raw_file": "eprint_2005_off100.html"
+      }
+    ],
+    "stage3_verdict": "STAGE4_TOP10",
+    "stage3_rank": 3,
+    "career_path": "Waterloo B.A.Sc. EE/CS (1986) -> Bell-Northern Research -> Entrust (early PKI architect) -> Irdeto (white-box crypto & tamper resistance)",
+    "timezone_region": "Canada East (Ottawa ON, UTC-5) [Verified]",
+    "birth_est": "~1963-1964 (B.A.Sc. 1986) [Borderline upper edge]",
+    "industry_pivot": "YES (career industrial cryptographer, never career university faculty)",
+    "cpp_systems_signal": "HIGH (Entrust PKI & Irdeto white-box C/C++ software tamper-resistance; DES Cracker; parallel collision search on hashes & ECC)",
+    "exposure_2007_2011": "MODERATE (SAC 2007 Program Chair; later wrote personal finance blog Michael James on Money)",
+    "hard_exclusion": "NONE (borderline age ~1964, within 1962-1981 buffer)"
+  },
+  {
+    "archetype": "B_MultiChannel_Crypto_ECash",
+    "canonical_key": "bennet yee",
+    "display_name": "Bennet S Yee",
+    "stage2_tier": "TIER_1_MULTI_CHANNEL_VANISHING",
+    "stage2_score": 60.0,
+    "macro_channels": [
+      "CH1_Citation",
+      "CH2_CryptoVenue"
+    ],
+    "domain_flags": {
+      "crypto": true,
+      "monetary": false,
+      "probability": false,
+      "systems_p2p": false
+    },
+    "work_count": 2,
+    "first_year": 1999,
+    "last_year": 2001,
+    "verified_birth_year": null,
+    "est_birth_min": null,
+    "est_birth_max": null,
+    "institutions": [],
+    "degrees": [],
+    "citation_seeds": [
+      "haber1991"
+    ],
+    "works": [
+      {
+        "channel": "CH1_CITATION",
+        "subsource": "opencitations_meta",
+        "work_id": "doi:10.1007/3-540-48749-2_12",
+        "year": 1999,
+        "title": "A Sanctuary For Mobile Agents",
+        "venue": "Secure Internet Programming",
+        "raw_file": "ocmeta_batch_05.json"
+      },
+      {
+        "channel": "CH2_EPRINT",
+        "subsource": "iacr_eprint_2001",
+        "work_id": "eprint:2001/035",
+        "year": 2001,
+        "title": "Forward-Security in Private-Key Cryptography",
+        "venue": "IACR ePrint (Uncategorized)",
+        "raw_file": "eprint_2001.html"
+      }
+    ],
+    "stage3_verdict": "STAGE4_TOP10",
+    "stage3_rank": 4,
+    "career_path": "Oregon State BS Math/CE -> CMU CS PhD (advisor Doug Tygar; e-commerce & cryptographic postage) -> Microsoft -> UCSD Faculty (1996-2003) -> Google SWE (2003+)",
+    "timezone_region": "US West (California, UTC-8) [Verified]",
+    "birth_est": "~1966-1970 (CMU PhD ~1994, UCSD 1996) [Inferred]",
+    "industry_pivot": "YES (left UCSD academia in 2003 for Google systems/security engineering; prior Microsoft SWE)",
+    "cpp_systems_signal": "VERY HIGH (Microsoft SWE; Google Native Client C++ SFI; ALTS applied crypto; secure coprocessors)",
+    "exposure_2007_2011": "LOW academic exposure post-2003 (industrial engineer at Google)",
+    "hard_exclusion": "NONE"
+  },
+  {
+    "archetype": "B_MultiChannel_Crypto_ECash",
+    "canonical_key": "zulfikar ramzan",
+    "display_name": "Zulfikar Amin Ramzan",
+    "stage2_tier": "TIER_1_MULTI_CHANNEL_VANISHING",
+    "stage2_score": 127.0,
+    "macro_channels": [
+      "CH1_Citation",
+      "CH2_CryptoVenue",
+      "CH3_MIT_Thesis"
+    ],
+    "domain_flags": {
+      "crypto": true,
+      "monetary": true,
+      "probability": false,
+      "systems_p2p": true
+    },
+    "work_count": 5,
+    "first_year": 1999,
+    "last_year": 2006,
+    "verified_birth_year": 1975,
+    "est_birth_min": 1975,
+    "est_birth_max": 1975,
+    "institutions": [
+      "Massachusetts Institute of Technology"
+    ],
+    "degrees": [
+      "S.M."
+    ],
+    "citation_seeds": [
+      "merkle1980"
+    ],
+    "works": [
+      {
+        "channel": "CH3_MIT_DSPACE",
+        "subsource": "mit_dspace_crypto_ts",
+        "work_id": "http://hdl.handle.net/1721.1/80561",
+        "year": 1999,
+        "title": "Group blind digital signatures : theory and applications",
+        "venue": "MIT (S.M.)",
+        "raw_file": "mit_mit_crypto_ts.json"
+      },
+      {
+        "channel": "CH1_CITATION",
+        "subsource": "opencitations_meta",
+        "work_id": "doi:10.1007/978-3-540-24632-9_27",
+        "year": 2004,
+        "title": "QuasiModo: Efficient Certificate Validation And Revocation",
+        "venue": "Public Key Cryptography – PKC 2004",
+        "raw_file": "ocmeta_batch_06.json"
+      },
+      {
+        "channel": "CH1_CITATION",
+        "subsource": "opencitations_meta",
+        "work_id": "doi:10.1007/978-3-540-27809-2_3",
+        "year": 2004,
+        "title": "Microcredits For Verifiable Foreign Service Provider Metering",
+        "venue": "Financial Cryptography",
+        "raw_file": "ocmeta_batch_06.json"
+      },
+      {
+        "channel": "CH2_VENUE",
+        "subsource": "official_fc2005",
+        "work_id": "fc2005:Secure Distributed Human Computation",
+        "year": 2005,
+        "title": "Secure Distributed Human Computation",
+        "venue": "Financial Cryptography 2005",
+        "raw_file": "official_fc05.html"
+      },
+      {
+        "channel": "CH2_EPRINT",
+        "subsource": "iacr_eprint_2006",
+        "work_id": "eprint:2006/293",
+        "year": 2006,
+        "title": "Fast Algorithms for the Free Riders Problem in Broadcast Encryption",
+        "venue": "IACR ePrint (Applications)",
+        "raw_file": "eprint_2006_off100.html"
+      }
+    ],
+    "stage3_verdict": "STAGE4_TOP10",
+    "stage3_rank": 5,
+    "career_path": "MIT EECS PhD (2001, advisor Ron Rivest; Group blind digital signatures) -> Bell Labs -> DoCoMo USA Labs -> Symantec STAR Tech Dir (2007-2009) -> Immunet/Sourcefire (2010)",
+    "timezone_region": "US West (California, UTC-8) [Verified]",
+    "birth_est": "1975 [Verified: MIT DSpace LC Authority]",
+    "industry_pivot": "YES (career industry cryptographer & Windows security/malware tech director)",
+    "cpp_systems_signal": "HIGH (Symantec STAR Windows malware/reputation architecture; Immunet cloud AV)",
+    "exposure_2007_2011": "HIGH corporate/conference exposure (Crimeware book 2008; Crypto 2010 General Chair)",
+    "hard_exclusion": "NONE (high public executive/conference workload in 2008-2010 is soft constraint)"
+  },
+  {
+    "archetype": "B_MultiChannel_Crypto_ECash",
+    "canonical_key": "stuart stubblebine",
+    "display_name": "Stuart G Stubblebine",
+    "stage2_tier": "TIER_1_MULTI_CHANNEL_VANISHING",
+    "stage2_score": 71.0,
+    "macro_channels": [
+      "CH1_Citation",
+      "CH2_CryptoVenue"
+    ],
+    "domain_flags": {
+      "crypto": true,
+      "monetary": false,
+      "probability": false,
+      "systems_p2p": true
+    },
+    "work_count": 3,
+    "first_year": 2003,
+    "last_year": 2005,
+    "verified_birth_year": null,
+    "est_birth_min": null,
+    "est_birth_max": null,
+    "institutions": [],
+    "degrees": [],
+    "citation_seeds": [
+      "haber1991",
+      "merkle1980"
+    ],
+    "works": [
+      {
+        "channel": "CH1_CITATION",
+        "subsource": "opencitations_meta",
+        "work_id": "doi:10.1145/779928.779963",
+        "year": 2003,
+        "title": "Certifying Data From Multiple Sources [Extended Abstract]",
+        "venue": "Proceedings Of The 4Th ACM Conference On Electronic Commerce - EC '03",
+        "raw_file": "ocmeta_batch_21.json"
+      },
+      {
+        "channel": "CH1_CITATION",
+        "subsource": "opencitations_meta",
+        "work_id": "doi:10.1007/1-4020-8070-0_4",
+        "year": 2004,
+        "title": "Certifying Data From Multiple Sources",
+        "venue": "Data And Applications Security XVII",
+        "raw_file": "ocmeta_batch_00.json"
+      },
+      {
+        "channel": "CH2_VENUE",
+        "subsource": "official_fc2005",
+        "work_id": "fc2005:Secure Distributed Human Computation",
+        "year": 2005,
+        "title": "Secure Distributed Human Computation",
+        "venue": "Financial Cryptography 2005",
+        "raw_file": "official_fc05.html"
+      }
+    ],
+    "stage3_verdict": "STAGE4_TOP10",
+    "stage3_rank": 6,
+    "career_path": "AT&T Labs -> VP & Cryptographer CertCo (1998-2001) -> Independent Founder, Stubblebine Research Labs LLC (2001-2015) & Stubblebine Consulting",
+    "timezone_region": "US (NJ/NY East Coast UTC-5 & UC Davis 2002-2004) [Verified]",
+    "birth_est": "~1964-1968 (PhD/AT&T early 1990s) [Inferred]",
+    "industry_pivot": "YES (independent solo lab/consultant 2001-2015 — rare autonomous work schedule)",
+    "cpp_systems_signal": "MODERATE/UNVERIFIED (PKI, timestamps, certifying data, bit commitment, expert witness)",
+    "exposure_2007_2011": "LOW-MODERATE (solo consulting/expert witness 2009-2010; 2010 bit commitment paper)",
+    "hard_exclusion": "NONE"
+  },
+  {
+    "archetype": "B_MultiChannel_Crypto_ECash",
+    "canonical_key": "aleksandr yampolskiy",
+    "display_name": "Aleksandr Yampolskiy",
+    "stage2_tier": "TIER_1_MULTI_CHANNEL_VANISHING",
+    "stage2_score": 52.0,
+    "macro_channels": [
+      "CH1_Citation",
+      "CH2_CryptoVenue"
+    ],
+    "domain_flags": {
+      "crypto": true,
+      "monetary": false,
+      "probability": false,
+      "systems_p2p": false
+    },
+    "work_count": 5,
+    "first_year": 2004,
+    "last_year": 2007,
+    "verified_birth_year": null,
+    "est_birth_min": null,
+    "est_birth_max": null,
+    "institutions": [],
+    "degrees": [],
+    "citation_seeds": [
+      "merkle1980"
+    ],
+    "works": [
+      {
+        "channel": "CH1_CITATION",
+        "subsource": "opencitations_meta",
+        "work_id": "doi:10.1007/978-3-540-30108-0_11",
+        "year": 2004,
+        "title": "Towards A Theory Of Data Entanglement",
+        "venue": "Computer Security – ESORICS 2004",
+        "raw_file": "ocmeta_batch_07.json"
+      },
+      {
+        "channel": "CH2_EPRINT",
+        "subsource": "iacr_eprint_2004",
+        "work_id": "eprint:2004/310",
+        "year": 2004,
+        "title": "A Verifiable Random Function With Short Proofs and Keys",
+        "venue": "IACR ePrint (Uncategorized)",
+        "raw_file": "eprint_2004.html"
+      },
+      {
+        "channel": "CH2_EPRINT",
+        "subsource": "iacr_eprint_2005",
+        "work_id": "eprint:2005/282",
+        "year": 2005,
+        "title": "Spreading Alerts Quietly and the Subgroup Escape Problem",
+        "venue": "IACR ePrint (Uncategorized)",
+        "raw_file": "eprint_2005_off100.html"
+      },
+      {
+        "channel": "CH2_EPRINT",
+        "subsource": "iacr_eprint_2006",
+        "work_id": "eprint:2006/017",
+        "year": 2006,
+        "title": "Threshold and Proactive Pseudo-Random Permutations",
+        "venue": "IACR ePrint (Uncategorized)",
+        "raw_file": "eprint_2006_off400.html"
+      },
+      {
+        "channel": "CH1_CITATION",
+        "subsource": "opencitations_meta",
+        "work_id": "doi:10.1016/j.tcs.2007.07.021",
+        "year": 2007,
+        "title": "Towards A Theory Of Data Entanglement",
+        "venue": "Theoretical Computer Science",
+        "raw_file": "ocmeta_batch_10.json"
+      }
+    ],
+    "stage3_verdict": "STAGE4_TOP10",
+    "stage3_rank": 7,
+    "career_path": "Yale Crypto PhD (2006, Data Entanglement / VRFs) -> Microsoft / Oracle -> Goldman Sachs (late 2000s) -> Gilt Groupe CISO (~2009-2010) -> SecurityScorecard CEO",
+    "timezone_region": "US East (New York NY, UTC-5) [Verified]",
+    "birth_est": "~1978-1980 (Yale PhD 2006) [Inferred; verify exact birth]",
+    "industry_pivot": "YES (left academia in 2006 into Microsoft/Oracle/Goldman Sachs finance security)",
+    "cpp_systems_signal": "MODERATE-HIGH (Microsoft, Oracle, Goldman Sachs trading/entitlement infrastructure)",
+    "exposure_2007_2011": "LOW academic exposure (stopped publishing after 2007 Data Entanglement journal paper)",
+    "hard_exclusion": "NONE (verify exact birth year in Stage 4)"
+  },
+  {
+    "archetype": "B_MultiChannel_Crypto_ECash",
+    "canonical_key": "sattam al-riyami",
+    "display_name": "Sattam S. Al-Riyami",
+    "stage2_tier": "TIER_1_MULTI_CHANNEL_VANISHING",
+    "stage2_score": 71.0,
+    "macro_channels": [
+      "CH1_Citation",
+      "CH2_CryptoVenue"
+    ],
+    "domain_flags": {
+      "crypto": true,
+      "monetary": false,
+      "probability": false,
+      "systems_p2p": true
+    },
+    "work_count": 3,
+    "first_year": 2002,
+    "last_year": 2003,
+    "verified_birth_year": null,
+    "est_birth_min": null,
+    "est_birth_max": null,
+    "institutions": [],
+    "degrees": [],
+    "citation_seeds": [
+      "bayer1993",
+      "haber1991",
+      "haber1997"
+    ],
+    "works": [
+      {
+        "channel": "CH1_CITATION",
+        "subsource": "opencitations_meta",
+        "work_id": "doi:10.1007/978-0-387-35612-9_2",
+        "year": 2002,
+        "title": "Renewing Cryptographic Timestamps",
+        "venue": "Advanced Communications And Multimedia Security",
+        "raw_file": "ocmeta_batch_05.json"
+      },
+      {
+        "channel": "CH2_EPRINT",
+        "subsource": "iacr_eprint_2002",
+        "work_id": "eprint:2002/035",
+        "year": 2002,
+        "title": "Tripartite Authenticated Key Agreement Protocols from Pairings",
+        "venue": "IACR ePrint (Uncategorized)",
+        "raw_file": "eprint_2002_off100.html"
+      },
+      {
+        "channel": "CH2_EPRINT",
+        "subsource": "iacr_eprint_2003",
+        "work_id": "eprint:2003/126",
+        "year": 2003,
+        "title": "Certificateless Public Key Cryptography",
+        "venue": "IACR ePrint (Public-key cryptography)",
+        "raw_file": "eprint_2003_off100.html"
+      }
+    ],
+    "stage3_verdict": "STAGE4_TOP10",
+    "stage3_rank": 8,
+    "career_path": "Royal Holloway Univ of London PhD (2004, Elliptic Curve Pairings; 2002 Renewing Cryptographic Timestamps; 2003 Certificateless PKC) -> vanished from public academia post-2006",
+    "timezone_region": "UK (London, UTC+0) [Verified through 2004-2006; post-2006 location unverified]",
+    "birth_est": "~1974-1979 (PhD 2004) [Inferred]",
+    "industry_pivot": "UNVERIFIED / VANISHED (disappeared from public crypto literature after ~2006)",
+    "cpp_systems_signal": "UNVERIFIED (strong elliptic curve & timestamping mastery)",
+    "exposure_2007_2011": "VERY LOW (classic academic vanishing node post-2006)",
+    "hard_exclusion": "NONE (check post-2006 location in Stage 4)"
+  },
+  {
+    "archetype": "C_MIT_Eng_BlindSpot",
+    "canonical_key": "jeffrey burstein",
+    "display_name": "Jeffrey Burstein",
+    "stage2_tier": "TIER_2A_MIT_ENG_MASTERS_BLINDSPOT",
+    "stage2_score": 42.0,
+    "macro_channels": [
+      "CH3_MIT_Thesis"
+    ],
+    "domain_flags": {
+      "crypto": false,
+      "monetary": true,
+      "probability": false,
+      "systems_p2p": false
+    },
+    "work_count": 1,
+    "first_year": 1998,
+    "last_year": 1998,
+    "verified_birth_year": 1975,
+    "est_birth_min": 1975,
+    "est_birth_max": 1975,
+    "institutions": [
+      "Massachusetts Institute of Technology"
+    ],
+    "degrees": [
+      "M.Eng."
+    ],
+    "citation_seeds": [],
+    "works": [
+      {
+        "channel": "CH3_MIT_DSPACE",
+        "subsource": "mit_dspace_ecash",
+        "work_id": "http://hdl.handle.net/1721.1/46203",
+        "year": 1998,
+        "title": "An implementation of MicroMint",
+        "venue": "MIT (M.Eng.)",
+        "raw_file": "mit_mit_ecash.json"
+      }
+    ],
+    "stage3_verdict": "STAGE4_TOP10",
+    "stage3_rank": 9,
+    "career_path": "MIT EECS M.Eng. (May 1998, Ron Rivest group, 'An Implementation of MicroMint' hash-collision electronic cash) -> completely vanished from public academic/media web",
+    "timezone_region": "US (MIT, UTC-5) [Verified 1998; post-1998 unverified]",
+    "birth_est": "1975 [Verified: MIT DSpace LC Authority]",
+    "industry_pivot": "YES (non-PhD M.Eng. engineering exit in 1998; zero academic papers thereafter)",
+    "cpp_systems_signal": "HIGH-POTENTIAL (built actual MicroMint hash-collision coin implementation in 1998)",
+    "exposure_2007_2011": "ZERO PUBLIC EXPOSURE (complete vanishing node)",
+    "hard_exclusion": "NONE"
+  },
+  {
+    "archetype": "C_MIT_Eng_BlindSpot",
+    "canonical_key": "todd parnell",
+    "display_name": "Todd C. Parnell",
+    "stage2_tier": "TIER_2A_MIT_ENG_MASTERS_BLINDSPOT",
+    "stage2_score": 42.0,
+    "macro_channels": [
+      "CH3_MIT_Thesis"
+    ],
+    "domain_flags": {
+      "crypto": true,
+      "monetary": false,
+      "probability": false,
+      "systems_p2p": false
+    },
+    "work_count": 2,
+    "first_year": 1999,
+    "last_year": 1999,
+    "verified_birth_year": 1977,
+    "est_birth_min": 1977,
+    "est_birth_max": 1977,
+    "institutions": [
+      "Massachusetts Institute of Technology"
+    ],
+    "degrees": [
+      "M.Eng.",
+      "S.B."
+    ],
+    "citation_seeds": [],
+    "works": [
+      {
+        "channel": "CH3_MIT_DSPACE",
+        "subsource": "mit_dspace_crypto_ts",
+        "work_id": "http://hdl.handle.net/1721.1/77768",
+        "year": 1999,
+        "title": "Anonymous authentication of membership in dynamic groups",
+        "venue": "MIT (S.B./M.Eng.)",
+        "raw_file": "mit_mit_crypto_ts.json"
+      },
+      {
+        "channel": "CH3_MIT_DSPACE",
+        "subsource": "mit_dspace_crypto_ts",
+        "work_id": "http://hdl.handle.net/1721.1/80196",
+        "year": 1999,
+        "title": "Anonymous authentication of membership in dynamic groups",
+        "venue": "MIT (S.B./M.Eng.)",
+        "raw_file": "mit_mit_crypto_ts.json"
+      }
+    ],
+    "stage3_verdict": "STAGE4_TOP10",
+    "stage3_rank": 10,
+    "career_path": "MIT EECS S.B./M.Eng. (1999, 'Anonymous Authentication of Membership in Dynamic Groups') -> Trilogy Development Group SWE (Austin TX; patent on peer ownership of shared objects)",
+    "timezone_region": "US Central (Austin TX, UTC-6) [Verified]",
+    "birth_est": "1977 [Verified: MIT DSpace LC Authority]",
+    "industry_pivot": "YES (non-PhD M.Eng. exit to closed-source enterprise SWE in 1999)",
+    "cpp_systems_signal": "HIGH (enterprise distributed/peer shared-object software + Apache Commons math contributions)",
+    "exposure_2007_2011": "VERY LOW (vanished from academia after 1999)",
+    "hard_exclusion": "NONE"
+  },
+  {
+    "archetype": "C_MIT_Eng_BlindSpot",
+    "canonical_key": "xavier brucker",
+    "display_name": "Xavier F. Brucker",
+    "stage2_tier": "TIER_2A_MIT_ENG_MASTERS_BLINDSPOT",
+    "stage2_score": 42.0,
+    "macro_channels": [
+      "CH3_MIT_Thesis"
+    ],
+    "domain_flags": {
+      "crypto": false,
+      "monetary": true,
+      "probability": false,
+      "systems_p2p": false
+    },
+    "work_count": 1,
+    "first_year": 2002,
+    "last_year": 2002,
+    "verified_birth_year": 1976,
+    "est_birth_min": 1976,
+    "est_birth_max": 1976,
+    "institutions": [
+      "Massachusetts Institute of Technology"
+    ],
+    "degrees": [
+      "S.M."
+    ],
+    "citation_seeds": [],
+    "works": [
+      {
+        "channel": "CH3_MIT_DSPACE",
+        "subsource": "mit_dspace_crypto_ts",
+        "work_id": "http://hdl.handle.net/1721.1/16878",
+        "year": 2002,
+        "title": "Primitive-based payment systems for flexible value transfer in the personal router",
+        "venue": "MIT (S.M.)",
+        "raw_file": "mit_mit_crypto_ts.json"
+      }
+    ],
+    "stage3_verdict": "STAGE4_RESERVE_VANISHING",
+    "stage3_rank": 11,
+    "career_path": "MIT S.M. Engineering Systems/TPP (2002, electronic payment systems taxonomy & double-spending prevention) -> vanished from public web",
+    "timezone_region": "US/Europe (MIT 2002; likely French/Western) [Partial]",
+    "birth_est": "1976 [Verified: MIT DSpace LC Authority]",
+    "industry_pivot": "YES (exited academia after 2002 S.M.)",
+    "cpp_systems_signal": "LOW/UNVERIFIED (policy/systems taxonomy focus rather than low-level C++)",
+    "exposure_2007_2011": "ZERO PUBLIC EXPOSURE",
+    "hard_exclusion": "NONE"
+  },
+  {
+    "archetype": "C_MIT_Eng_BlindSpot",
+    "canonical_key": "ariel rideout",
+    "display_name": "Ariel Lauren Rideout",
+    "stage2_tier": "TIER_2A_MIT_ENG_MASTERS_BLINDSPOT",
+    "stage2_score": 30.0,
+    "macro_channels": [
+      "CH3_MIT_Thesis"
+    ],
+    "domain_flags": {
+      "crypto": true,
+      "monetary": false,
+      "probability": false,
+      "systems_p2p": false
+    },
+    "work_count": 1,
+    "first_year": 2005,
+    "last_year": 2005,
+    "verified_birth_year": null,
+    "est_birth_min": null,
+    "est_birth_max": null,
+    "institutions": [
+      "Massachusetts Institute of Technology"
+    ],
+    "degrees": [
+      "M.Eng."
+    ],
+    "citation_seeds": [],
+    "works": [
+      {
+        "channel": "CH3_MIT_DSPACE",
+        "subsource": "mit_dspace_ecash",
+        "work_id": "http://hdl.handle.net/1721.1/33348",
+        "year": 2005,
+        "title": "An email spam filtering proxy using secure authentication and micro-bonds",
+        "venue": "MIT (M.Eng.)",
+        "raw_file": "mit_mit_ecash.json"
+      }
+    ],
+    "stage3_verdict": "STAGE4_RESERVE_VANISHING",
+    "stage3_rank": 12,
+    "career_path": "MIT EECS M.Eng. (2005, Apuma spam proxy using Hashcash proof-of-work & micro-payments/micro-bonds) -> exited academia",
+    "timezone_region": "US (MIT 2005) [Verified 2005]",
+    "birth_est": "~1981-1982 (M.Eng. 2005) [Borderline young]",
+    "industry_pivot": "YES (non-PhD M.Eng. exit in 2005)",
+    "cpp_systems_signal": "MODERATE (built Apuma proxy plugin system; Hashcash familiarity)",
+    "exposure_2007_2011": "VERY LOW",
+    "hard_exclusion": "NONE (borderline young ~1981-1982)"
+  },
+  {
+    "archetype": "C_MIT_Eng_BlindSpot",
+    "canonical_key": "binh vo",
+    "display_name": "Binh D Vo",
+    "stage2_tier": "TIER_2A_MIT_ENG_MASTERS_BLINDSPOT",
+    "stage2_score": 43.0,
+    "macro_channels": [
+      "CH3_MIT_Thesis"
+    ],
+    "domain_flags": {
+      "crypto": true,
+      "monetary": true,
+      "probability": false,
+      "systems_p2p": false
+    },
+    "work_count": 1,
+    "first_year": 2007,
+    "last_year": 2007,
+    "verified_birth_year": null,
+    "est_birth_min": null,
+    "est_birth_max": null,
+    "institutions": [
+      "Massachusetts Institute of Technology"
+    ],
+    "degrees": [
+      "M.Eng."
+    ],
+    "citation_seeds": [],
+    "works": [
+      {
+        "channel": "CH3_MIT_DSPACE",
+        "subsource": "mit_dspace_crypto_ts",
+        "work_id": "http://hdl.handle.net/1721.1/42114",
+        "year": 2007,
+        "title": "A fair payment system with online anonymous transfer",
+        "venue": "MIT (M.Eng.)",
+        "raw_file": "mit_mit_crypto_ts.json"
+      }
+    ],
+    "stage3_verdict": "STAGE3_HOLD_YOUNG",
+    "stage3_rank": 13,
+    "career_path": "MIT B.S. (2005) / M.Eng. (Feb 2007, 'A Fair Payment System with Online Anonymous Transfer')",
+    "timezone_region": "US (MIT 2007) [Verified]",
+    "birth_est": "~1983 (B.S. 2005) [Likely outside 1965-1978 core]",
+    "industry_pivot": "YES (M.Eng. exit 2007)",
+    "cpp_systems_signal": "MODERATE",
+    "exposure_2007_2011": "LOW",
+    "hard_exclusion": "AGE_LIKELY_TOO_YOUNG (B.S. 2005 implies ~1983 birth, age 25 in 2008)"
+  },
+  {
+    "archetype": "B_MultiChannel_Crypto_ECash",
+    "canonical_key": "chris crutchfield",
+    "display_name": "Chris Crutchfield",
+    "stage2_tier": "TIER_1_MULTI_CHANNEL_VANISHING",
+    "stage2_score": 56.0,
+    "macro_channels": [
+      "CH1_Citation",
+      "CH2_CryptoVenue"
+    ],
+    "domain_flags": {
+      "crypto": true,
+      "monetary": false,
+      "probability": false,
+      "systems_p2p": false
+    },
+    "work_count": 2,
+    "first_year": 2005,
+    "last_year": 2006,
+    "verified_birth_year": null,
+    "est_birth_min": null,
+    "est_birth_max": null,
+    "institutions": [],
+    "degrees": [],
+    "citation_seeds": [
+      "merkle1980"
+    ],
+    "works": [
+      {
+        "channel": "CH2_EPRINT",
+        "subsource": "iacr_eprint_2005",
+        "work_id": "eprint:2005/418",
+        "year": 2005,
+        "title": "Generic On-Line/Off-Line Threshold Signatures",
+        "venue": "IACR ePrint (Public-key cryptography)",
+        "raw_file": "eprint_2005.html"
+      },
+      {
+        "channel": "CH1_CITATION",
+        "subsource": "opencitations_meta",
+        "work_id": "doi:10.1007/11745853_5",
+        "year": 2006,
+        "title": "Generic On-Line/Off-Line Threshold Signatures",
+        "venue": "Public Key Cryptography - PKC 2006",
+        "raw_file": "ocmeta_batch_01.json"
+      }
+    ],
+    "stage3_verdict": "STAGE3_HOLD_YOUNG",
+    "stage3_rank": 14,
+    "career_path": "UC Berkeley undergrad (~2006) -> MIT CSAIL M.S. (MD6 hash function team w/ Rivest) -> Snap Inc. / UCSD",
+    "timezone_region": "US (CA/MA) [Verified]",
+    "birth_est": "~1983-1985 (Berkeley undergrad 2006) [Too young]",
+    "industry_pivot": "YES",
+    "cpp_systems_signal": "HIGH",
+    "exposure_2007_2011": "LOW-MODERATE",
+    "hard_exclusion": "AGE_LIKELY_TOO_YOUNG (undergrad ~2006 implies ~1984 birth)"
+  },
+  {
+    "archetype": "A_Putnam_Crypto",
+    "canonical_key": "david jao",
+    "display_name": "David Y. Jao",
+    "stage2_tier": "TIER_1_MULTI_CHANNEL_VANISHING",
+    "stage2_score": 93.0,
+    "macro_channels": [
+      "CH2_CryptoVenue",
+      "CH3_Putnam",
+      "CH5_arXiv"
+    ],
+    "domain_flags": {
+      "crypto": true,
+      "monetary": false,
+      "probability": true,
+      "systems_p2p": false
+    },
+    "work_count": 4,
+    "first_year": 1995,
+    "last_year": 2004,
+    "verified_birth_year": null,
+    "est_birth_min": 1975,
+    "est_birth_max": 1978,
+    "institutions": [
+      "Massachusetts Institute of Technology"
+    ],
+    "degrees": [],
+    "citation_seeds": [],
+    "works": [
+      {
+        "channel": "CH3_PUTNAM",
+        "subsource": "putnam_1995",
+        "work_id": "putnam:1995:Putnam Honorable Mention:DAVID Y. JAO",
+        "year": 1995,
+        "title": "Putnam 1995 — Putnam Honorable Mention (Massachusetts Institute of Technology)",
+        "venue": "Putnam Competition 1995",
+        "raw_file": "putnam_1995.html"
+      },
+      {
+        "channel": "CH3_PUTNAM",
+        "subsource": "putnam_1997",
+        "work_id": "putnam:1997:Putnam Top ~25:David Y. Jao",
+        "year": 1997,
+        "title": "Putnam 1997 — Putnam Top ~25 (Massachusetts Institute of Technology)",
+        "venue": "Putnam Competition 1997",
+        "raw_file": "putnam_1997.html"
+      },
+      {
+        "channel": "CH2_EPRINT",
+        "subsource": "iacr_eprint_2004",
+        "work_id": "eprint:2004/312",
+        "year": 2004,
+        "title": "Ramanujan Graphs and the Random Reducibility of Discrete Log on Isogenous Elliptic Curves",
+        "venue": "IACR ePrint (Foundations)",
+        "raw_file": "eprint_2004.html"
+      },
+      {
+        "channel": "CH5_ARXIV",
+        "subsource": "arxiv_cscr_ecc_anon",
+        "work_id": "http://arxiv.org/abs/math/0411378v3",
+        "year": 2004,
+        "title": "Do All Elliptic Curves of the Same Order Have the Same Difficulty of Discrete Log?",
+        "venue": "arXiv:math.NT",
+        "raw_file": "arxiv_cscr_ecc_anon.xml"
+      }
+    ],
+    "stage3_verdict": "STAGE3_ACADEMIC_CONTROL",
+    "stage3_rank": 15,
+    "career_path": "MIT BS (1998, Putnam, Bucsela Prize) -> Harvard Math PhD -> Microsoft Research -> Univ of Waterloo Prof (2006+, SIDH co-inventor)",
+    "timezone_region": "Canada East (Waterloo ON, UTC-5) [Verified]",
+    "birth_est": "1975-1978 [Putnam 1995-1997]",
+    "industry_pivot": "NO (continuous active professor since 2006 + Microsoft Research postdoc)",
+    "cpp_systems_signal": "MODERATE (ARM pairing crypto, US Patent 7,856,100 in 2010)",
+    "exposure_2007_2011": "HIGH academic activity (continuous 2008-2010 publications)",
+    "hard_exclusion": "NONE (retained as high-capability academic control)"
+  },
+  {
+    "archetype": "B_MultiChannel_Crypto_ECash",
+    "canonical_key": "bryan ford",
+    "display_name": "Bryan Ford",
+    "stage2_tier": "TIER_1_MULTI_CHANNEL_VANISHING",
+    "stage2_score": 75.0,
+    "macro_channels": [
+      "CH3_MIT_Thesis",
+      "CH5_arXiv"
+    ],
+    "domain_flags": {
+      "crypto": true,
+      "monetary": false,
+      "probability": false,
+      "systems_p2p": true
+    },
+    "work_count": 3,
+    "first_year": 2006,
+    "last_year": 2008,
+    "verified_birth_year": 1973,
+    "est_birth_min": 1973,
+    "est_birth_max": 1973,
+    "institutions": [
+      "Massachusetts Institute of Technology"
+    ],
+    "degrees": [
+      "Ph.D."
+    ],
+    "citation_seeds": [],
+    "works": [
+      {
+        "channel": "CH5_ARXIV",
+        "subsource": "arxiv_cscr_cash_p2p",
+        "work_id": "http://arxiv.org/abs/cs/0603074v1",
+        "year": 2006,
+        "title": "Peer-to-Peer Communication Across Network Address Translators",
+        "venue": "arXiv:cs.NI",
+        "raw_file": "arxiv_cscr_cash_p2p.xml"
+      },
+      {
+        "channel": "CH5_ARXIV",
+        "subsource": "arxiv_cscr_cash_p2p",
+        "work_id": "http://arxiv.org/abs/cs/0603076v1",
+        "year": 2006,
+        "title": "User-Relative Names for Globally Connected Personal Devices",
+        "venue": "arXiv:cs.NI",
+        "raw_file": "arxiv_cscr_cash_p2p.xml"
+      },
+      {
+        "channel": "CH3_MIT_DSPACE",
+        "subsource": "mit_dspace_p2p",
+        "work_id": "http://hdl.handle.net/1721.1/45618",
+        "year": 2008,
+        "title": "UIA : a global connectivity architecture for mobile personal devices",
+        "venue": "MIT (Ph.D.)",
+        "raw_file": "mit_mit_p2p.json"
+      }
+    ],
+    "stage3_verdict": "STAGE3_ACADEMIC_CONTROL",
+    "stage3_rank": 16,
+    "career_path": "MIT PhD (Sep 2008, P2P NAT traversal) -> MPI-SWS Germany Postdoc (2008-2009) -> Yale Asst Prof (Sep 2009) -> EPFL",
+    "timezone_region": "Germany UTC+1 (2008-2009!) -> US East UTC-5 (Sep 2009+)",
+    "birth_est": "1973 [Verified: MIT DSpace LC Authority]",
+    "industry_pivot": "NO (continuous academic track)",
+    "cpp_systems_signal": "VERY HIGH (P2P networking, OS, consensus)",
+    "exposure_2007_2011": "HIGH academic activity + located in Germany (UTC+1) during Bitcoin 2008-2009 launch",
+    "hard_exclusion": "SOFT_TIMEZONE_2008_2009 (MPI Germany postdoc 2008-2009)"
+  },
+  {
+    "archetype": "B_MultiChannel_Crypto_ECash",
+    "canonical_key": "david schultz",
+    "display_name": "David Andrew Schultz",
+    "stage2_tier": "TIER_1_MULTI_CHANNEL_VANISHING",
+    "stage2_score": 62.0,
+    "macro_channels": [
+      "CH2_CryptoVenue",
+      "CH3_MIT_Thesis"
+    ],
+    "domain_flags": {
+      "crypto": true,
+      "monetary": false,
+      "probability": false,
+      "systems_p2p": false
+    },
+    "work_count": 2,
+    "first_year": 2005,
+    "last_year": 2007,
+    "verified_birth_year": null,
+    "est_birth_min": null,
+    "est_birth_max": null,
+    "institutions": [
+      "Massachusetts Institute of Technology"
+    ],
+    "degrees": [
+      "S.M."
+    ],
+    "citation_seeds": [],
+    "works": [
+      {
+        "channel": "CH2_EPRINT",
+        "subsource": "iacr_eprint_2005",
+        "work_id": "eprint:2005/368",
+        "year": 2005,
+        "title": "The Program Counter Security Model: Automatic Detection and Removal of Control-Flow Side Channel Attacks",
+        "venue": "IACR ePrint (Implementation)",
+        "raw_file": "eprint_2005_off100.html"
+      },
+      {
+        "channel": "CH3_MIT_DSPACE",
+        "subsource": "mit_dspace_byzantine",
+        "work_id": "http://hdl.handle.net/1721.1/40535",
+        "year": 2007,
+        "title": "Mobile Proactive secret sharing",
+        "venue": "MIT (S.M.)",
+        "raw_file": "mit_mit_byzantine.json"
+      }
+    ],
+    "stage3_verdict": "STAGE3_HOLD_VERIFY",
+    "stage3_rank": 17,
+    "career_path": "UC Berkeley -> MIT CSAIL PhD track under Barbara Liskov (Program Counter Security Model 2005; Mobile Proactive Secret Sharing 2008; IFDB PostgreSQL)",
+    "timezone_region": "US (CA/MA, UTC-5) [Verified]",
+    "birth_est": "~1980-1983 [Inferred]",
+    "industry_pivot": "LATE (still MIT PhD student in 2008-2012)",
+    "cpp_systems_signal": "HIGH (C source transformation, PostgreSQL)",
+    "exposure_2007_2011": "MODERATE (MIT grad student)",
+    "hard_exclusion": "NONE"
+  },
+  {
+    "archetype": "C_MIT_Eng_BlindSpot",
+    "canonical_key": "mark herschberg",
+    "display_name": "Mark A Herschberg",
+    "stage2_tier": "TIER_2A_MIT_ENG_MASTERS_BLINDSPOT",
+    "stage2_score": 25.0,
+    "macro_channels": [
+      "CH3_MIT_Thesis"
+    ],
+    "domain_flags": {
+      "crypto": false,
+      "monetary": false,
+      "probability": false,
+      "systems_p2p": false
+    },
+    "work_count": 1,
+    "first_year": 1997,
+    "last_year": 1997,
+    "verified_birth_year": null,
+    "est_birth_min": null,
+    "est_birth_max": null,
+    "institutions": [
+      "Massachusetts Institute of Technology"
+    ],
+    "degrees": [
+      "M.Eng."
+    ],
+    "citation_seeds": [],
+    "works": [
+      {
+        "channel": "CH3_MIT_DSPACE",
+        "subsource": "mit_dspace_crypto_ts",
+        "work_id": "http://hdl.handle.net/1721.1/43497",
+        "year": 1997,
+        "title": "Secure electronic voting over the World Wide Web",
+        "venue": "MIT (M.Eng.)",
+        "raw_file": "mit_mit_crypto_ts.json"
+      }
+    ],
+    "stage3_verdict": "STAGE3_HIGH_EXPOSURE",
+    "stage3_rank": 18,
+    "career_path": "MIT BS/M.Eng. (1997 under Rivest, Java e-voting) -> startup CTO, HBS software, MIT UPOP instructor, author",
+    "timezone_region": "US East (NY/MA, UTC-5) [Verified]",
+    "birth_est": "~1974-1975 (M.Eng. 1997) [Inferred]",
+    "industry_pivot": "YES (startup CTO)",
+    "cpp_systems_signal": "MODERATE (Java-centric thesis; startup CTO)",
+    "exposure_2007_2011": "HIGH public executive/teaching profile",
+    "hard_exclusion": "NONE"
+  },
+  {
+    "archetype": "C_MIT_Eng_BlindSpot",
+    "canonical_key": "jeffrey cohen",
+    "display_name": "Jeffrey Steven Cohen",
+    "stage2_tier": "TIER_2A_MIT_ENG_MASTERS_BLINDSPOT",
+    "stage2_score": 41.0,
+    "macro_channels": [
+      "CH3_MIT_Thesis"
+    ],
+    "domain_flags": {
+      "crypto": true,
+      "monetary": false,
+      "probability": false,
+      "systems_p2p": true
+    },
+    "work_count": 2,
+    "first_year": 2007,
+    "last_year": 2007,
+    "verified_birth_year": null,
+    "est_birth_min": null,
+    "est_birth_max": null,
+    "institutions": [
+      "Massachusetts Institute of Technology"
+    ],
+    "degrees": [
+      "M.Eng."
+    ],
+    "citation_seeds": [],
+    "works": [
+      {
+        "channel": "CH3_MIT_DSPACE",
+        "subsource": "mit_dspace_p2p",
+        "work_id": "http://hdl.handle.net/1721.1/36344",
+        "year": 2007,
+        "title": "Information Slicing: Anonymity Using Unreliable Overlays",
+        "venue": "MIT (Thesis)",
+        "raw_file": "mit_mit_p2p.json"
+      },
+      {
+        "channel": "CH3_MIT_DSPACE",
+        "subsource": "mit_dspace_p2p",
+        "work_id": "http://hdl.handle.net/1721.1/41651",
+        "year": 2007,
+        "title": "FlowerPot : an anonymous BitTorrent client",
+        "venue": "MIT (M.Eng.)",
+        "raw_file": "mit_mit_p2p.json"
+      }
+    ],
+    "stage3_verdict": "STAGE3_HOLD_YOUNG",
+    "stage3_rank": 19,
+    "career_path": "MIT M.Eng. (2007, Information Slicing keyless anonymity) -> Akamai -> Northwestern/UChicago lecturer",
+    "timezone_region": "US (MA/IL) [Verified]",
+    "birth_est": "~1982-1984 (M.Eng. 2007) [Likely young]",
+    "industry_pivot": "YES (Akamai -> teaching)",
+    "cpp_systems_signal": "MODERATE (Python/web teaching focus)",
+    "exposure_2007_2011": "MODERATE",
+    "hard_exclusion": "NONE"
+  },
+  {
+    "archetype": "A_Putnam_Crypto",
+    "canonical_key": "hoeteck wee",
+    "display_name": "Hoeteck Wee",
+    "stage2_tier": "TIER_1_MULTI_CHANNEL_VANISHING",
+    "stage2_score": 80.0,
+    "macro_channels": [
+      "CH2_CryptoVenue",
+      "CH3_Putnam"
+    ],
+    "domain_flags": {
+      "crypto": true,
+      "monetary": false,
+      "probability": true,
+      "systems_p2p": false
+    },
+    "work_count": 5,
+    "first_year": 1998,
+    "last_year": 2005,
+    "verified_birth_year": null,
+    "est_birth_min": 1978,
+    "est_birth_max": 1981,
+    "institutions": [
+      "Massachusetts Institute of Technology"
+    ],
+    "degrees": [],
+    "citation_seeds": [],
+    "works": [
+      {
+        "channel": "CH3_PUTNAM",
+        "subsource": "putnam_1998",
+        "work_id": "putnam:1998:Putnam Honorable Mention:HOETECK WEE",
+        "year": 1998,
+        "title": "Putnam 1998 — Putnam Honorable Mention (Massachusetts Institute of Technology)",
+        "venue": "Putnam Competition 1998",
+        "raw_file": "putnam_1998.html"
+      },
+      {
+        "channel": "CH3_PUTNAM",
+        "subsource": "putnam_1999",
+        "work_id": "putnam:1999:Putnam Top ~25:Hoeteck Wee",
+        "year": 1999,
+        "title": "Putnam 1999 — Putnam Top ~25 (Massachusetts Institute of Technology)",
+        "venue": "Putnam Competition 1999",
+        "raw_file": "putnam_1999.html"
+      },
+      {
+        "channel": "CH3_PUTNAM",
+        "subsource": "putnam_1999",
+        "work_id": "putnam:1999:hmteam:Hoeteck Wee",
+        "year": 1999,
+        "title": "Putnam 1999 — Putnam Honorable Mention Team (Massachusetts Institute of Technology)",
+        "venue": "Putnam Competition 1999",
+        "raw_file": "putnam_1999.html"
+      },
+      {
+        "channel": "CH3_PUTNAM",
+        "subsource": "putnam_2000",
+        "work_id": "putnam:2000:Putnam Honorable Mention:HOETECK WEE",
+        "year": 2000,
+        "title": "Putnam 2000 — Putnam Honorable Mention (Massachusetts Institute of Technology)",
+        "venue": "Putnam Competition 2000",
+        "raw_file": "putnam_2000.html"
+      },
+      {
+        "channel": "CH2_EPRINT",
+        "subsource": "iacr_eprint_2005",
+        "work_id": "eprint:2005/001",
+        "year": 2005,
+        "title": "On Obfuscating Point Functions",
+        "venue": "IACR ePrint (Foundations)",
+        "raw_file": "eprint_2005_off400.html"
+      }
+    ],
+    "stage3_verdict": "STAGE3_ACADEMIC_CONTROL",
+    "stage3_rank": 20,
+    "career_path": "MIT BS (Putnam 1998-2000) -> UC Berkeley PhD -> Columbia Postdoc (2007-2008) -> ENS Paris / NTT Research",
+    "timezone_region": "US East (2007-2008) -> Europe/Singapore/US",
+    "birth_est": "1978-1981 [Putnam 1998-2000]",
+    "industry_pivot": "NO (pure theoretical cryptographer)",
+    "cpp_systems_signal": "LOW (pure theory)",
+    "exposure_2007_2011": "HIGH academic activity (STOC 2009)",
+    "hard_exclusion": "NONE"
+  },
+  {
+    "archetype": "B_MultiChannel_Crypto_ECash",
+    "canonical_key": "gerrit bleumer",
+    "display_name": "Gerrit Bleumer",
+    "stage2_tier": "TIER_1_MULTI_CHANNEL_VANISHING",
+    "stage2_score": 67.0,
+    "macro_channels": [
+      "CH1_Citation",
+      "CH2_CryptoVenue"
+    ],
+    "domain_flags": {
+      "crypto": true,
+      "monetary": false,
+      "probability": false,
+      "systems_p2p": true
+    },
+    "work_count": 2,
+    "first_year": 1991,
+    "last_year": 1998,
+    "verified_birth_year": null,
+    "est_birth_min": null,
+    "est_birth_max": null,
+    "institutions": [],
+    "degrees": [],
+    "citation_seeds": [
+      "merkle1980"
+    ],
+    "works": [
+      {
+        "channel": "CH1_CITATION",
+        "subsource": "opencitations_meta",
+        "work_id": "doi:10.1007/3-540-46877-3_39",
+        "year": 1991,
+        "title": "A Remark On A Signature Scheme Where Forgery Can Be Proved",
+        "venue": "Advances In Cryptology — EUROCRYPT ’90",
+        "raw_file": "ocmeta_batch_04.json"
+      },
+      {
+        "channel": "CH2_EPRINT",
+        "subsource": "iacr_eprint_1998",
+        "work_id": "eprint:1998/001",
+        "year": 1998,
+        "title": "On Protocol Divertibility",
+        "venue": "IACR ePrint (Uncategorized)",
+        "raw_file": "eprint_1998.html"
+      }
+    ],
+    "stage3_verdict": "STAGE3_REGION_BORDERLINE",
+    "stage3_rank": 21,
+    "career_path": "German cryptographer (blind signatures/e-cash) -> Senior Cryptography Architect at Francotyp-Postalia (Germany); author Electronic Postage Systems (2007)",
+    "timezone_region": "Germany (UTC+1) [Outside UTC-8..UTC+0 core]",
+    "birth_est": "~1964-1968 [Inferred]",
+    "industry_pivot": "YES (Francotyp-Postalia)",
+    "cpp_systems_signal": "HIGH (HSM & secure metering)",
+    "exposure_2007_2011": "HIGH (2007 Springer book; 2010 Encyclopedia board)",
+    "hard_exclusion": "SOFT_TIMEZONE_GERMANY (UTC+1)"
+  },
+  {
+    "archetype": "B_MultiChannel_Crypto_ECash",
+    "canonical_key": "yacov yacobi",
+    "display_name": "Yacov Yacobi",
+    "stage2_tier": "TIER_1_MULTI_CHANNEL_VANISHING",
+    "stage2_score": 80.0,
+    "macro_channels": [
+      "CH1_Citation",
+      "CH2_CryptoVenue"
+    ],
+    "domain_flags": {
+      "crypto": true,
+      "monetary": true,
+      "probability": false,
+      "systems_p2p": true
+    },
+    "work_count": 3,
+    "first_year": 1999,
+    "last_year": 2002,
+    "verified_birth_year": null,
+    "est_birth_min": null,
+    "est_birth_max": null,
+    "institutions": [],
+    "degrees": [],
+    "citation_seeds": [
+      "merkle1980"
+    ],
+    "works": [
+      {
+        "channel": "CH1_CITATION",
+        "subsource": "opencitations_meta",
+        "work_id": "doi:10.1007/3-540-48390-x_5",
+        "year": 1999,
+        "title": "Risk Management For E-Cash Systems With Partial Real-Time Audit",
+        "venue": "Financial Cryptography",
+        "raw_file": "ocmeta_batch_04.json"
+      },
+      {
+        "channel": "CH1_CITATION",
+        "subsource": "opencitations_meta",
+        "work_id": "doi:10.1023/a:1011403312992",
+        "year": 2001,
+        "title": "",
+        "venue": "NETNOMICS: Economic Research And Electronic Networking",
+        "raw_file": "ocmeta_batch_11.json"
+      },
+      {
+        "channel": "CH2_EPRINT",
+        "subsource": "iacr_eprint_2002",
+        "work_id": "eprint:2002/113",
+        "year": 2002,
+        "title": "A Note on the Bilinear Diffie-Hellman Assumption",
+        "venue": "IACR ePrint (Uncategorized)",
+        "raw_file": "eprint_2002.html"
+      }
+    ],
+    "stage3_verdict": "STAGE3_SENIOR_LIKELY",
+    "stage3_rank": 22,
+    "career_path": "Technion PhD -> Bellcore Senior Scientist -> Microsoft Research (e-cash risk management, partial real-time audits)",
+    "timezone_region": "US West (Redmond WA, UTC-8) [Verified]",
+    "birth_est": "Pre-1960 likely (Technion PhD ~1980s, Bellcore 1980s-90s)",
+    "industry_pivot": "YES (industrial research at Bellcore/MSR)",
+    "cpp_systems_signal": "MODERATE",
+    "exposure_2007_2011": "MODERATE",
+    "hard_exclusion": "AGE_LIKELY_SENIOR (career active since 1980s)"
+  },
+  {
+    "archetype": "C_MIT_Eng_BlindSpot",
+    "canonical_key": "william schneider",
+    "display_name": "William Robert Schneider",
+    "stage2_tier": "TIER_2A_MIT_ENG_MASTERS_BLINDSPOT",
+    "stage2_score": 42.0,
+    "macro_channels": [
+      "CH3_MIT_Thesis"
+    ],
+    "domain_flags": {
+      "crypto": false,
+      "monetary": true,
+      "probability": false,
+      "systems_p2p": false
+    },
+    "work_count": 1,
+    "first_year": 1999,
+    "last_year": 1999,
+    "verified_birth_year": 1976,
+    "est_birth_min": 1976,
+    "est_birth_max": 1976,
+    "institutions": [
+      "Massachusetts Institute of Technology"
+    ],
+    "degrees": [
+      "M.Eng.",
+      "S.B."
+    ],
+    "citation_seeds": [],
+    "works": [
+      {
+        "channel": "CH3_MIT_DSPACE",
+        "subsource": "mit_dspace_crypto_ts",
+        "work_id": "http://hdl.handle.net/1721.1/80115",
+        "year": 1999,
+        "title": "Enforcing honest bahavior in agent economics",
+        "venue": "MIT (S.B./M.Eng.)",
+        "raw_file": "mit_mit_crypto_ts.json"
+      }
+    ],
+    "stage3_verdict": "STAGE3_VANISHED_NO_WEB_TRACE",
+    "stage3_rank": 23,
+    "career_path": "MIT S.B./M.Eng. (1999, 'Enforcing honest behavior in agent economics') -> zero unambiguous web trace",
+    "timezone_region": "US (MIT 1999)",
+    "birth_est": "1976 [Verified: MIT DSpace LC Authority]",
+    "industry_pivot": "YES (non-PhD exit)",
+    "cpp_systems_signal": "UNVERIFIED",
+    "exposure_2007_2011": "ZERO PUBLIC EXPOSURE",
+    "hard_exclusion": "NONE (too common a name without secondary employer lead)"
+  },
+  {
+    "archetype": "C_MIT_Eng_BlindSpot",
+    "canonical_key": "shih-yu wang",
+    "display_name": "Shih-Yu Wang",
+    "stage2_tier": "TIER_2A_MIT_ENG_MASTERS_BLINDSPOT",
+    "stage2_score": 42.0,
+    "macro_channels": [
+      "CH3_MIT_Thesis"
+    ],
+    "domain_flags": {
+      "crypto": false,
+      "monetary": true,
+      "probability": false,
+      "systems_p2p": false
+    },
+    "work_count": 1,
+    "first_year": 1999,
+    "last_year": 1999,
+    "verified_birth_year": 1976,
+    "est_birth_min": 1976,
+    "est_birth_max": 1976,
+    "institutions": [
+      "Massachusetts Institute of Technology"
+    ],
+    "degrees": [
+      "M.Eng.",
+      "S.B."
+    ],
+    "citation_seeds": [],
+    "works": [
+      {
+        "channel": "CH3_MIT_DSPACE",
+        "subsource": "mit_dspace_ecash",
+        "work_id": "http://hdl.handle.net/1721.1/57963",
+        "year": 1999,
+        "title": "Automating the United States payment system",
+        "venue": "MIT (S.B./M.Eng.)",
+        "raw_file": "mit_mit_ecash.json"
+      }
+    ],
+    "stage3_verdict": "STAGE3_VANISHED_NO_WEB_TRACE",
+    "stage3_rank": 24,
+    "career_path": "MIT S.B./M.Eng. (1999, 'Automating the United States payment system') -> zero unambiguous web trace",
+    "timezone_region": "US (MIT 1999)",
+    "birth_est": "1976 [Verified: MIT DSpace LC Authority]",
+    "industry_pivot": "YES (non-PhD exit)",
+    "cpp_systems_signal": "UNVERIFIED",
+    "exposure_2007_2011": "ZERO PUBLIC EXPOSURE",
+    "hard_exclusion": "NONE"
+  },
+  {
+    "archetype": "C_MIT_Eng_BlindSpot",
+    "canonical_key": "ellis chi",
+    "display_name": "Ellis Y Chi",
+    "stage2_tier": "TIER_2A_MIT_ENG_MASTERS_BLINDSPOT",
+    "stage2_score": 35.0,
+    "macro_channels": [
+      "CH3_MIT_Thesis"
+    ],
+    "domain_flags": {
+      "crypto": false,
+      "monetary": true,
+      "probability": false,
+      "systems_p2p": true
+    },
+    "work_count": 1,
+    "first_year": 1997,
+    "last_year": 1997,
+    "verified_birth_year": null,
+    "est_birth_min": null,
+    "est_birth_max": null,
+    "institutions": [
+      "Massachusetts Institute of Technology"
+    ],
+    "degrees": [
+      "M.Eng."
+    ],
+    "citation_seeds": [],
+    "works": [
+      {
+        "channel": "CH3_MIT_DSPACE",
+        "subsource": "mit_dspace_ecash",
+        "work_id": "http://hdl.handle.net/1721.1/44481",
+        "year": 1997,
+        "title": "Clearninghouse--a payment framework for distributed object systems",
+        "venue": "MIT (M.Eng.)",
+        "raw_file": "mit_mit_ecash.json"
+      }
+    ],
+    "stage3_verdict": "STAGE3_VANISHED_NO_WEB_TRACE",
+    "stage3_rank": 25,
+    "career_path": "MIT M.Eng. (1997, 'Clearinghouse--a payment framework for distributed object systems') -> zero web trace",
+    "timezone_region": "US (MIT 1997)",
+    "birth_est": "~1974-1975 (M.Eng. 1997)",
+    "industry_pivot": "YES (non-PhD exit)",
+    "cpp_systems_signal": "UNVERIFIED",
+    "exposure_2007_2011": "ZERO PUBLIC EXPOSURE",
+    "hard_exclusion": "NONE"
+  },
+  {
+    "archetype": "C_MIT_Eng_BlindSpot",
+    "canonical_key": "reuben sterling",
+    "display_name": "Reuben Marbell Sterling",
+    "stage2_tier": "TIER_2A_MIT_ENG_MASTERS_BLINDSPOT",
+    "stage2_score": 41.0,
+    "macro_channels": [
+      "CH3_MIT_Thesis"
+    ],
+    "domain_flags": {
+      "crypto": true,
+      "monetary": false,
+      "probability": false,
+      "systems_p2p": true
+    },
+    "work_count": 1,
+    "first_year": 2006,
+    "last_year": 2006,
+    "verified_birth_year": null,
+    "est_birth_min": null,
+    "est_birth_max": null,
+    "institutions": [
+      "Massachusetts Institute of Technology"
+    ],
+    "degrees": [
+      "M.Eng."
+    ],
+    "citation_seeds": [],
+    "works": [
+      {
+        "channel": "CH3_MIT_DSPACE",
+        "subsource": "mit_dspace_byzantine",
+        "work_id": "http://hdl.handle.net/1721.1/41226",
+        "year": 2006,
+        "title": "A synchronous communication system for a software-based Byzantine fault tolerant computer",
+        "venue": "MIT (M.Eng.)",
+        "raw_file": "mit_mit_byzantine.json"
+      }
+    ],
+    "stage3_verdict": "STAGE3_HOLD_YOUNG",
+    "stage3_rank": 26,
+    "career_path": "MIT M.Eng. (2006, Byzantine fault-tolerant synchronous communication / NTP)",
+    "timezone_region": "US (MIT 2006)",
+    "birth_est": "~1982-1984 (M.Eng. 2006)",
+    "industry_pivot": "YES",
+    "cpp_systems_signal": "HIGH (embedded/Byzantine)",
+    "exposure_2007_2011": "LOW",
+    "hard_exclusion": "NONE (borderline young)"
+  },
+  {
+    "archetype": "A_Putnam_Crypto",
+    "canonical_key": "david steinsaltz",
+    "display_name": "David R. Steinsaltz",
+    "stage2_tier": "TIER_1_MULTI_CHANNEL_VANISHING",
+    "stage2_score": 69.0,
+    "macro_channels": [
+      "CH3_Putnam",
+      "CH5_arXiv"
+    ],
+    "domain_flags": {
+      "crypto": false,
+      "monetary": false,
+      "probability": true,
+      "systems_p2p": false
+    },
+    "work_count": 5,
+    "first_year": 1985,
+    "last_year": 2006,
+    "verified_birth_year": null,
+    "est_birth_min": 1964,
+    "est_birth_max": 1968,
+    "institutions": [
+      "YALE UNIVERSITY",
+      "Yale University"
+    ],
+    "degrees": [],
+    "citation_seeds": [],
+    "works": [
+      {
+        "channel": "CH3_PUTNAM",
+        "subsource": "putnam_1985",
+        "work_id": "putnam:1985:hmteam:David R. Steinsaltz",
+        "year": 1985,
+        "title": "Putnam 1985 — Putnam Honorable Mention Team (Yale University)",
+        "venue": "Putnam Competition 1985",
+        "raw_file": "putnam_1985.html"
+      },
+      {
+        "channel": "CH3_PUTNAM",
+        "subsource": "putnam_1986",
+        "work_id": "putnam:1986:Putnam Honorable Mention:DAVID R. STEINSALTZ",
+        "year": 1986,
+        "title": "Putnam 1986 — Putnam Honorable Mention (Yale University)",
+        "venue": "Putnam Competition 1986",
+        "raw_file": "putnam_1986.html"
+      },
+      {
+        "channel": "CH3_PUTNAM",
+        "subsource": "putnam_1986",
+        "work_id": "putnam:1986:team:David R. Steinsaltz",
+        "year": 1986,
+        "title": "Putnam 1986 — Putnam Winning Team (YALE UNIVERSITY)",
+        "venue": "Putnam Competition 1986",
+        "raw_file": "putnam_1986.html"
+      },
+      {
+        "channel": "CH5_ARXIV",
+        "subsource": "arxiv_prob_econ",
+        "work_id": "http://arxiv.org/abs/q-bio/0608008v3",
+        "year": 2006,
+        "title": "Damage segregation at fissioning may increase growth rates: A superprocess model",
+        "venue": "arXiv:q-bio.PE",
+        "raw_file": "arxiv_prob_econ.xml"
+      },
+      {
+        "channel": "CH5_ARXIV",
+        "subsource": "arxiv_prob_econ",
+        "work_id": "http://arxiv.org/abs/q-bio/0609046v3",
+        "year": 2006,
+        "title": "A mutation-selection model for general genotypes with recombination",
+        "venue": "arXiv:q-bio.PE",
+        "raw_file": "arxiv_prob_econ.xml"
+      }
+    ],
+    "stage3_verdict": "STAGE3_ACADEMIC_CONTROL",
+    "stage3_rank": 27,
+    "career_path": "Yale Putnam 1985 -> probability/demography academic (Oxford/Berkeley)",
+    "timezone_region": "US/UK (UTC+0)",
+    "birth_est": "1964-1968 [Putnam 1985]",
+    "industry_pivot": "NO (pure probability/demography academic, no crypto/systems record)",
+    "cpp_systems_signal": "LOW",
+    "exposure_2007_2011": "MODERATE academic",
+    "hard_exclusion": "NO_CRYPTO_SYSTEMS_EVIDENCE"
+  },
+  {
+    "archetype": "B_MultiChannel_Crypto_ECash",
+    "canonical_key": "venu vasudevan",
+    "display_name": "Venu Vasudevan",
+    "stage2_tier": "TIER_1_MULTI_CHANNEL_VANISHING",
+    "stage2_score": 80.0,
+    "macro_channels": [
+      "CH1_Citation",
+      "CH2_CryptoVenue"
+    ],
+    "domain_flags": {
+      "crypto": true,
+      "monetary": true,
+      "probability": false,
+      "systems_p2p": true
+    },
+    "work_count": 2,
+    "first_year": 2007,
+    "last_year": 2007,
+    "verified_birth_year": null,
+    "est_birth_min": null,
+    "est_birth_max": null,
+    "institutions": [],
+    "degrees": [],
+    "citation_seeds": [
+      "merkle1980"
+    ],
+    "works": [
+      {
+        "channel": "CH1_CITATION",
+        "subsource": "opencitations_meta",
+        "work_id": "doi:10.1109/ipdps.2007.370249",
+        "year": 2007,
+        "title": "Verifiable Credit Based Transfers In Wireless Ad Hoc Networks",
+        "venue": "2007 IEEE International Parallel And Distributed Processing Symposium",
+        "raw_file": "ocmeta_batch_14.json"
+      },
+      {
+        "channel": "CH2_VENUE",
+        "subsource": "official_fc2007",
+        "work_id": "fc2007:Personal Digital Rights Management for M",
+        "year": 2007,
+        "title": "Personal Digital Rights Management for Mobile Cellular Devices",
+        "venue": "Financial Cryptography 2007",
+        "raw_file": "official_fc07.html"
+      }
+    ],
+    "stage3_verdict": "STAGE3_LOW_FIT_TOPIC",
+    "stage3_rank": 28,
+    "career_path": "Motorola Labs (ad hoc credit transfers 2007; cited Merkle 1980)",
+    "timezone_region": "US (IL, UTC-6)",
+    "birth_est": "Unverified",
+    "industry_pivot": "YES (Motorola Labs)",
+    "cpp_systems_signal": "MODERATE",
+    "exposure_2007_2011": "MODERATE",
+    "hard_exclusion": "NONE (deprioritized vs Top 10)"
+  },
+  {
+    "archetype": "D_SingleChannel_3Domain",
+    "canonical_key": "david margrave",
+    "display_name": "David Margrave",
+    "stage2_tier": "TIER_2B_INTERDISCIPLINARY_VANISHING",
+    "stage2_score": 42.0,
+    "macro_channels": [
+      "CH2_CryptoVenue"
+    ],
+    "domain_flags": {
+      "crypto": true,
+      "monetary": true,
+      "probability": true,
+      "systems_p2p": false
+    },
+    "work_count": 1,
+    "first_year": 2005,
+    "last_year": 2005,
+    "verified_birth_year": null,
+    "est_birth_min": null,
+    "est_birth_max": null,
+    "institutions": [],
+    "degrees": [],
+    "citation_seeds": [],
+    "works": [
+      {
+        "channel": "CH2_VENUE",
+        "subsource": "official_fc2005",
+        "work_id": "fc2005:Probabilistic Escrow of Financial Transa",
+        "year": 2005,
+        "title": "Probabilistic Escrow of Financial Transactions with Cumulative Threshold Disclosure",
+        "venue": "Financial Cryptography 2005",
+        "raw_file": "official_fc05.html"
+      }
+    ],
+    "stage3_verdict": "STAGE3_PARSER_ARTIFACT_CHECK",
+    "stage3_rank": 29,
+    "career_path": "Listed on FC 2005 HTML entry 'Probabilistic Escrow of Financial Transactions'; web search did not match MIT/crypto bio",
+    "timezone_region": "Unverified",
+    "birth_est": "Unverified",
+    "industry_pivot": "Unverified",
+    "cpp_systems_signal": "Unverified",
+    "exposure_2007_2011": "Unverified",
+    "hard_exclusion": "UNVERIFIED_AUTHORSHIP (needs raw FC 2005 PDF check)"
+  },
+  {
+    "archetype": "D_SingleChannel_3Domain",
+    "canonical_key": "erik nordlander",
+    "display_name": "Erik Nordlander",
+    "stage2_tier": "TIER_2B_INTERDISCIPLINARY_VANISHING",
+    "stage2_score": 42.0,
+    "macro_channels": [
+      "CH2_CryptoVenue"
+    ],
+    "domain_flags": {
+      "crypto": true,
+      "monetary": true,
+      "probability": true,
+      "systems_p2p": false
+    },
+    "work_count": 1,
+    "first_year": 2005,
+    "last_year": 2005,
+    "verified_birth_year": null,
+    "est_birth_min": null,
+    "est_birth_max": null,
+    "institutions": [],
+    "degrees": [],
+    "citation_seeds": [],
+    "works": [
+      {
+        "channel": "CH2_VENUE",
+        "subsource": "official_fc2005",
+        "work_id": "fc2005:Probabilistic Escrow of Financial Transa",
+        "year": 2005,
+        "title": "Probabilistic Escrow of Financial Transactions with Cumulative Threshold Disclosure",
+        "venue": "Financial Cryptography 2005",
+        "raw_file": "official_fc05.html"
+      }
+    ],
+    "stage3_verdict": "STAGE3_PARSER_ARTIFACT_CHECK",
+    "stage3_rank": 30,
+    "career_path": "Listed on FC 2005 HTML entry 'Probabilistic Escrow of Financial Transactions'; zero independent crypto web trace",
+    "timezone_region": "Unverified",
+    "birth_est": "Unverified",
+    "industry_pivot": "Unverified",
+    "cpp_systems_signal": "Unverified",
+    "exposure_2007_2011": "Unverified",
+    "hard_exclusion": "UNVERIFIED_AUTHORSHIP (needs raw FC 2005 PDF check)"
+  },
+  {
+    "archetype": "D_SingleChannel_3Domain",
+    "canonical_key": "andrew albrecht",
+    "display_name": "Andrew Albrecht",
+    "stage2_tier": "TIER_2B_INTERDISCIPLINARY_VANISHING",
+    "stage2_score": 50.0,
+    "macro_channels": [
+      "CH1_Citation"
+    ],
+    "domain_flags": {
+      "crypto": true,
+      "monetary": true,
+      "probability": false,
+      "systems_p2p": true
+    },
+    "work_count": 1,
+    "first_year": 2006,
+    "last_year": 2006,
+    "verified_birth_year": null,
+    "est_birth_min": null,
+    "est_birth_max": null,
+    "institutions": [],
+    "degrees": [],
+    "citation_seeds": [
+      "haber1991"
+    ],
+    "works": [
+      {
+        "channel": "CH1_CITATION",
+        "subsource": "opencitations_meta",
+        "work_id": "doi:10.1109/colcom.2006.361904",
+        "year": 2006,
+        "title": "Trust Establishment In Data Sharing: An Incentive Model For Biodiversity Information Systems",
+        "venue": "2006 International Conference On Collaborative Computing: Networking, Applications And Worksharing",
+        "raw_file": "ocmeta_batch_13.json"
+      }
+    ],
+    "stage3_verdict": "STAGE3_RESERVE",
+    "stage3_rank": 31,
+    "career_path": "Single-paper Haber 1991 citing author (2006 Trust Establishment in Data Sharing: Incentive Model)",
+    "timezone_region": "US (Indiana Univ co-authors)",
+    "birth_est": "Unverified",
+    "industry_pivot": "Unverified",
+    "cpp_systems_signal": "Unverified",
+    "exposure_2007_2011": "LOW",
+    "hard_exclusion": "NONE (deprioritized vs stronger multi-channel Top 10)"
+  },
+  {
+    "archetype": "A_Putnam_Crypto",
+    "canonical_key": "eric kuo",
+    "display_name": "Eric H. Kuo",
+    "stage2_tier": "TIER_1_MULTI_CHANNEL_VANISHING",
+    "stage2_score": 76.0,
+    "macro_channels": [
+      "CH2_CryptoVenue",
+      "CH3_Putnam"
+    ],
+    "domain_flags": {
+      "crypto": true,
+      "monetary": false,
+      "probability": true,
+      "systems_p2p": false
+    },
+    "work_count": 6,
+    "first_year": 1995,
+    "last_year": 2008,
+    "verified_birth_year": null,
+    "est_birth_min": 1976,
+    "est_birth_max": 1978,
+    "institutions": [
+      "Massachusetts Institute of Technology"
+    ],
+    "degrees": [],
+    "citation_seeds": [],
+    "works": [
+      {
+        "channel": "CH3_PUTNAM",
+        "subsource": "putnam_1995",
+        "work_id": "putnam:1995:Putnam Honorable Mention:ERIC H. KUO",
+        "year": 1995,
+        "title": "Putnam 1995 — Putnam Honorable Mention (Massachusetts Institute of Technology)",
+        "venue": "Putnam Competition 1995",
+        "raw_file": "putnam_1995.html"
+      },
+      {
+        "channel": "CH3_PUTNAM",
+        "subsource": "putnam_1996",
+        "work_id": "putnam:1996:hmteam:Eric Kuo",
+        "year": 1996,
+        "title": "Putnam 1996 — Putnam Honorable Mention Team (Massachusetts Institute of Technology)",
+        "venue": "Putnam Competition 1996",
+        "raw_file": "putnam_1996.html"
+      },
+      {
+        "channel": "CH3_PUTNAM",
+        "subsource": "putnam_1997",
+        "work_id": "putnam:1997:Putnam Top ~25:Eric H. Kuo",
+        "year": 1997,
+        "title": "Putnam 1997 — Putnam Top ~25 (Massachusetts Institute of Technology)",
+        "venue": "Putnam Competition 1997",
+        "raw_file": "putnam_1997.html"
+      },
+      {
+        "channel": "CH3_PUTNAM",
+        "subsource": "putnam_1998",
+        "work_id": "putnam:1998:Putnam Honorable Mention:ERIC H. KUO",
+        "year": 1998,
+        "title": "Putnam 1998 — Putnam Honorable Mention (Massachusetts Institute of Technology)",
+        "venue": "Putnam Competition 1998",
+        "raw_file": "putnam_1998.html"
+      },
+      {
+        "channel": "CH3_PUTNAM",
+        "subsource": "putnam_1998",
+        "work_id": "putnam:1998:team:Eric H. Kuo",
+        "year": 1998,
+        "title": "Putnam 1998 — Putnam Winning Team (Massachusetts Institute of Technology)",
+        "venue": "Putnam Competition 1998",
+        "raw_file": "putnam_1998.html"
+      },
+      {
+        "channel": "CH2_EPRINT",
+        "subsource": "iacr_eprint_2008",
+        "work_id": "eprint:2008/498",
+        "year": 2008,
+        "title": "Small Odd Prime Field Multivariate PKCs",
+        "venue": "IACR ePrint (Implementation)",
+        "raw_file": "eprint_2008.html"
+      }
+    ],
+    "stage3_verdict": "EXCLUDED_HOMONYM_COLLISION",
+    "stage3_rank": 97,
+    "career_path": "Homonym risk: MIT Putnam 1995-97 / Bucsela Prize 1999 Eric H. Kuo (combinatorics / graphical condensation) vs 2008 Multivariate PKC author",
+    "timezone_region": "US (MIT)",
+    "birth_est": "1976-1978 (MIT Putnam)",
+    "industry_pivot": "UNVERIFIED",
+    "cpp_systems_signal": "UNVERIFIED",
+    "exposure_2007_2011": "LOW",
+    "hard_exclusion": "HOMONYM_RISK: Requires verifying whether ePrint 2008 author is the MIT Putnam combinatorialist"
+  },
+  {
+    "archetype": "A_Putnam_Crypto",
+    "canonical_key": "eric smith",
+    "display_name": "Eric M. Smith",
+    "stage2_tier": "TIER_1_MULTI_CHANNEL_VANISHING",
+    "stage2_score": 78.0,
+    "macro_channels": [
+      "CH3_Putnam",
+      "CH5_arXiv"
+    ],
+    "domain_flags": {
+      "crypto": false,
+      "monetary": true,
+      "probability": true,
+      "systems_p2p": false
+    },
+    "work_count": 2,
+    "first_year": 1994,
+    "last_year": 2002,
+    "verified_birth_year": null,
+    "est_birth_min": 1972,
+    "est_birth_max": 1977,
+    "institutions": [
+      "University Of Nebraska, Lincoln"
+    ],
+    "degrees": [],
+    "citation_seeds": [],
+    "works": [
+      {
+        "channel": "CH3_PUTNAM",
+        "subsource": "putnam_1994",
+        "work_id": "putnam:1994:hmteam:Eric M. Smith",
+        "year": 1994,
+        "title": "Putnam 1994 — Putnam Honorable Mention Team (University Of Nebraska, Lincoln)",
+        "venue": "Putnam Competition 1994",
+        "raw_file": "putnam_1994.html"
+      },
+      {
+        "channel": "CH5_ARXIV",
+        "subsource": "arxiv_prob_econ",
+        "work_id": "http://arxiv.org/abs/cond-mat/0210475v1",
+        "year": 2002,
+        "title": "Statistical theory of the continuous double auction",
+        "venue": "arXiv:cond-mat.stat-mech",
+        "raw_file": "arxiv_prob_econ.xml"
+      }
+    ],
+    "stage3_verdict": "EXCLUDED_HOMONYM_COLLISION",
+    "stage3_rank": 98,
+    "career_path": "Homonym collision: 1994 Putnam student != D. Eric Smith (Caltech BS 1987, UT Austin Physics PhD 1993, Santa Fe Institute)",
+    "timezone_region": "US",
+    "birth_est": "Mismatch (SFI D. Eric Smith ~1965; Putnam student ~1974)",
+    "industry_pivot": "N/A",
+    "cpp_systems_signal": "N/A",
+    "exposure_2007_2011": "N/A",
+    "hard_exclusion": "HOMONYM_DISAMBIGUATION: Two distinct people merged on 'eric smith'"
+  },
+  {
+    "archetype": "C_MIT_Eng_BlindSpot",
+    "canonical_key": "josh cates",
+    "display_name": "Josh Cates",
+    "stage2_tier": "TIER_2A_MIT_ENG_MASTERS_BLINDSPOT",
+    "stage2_score": 53.0,
+    "macro_channels": [
+      "CH3_MIT_Thesis"
+    ],
+    "domain_flags": {
+      "crypto": true,
+      "monetary": false,
+      "probability": false,
+      "systems_p2p": true
+    },
+    "work_count": 1,
+    "first_year": 2003,
+    "last_year": 2003,
+    "verified_birth_year": 1977,
+    "est_birth_min": 1977,
+    "est_birth_max": 1977,
+    "institutions": [
+      "Massachusetts Institute of Technology"
+    ],
+    "degrees": [
+      "M.Eng."
+    ],
+    "citation_seeds": [],
+    "works": [
+      {
+        "channel": "CH3_MIT_DSPACE",
+        "subsource": "mit_dspace_p2p",
+        "work_id": "http://hdl.handle.net/1721.1/87381",
+        "year": 2003,
+        "title": "Robust and efficient data management for a distributed hash table",
+        "venue": "MIT (M.Eng.)",
+        "raw_file": "mit_mit_p2p.json"
+      }
+    ],
+    "stage3_verdict": "EXCLUDED_HARD_DECEASED",
+    "stage3_rank": 99,
+    "career_path": "MIT EECS M.Eng. (2003, Chord/DHash DHT), Vividon, VMware",
+    "timezone_region": "US (MA/CA)",
+    "birth_est": "1977-03-31 [Verified]",
+    "industry_pivot": "N/A",
+    "cpp_systems_signal": "VERY HIGH",
+    "exposure_2007_2011": "N/A",
+    "hard_exclusion": "HARD_PHYSICAL_EXCLUSION: Deceased January 2, 2004 (verified via Legacy.com & MIT 6.828 JOS dedication)"
+  }
+]

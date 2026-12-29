@@ -1,0 +1,32 @@
+# 07 · 供给侧跨学科筛选（Supply-Side Interdisciplinary Screening）
+
+本目录记录「供给侧能力画像筛选法」的完整方案、可复现采集与分层脚本、SHA-256 原始数据快照与 Stage 1–4 阶段性审计报告。
+
+## 核心思路
+
+跳出"先找公开电子现金/P2P 活跃人物"的幸存者偏差，改从**2008 年前已具备整合「密码学 + 概率论（Feller 1957）+ 货币/支付文献」跨学科能力**、**出生约 1965–1978**、**西方时区（UTC-8 至 UTC+0）**的人才供给侧上游出发，通过多通道交叉构建候选池，并重点定位**离开学界进入闭源工业界或非 PhD 工程硕本的「学术消失节点」**。
+
+## 目录结构与产物索引
+
+| 路径 | 内容说明 |
+|---|---|
+| [methodology-and-plan.md](methodology-and-plan.md) | 完整方法论、5 大上游通道设计、Stage 1–4 路线图与证据纪律 |
+| [raw/provenance_manifest.json](raw/provenance_manifest.json) | 93 份原始公开接口/官方归档快照（15.22 MB）的 URL、HTTP 状态与 SHA-256 存证清单 |
+| [scripts/stage1_fetch.py](scripts/stage1_fetch.py) / [stage1b_enrich.py](scripts/stage1b_enrich.py) / [stage1_build.py](scripts/stage1_build.py) | Stage 1 原始数据抓取与统一实体解析脚本 |
+| [scripts/stage2_filter.py](scripts/stage2_filter.py) | Stage 2 硬边界过滤与「学术消失节点」分层脚本 |
+| [scripts/stage3_shortlist.py](scripts/stage3_shortlist.py) / [stage3_build_shortlist.py](scripts/stage3_build_shortlist.py) | Stage 3 原型抽样与交叉打标短名单生成脚本 |
+| [data/stage1_pool.csv](data/stage1_pool.csv) / [stage1_summary.json](data/stage1_summary.json) | Stage 1 供给侧大池（**4,864 名独立人物**，其中净新增 **4,356 人**） |
+| [data/stage2_filtered.csv](data/stage2_filtered.csv) / [stage2_summary.json](data/stage2_summary.json) | Stage 2 分层池（核心优先池 **444 人**，含 **92 名净新增跨通道低曝光节点** + **45 名 MIT 非博士工程硕本盲区**） |
+| [data/stage3_shortlist.csv](data/stage3_shortlist.csv) / [stage3_shortlist.json](data/stage3_shortlist.json) | Stage 3 交叉打标短名单（34 名深度交叉核验样本 → Top 10 进入 Stage 4） |
+| [reports/stage1-pool-construction-report.md](reports/stage1-pool-construction-report.md) | **Stage 1 报告**：多通道采集规模、两两交集矩阵与 API 缺口透明记录 |
+| [reports/stage2-hard-filter-and-vanishing-nodes.md](reports/stage2-hard-filter-and-vanishing-nodes.md) | **Stage 2 报告**：Putnam 交集校准、硬字段分层漏斗与 MIT 工程硕士盲区发现 |
+| [reports/stage3-cross-tagging-and-shortlist.md](reports/stage3-cross-tagging-and-shortlist.md) | **Stage 3 报告**：硬排除/同名撞人清洗与 Top 10 净新增短名单 |
+| [reports/stage4-dossier-verification.md](reports/stage4-dossier-verification.md) | **Stage 4 最终核验报告**：Top 10 一手档案、Tier S/A 分级与后续扩容方向 |
+
+## 执行进度
+
+- [x] 方案文档落盘（`methodology-and-plan.md`）
+- [x] Stage 1：多通道构建初始大池并留存原始证据（4,738 条作品 / 4,864 人 / 93 份原始快照）
+- [x] Stage 2：硬字段过滤与「学术消失节点」分层（444 名核心优先池 / 398 净新增）
+- [x] Stage 3：能力交叉打标、同名/硬排除清洗与短名单输出（34 人核验 → Top 10）
+- [x] Stage 4：Top 10 一手档案核验与最终报告（4 名 Tier S + 3 名 Tier A 净新增高契合样本）

@@ -9,6 +9,7 @@ This directory collects external articles on Satoshi Nakamoto's anonymity, opera
 | [karenz-crypto-stories-04-satoshi-opsec.md](karenz-crypto-stories-04-satoshi-opsec.md) | Crypto Stories ④｜Satoshi Nakamoto, Master of Internet Counter-Surveillance? | KarenZ, Foresight News (`@KarenZh30739159`) | 2026-12-28 | https://x.com/KarenZh30739159/status/2137525764543467536 |
 | [karenz-crypto-stories-03-satoshi-wallet-mystery.md](karenz-crypto-stories-03-satoshi-wallet-mystery.md) | Crypto Stories ③｜The Mystery of Satoshi's Wallet: Are Those One Million Bitcoins Really His? | KarenZ, Foresight News | 2026-12-09 | https://foresightnews.pro/article/detail/102241 |
 | [zigher-finding-satoshi-code-summary.md](zigher-finding-satoshi-code-summary.md) | Zigher Research "Finding Satoshi" Work Summary (Edition 20, Focus: `#code` Source Code and Build Forensics) | Zigher Research (Summary Archive) | 2026-12-28 | https://satoshi.zigher.xyz/#code |
+| [zigher-archive-first-pool-methodology-pr0duct-cypher.md](zigher-archive-first-pool-methodology-pr0duct-cypher.md) | Zigher Research's Candidate Pool Construction & Adversarial Falsification Methodology (Case Study: Pr0duct Cypher → Mike Ingle) | Zigher Research / `@zectrillionaire` (Methodology Summary) | 2026-12-24 | https://x.com/zectrillionaire/status/2136036567458431140 |
 
 ## Full-Text Archive of References for *Crypto Stories ④* (`references/`)
 
