@@ -1,0 +1,24 @@
+{
+  "previous_cumulative_all": 5227,
+  "phase4_relevant_works": 312,
+  "phase4_works_by_institution": {
+    "nyu": 32,
+    "oxford": 18,
+    "ucl": 34,
+    "princeton": 81,
+    "toronto": 69,
+    "uiuc": 82
+  },
+  "phase4_unique_authors": 562,
+  "phase4_net_new_direct": 300,
+  "phase4_net_new_all": 442,
+  "new_cumulative_direct_from_base": 5423,
+  "new_cumulative_all": 5669,
+  "tier_breakdown": {
+    "P4_EXTERNAL_COAUTHOR": 187,
+    "P4_CONTROL_FACULTY": 43,
+    "P4_TIER2_CROSS_INTERSECTION": 41,
+    "P4_TIER3_SINGLE_DOMAIN_DIRECT": 222,
+    "P4_TIER1_NETNEW_MULTIDOMAIN": 69
+  }
+}
