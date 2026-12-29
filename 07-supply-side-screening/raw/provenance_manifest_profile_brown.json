@@ -1,0 +1,50 @@
+[
+  {
+    "file": "profiles/daniel_brown/rfc5480.txt",
+    "url": "https://www.rfc-editor.org/rfc/rfc5480.txt",
+    "status": 200,
+    "bytes": 36209,
+    "sha256": "593bf29fd0da2ff8b903c3ebf1c9d189a770039159e2ba46a0c3b91355037f26",
+    "fetched_utc": "2026-12-29T11:51:20.798101+00:00"
+  },
+  {
+    "file": "profiles/daniel_brown/rfc5915.txt",
+    "url": "https://www.rfc-editor.org/rfc/rfc5915.txt",
+    "status": 200,
+    "bytes": 13646,
+    "sha256": "5c7b3b2eb449618a581a0ac89209d5d6acc7c375689b2e91304b5dcd866151dc",
+    "fetched_utc": "2026-12-29T11:51:22.089857+00:00"
+  },
+  {
+    "file": "profiles/daniel_brown/sec2_v2.pdf",
+    "url": "https://www.secg.org/sec2-v2.pdf",
+    "status": 200,
+    "bytes": 306784,
+    "sha256": "87b8f3703364ed5b21ba8582e411cc0cbf477bcaa3f4f45e0d6580d1c00d9952",
+    "fetched_utc": "2026-12-29T11:51:23.268087+00:00"
+  },
+  {
+    "file": "profiles/daniel_brown/crossref_brown.json",
+    "url": "https://api.crossref.org/works?query.author=Daniel+R.+L.+Brown&rows=40",
+    "status": 200,
+    "bytes": 126405,
+    "sha256": "3fb29d367759b792404aea0c6ed24e97e31b3c5d1e94ccdf377cc918e1f96377",
+    "fetched_utc": "2026-12-29T11:51:25.833103+00:00"
+  },
+  {
+    "file": "profiles/daniel_brown/wikidata_brown.json",
+    "url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Daniel+R.+L.+Brown&language=en&format=json",
+    "status": 200,
+    "bytes": 70,
+    "sha256": "0a4caf996230cf8bb1beadb9afb08660ce73625ffbd87abf5bb386f337b45076",
+    "fetched_utc": "2026-12-29T11:51:38.859446+00:00"
+  },
+  {
+    "file": "profiles/daniel_brown/ietf_mailarchive_cfrg_brown.html",
+    "url": "https://mailarchive.ietf.org/arch/search/?q=author%3A%22Daniel+Brown%22+list%3Acfrg",
+    "status": "ERROR: HTTP Error 403: Forbidden",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T11:51:40.221951+00:00"
+  }
+]
