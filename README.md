@@ -1,0 +1,84 @@
+# Satoshi 研究工作区目录导航
+
+本目录按研究脉络与资料类型整理为五大模块，所有原始文件均已无损归类，未删除任何历史记录。
+
+## 目录总览
+
+```text
+satoshi/
+├── README.md                          # 本索引文件
+├── 01-profile-and-synthesis/          # 核心画像、候选总表与阶段性结论
+├── 02-p2p-candidates/                 # 2008 年前 P2P 项目与开发者逐项复核
+├── 03-phd-directory-audits/           # 1990–2008 欧美高校博士论文库审计与原始快照
+├── 04-pre2008-oss-and-stylometry/     # 2008 年前开源协作假设、代码盲筛与文体指纹报告
+└── 05-experiments-and-data/           # 实验脚本、原始邮件语料与开源源码样本
+```
+
+---
+
+## 1. `01-profile-and-synthesis/` — 核心画像与综合结论
+
+建议从这里开始阅读，包含基准画像、打分表、长名单以及综合研究主报告：
+
+- `satoshi-profile.md` — 中本聪基准画像（书写指纹、沟通人格、代码风格）
+- `satoshi-fingerprint-comparison.md` — 代码指纹 × 文字指纹 × 密码朋克参与度三轴对照
+- `profile-vs-candidates.md` — 画像与候选名单逐轴比对
+- `candidate-scorecard.md` — 候选人量化评分卡
+- `p2p-developer-shortlist.md` — 2008 年前 P2P 开发者长名单（v2）
+- `top-profile-candidates-comparison.md` — 最高画像候选对照（Kevin Hearn vs Jed McCaleb vs John Marshall）
+- `birth-record-audit.md` — 出生年份来源与同名撞人审计
+- `bitcoin-prehistory-findings/` — 比特币前史与专题深度评估：
+  - `current-findings-and-conclusions.md` — 综合研究主文件
+  - `intelligence-hypothesis-factcheck.md` — 情报机构假说事实核查
+  - `yasushi-saito-dossier-and-satoshi-assessment.md` — Yasushi Saito 专题档案与评估
+
+---
+
+## 2. `02-p2p-candidates/` — P2P 项目与开发者逐项复核
+
+- `p2p-code-audit-round1.md` — P2P 代码/档案审计第一轮汇总
+- `deep-dives/` — 重点候选人与核心生态的多文件专题档案：
+  - `winmx-kevin-hearn/` — Kevin Hearn / WinMX / Frontcode / Tixati（10 份）
+  - `gnutella-ecosystem/` — Gnutella 核心、LimeWire、Gnucleus、WASTE 及相关开发者（18 份）
+  - `edonkey-emule/` — eDonkey2000 / Jed McCaleb / Sam Yagan / eMule（6 份）
+  - `napster-ecosystem/` — Napster / OpenNap 及核心成员（5 份）
+  - `bearshare-falco/` — Vincent Falco / BearShare（3 份）
+  - `shareaza-stokes/` — Michael Stokes / Shareaza（3 份）
+  - `rohrer-mute/` — Jason Rohrer / MUTE（2 份）
+  - `morpheus-imesh/` — Morpheus / StreamCast / iMesh（2 份）
+  - `soulseek/` — Nir Arbel / Sean Delaney / Soulseek（2 份）
+- `other-verifications/` — 其余单项目/单人独立复核（23 份，含 Ares、BitTorrent、DC++、Entropy、Freenet、GNUnet、I2P、Mojo Nation/Zooko、µTorrent、Winny 等）
+
+---
+
+## 3. `03-phd-directory-audits/` — 高校博士论文库审计（1990–2008）
+
+按目标院校分目录存放各轮增量去重审计报告：
+
+- 单校目录：`berkeley/`、`caltech/`、`cambridge/`、`cornell/`、`eth-saarland-mpi/`、`exeter/`、`mit/`、`nyu/`、`oxford/`、`stanford/`、`uw/`
+- `cross-university/` — 跨校联合复核与阶段汇总（21 份）
+- `raw-snapshots/` — 抓取保存的原始目录 HTML/XML 快照（22 份，含 `caltech-1990..2008.html`、`cornell-privacy-page.html`、`sw.html`、`mit-*-oai.xml`）
+
+---
+
+## 4. `04-pre2008-oss-and-stylometry/` — 2008 年前开源协作假设、代码盲筛与文体指纹报告
+
+- 假设调研与可检索性测绘：`pre2008-hypothesis-research-round.md`、`pre2008-hypothesis-research-round-2.md`、`pre2008-collab-tooling-archive-map.md`、`code-search-backend-feasibility.md`
+- 邮件列表文体指纹扫描：`cypherpunks-hashcash-stylometry-round.md`
+- wxWidgets 与源码盲筛系列：`wxwidgets-three-projects-source-audit.md`、`batch-source-projects.md`、`pre2008-batch-blind-scan.md`、`pre2008-version-blind-scan.md`、`pre2008-file-level-blind-scan.md`、`pre2008-history-layer-amule.md`、`pre2008-author-purity-amule.md`
+
+---
+
+## 5. `05-experiments-and-data/` — 实验脚本、原始语料与源码样本
+
+保留各实验目录内部结构及脚本间的相对路径（如 `cypherpunks-hashcash-stylometry/` 与 `pilot-mailfilter/` 保持同级）：
+
+- `blind-scan/` — C++/wxWidgets 开源项目盲筛脚本、源码包、git 历史与指标数据
+- `cypherpunks-hashcash-stylometry/` — cypherpunks / hashcash 文体指纹统计脚本、派生结果与原始语料
+- `pilot-mailfilter/` — cryptography / p2p-research 邮件列表双空格辨别力实验数据与脚本
+- `cypherpunks-archives/` — cypherpunks 1992–1998 原始文本归档
+- `hashcash.mbox` — hashcash 邮件列表原始 mbox
+- `probe/` — 历史站点与存档可检索性探测脚本与响应体
+- `wx-source-candidates/` — wxWidgets 候选项目抓取脚本与原始页面
+- `wx-three-audit/` — BitWise / Shinkuro / Difro 源码可得性核查 Wayback 原始数据
+- `github-api/` — GitHub API 原始响应快照

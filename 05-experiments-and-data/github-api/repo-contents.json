@@ -1,0 +1,66 @@
+[
+  {
+    "name": "README.md",
+    "path": "README.md",
+    "sha": "acd33c37f425b7487c611ff696c0cdf05c6a003b",
+    "size": 77,
+    "url": "https://api.github.com/repos/Famicoman/cypherpunks-mailing-list-archives/contents/README.md?ref=master",
+    "html_url": "https://github.com/Famicoman/cypherpunks-mailing-list-archives/blob/master/README.md",
+    "git_url": "https://api.github.com/repos/Famicoman/cypherpunks-mailing-list-archives/git/blobs/acd33c37f425b7487c611ff696c0cdf05c6a003b",
+    "download_url": "https://raw.githubusercontent.com/Famicoman/cypherpunks-mailing-list-archives/master/README.md",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/Famicoman/cypherpunks-mailing-list-archives/contents/README.md?ref=master",
+      "git": "https://api.github.com/repos/Famicoman/cypherpunks-mailing-list-archives/git/blobs/acd33c37f425b7487c611ff696c0cdf05c6a003b",
+      "html": "https://github.com/Famicoman/cypherpunks-mailing-list-archives/blob/master/README.md"
+    }
+  },
+  {
+    "name": "cryptome.org",
+    "path": "cryptome.org",
+    "sha": "ffc61dffd256fdb9219521b2d98f0b0036efd68d",
+    "size": 0,
+    "url": "https://api.github.com/repos/Famicoman/cypherpunks-mailing-list-archives/contents/cryptome.org?ref=master",
+    "html_url": "https://github.com/Famicoman/cypherpunks-mailing-list-archives/tree/master/cryptome.org",
+    "git_url": "https://api.github.com/repos/Famicoman/cypherpunks-mailing-list-archives/git/trees/ffc61dffd256fdb9219521b2d98f0b0036efd68d",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Famicoman/cypherpunks-mailing-list-archives/contents/cryptome.org?ref=master",
+      "git": "https://api.github.com/repos/Famicoman/cypherpunks-mailing-list-archives/git/trees/ffc61dffd256fdb9219521b2d98f0b0036efd68d",
+      "html": "https://github.com/Famicoman/cypherpunks-mailing-list-archives/tree/master/cryptome.org"
+    }
+  },
+  {
+    "name": "cypherpunks.venona.com.url",
+    "path": "cypherpunks.venona.com.url",
+    "sha": "17c38004548bfe75d5cc6e1e8abb8e9ca51d5afd",
+    "size": 60,
+    "url": "https://api.github.com/repos/Famicoman/cypherpunks-mailing-list-archives/contents/cypherpunks.venona.com.url?ref=master",
+    "html_url": "https://github.com/Famicoman/cypherpunks-mailing-list-archives/blob/master/cypherpunks.venona.com.url",
+    "git_url": "https://api.github.com/repos/Famicoman/cypherpunks-mailing-list-archives/git/blobs/17c38004548bfe75d5cc6e1e8abb8e9ca51d5afd",
+    "download_url": "https://raw.githubusercontent.com/Famicoman/cypherpunks-mailing-list-archives/master/cypherpunks.venona.com.url",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/Famicoman/cypherpunks-mailing-list-archives/contents/cypherpunks.venona.com.url?ref=master",
+      "git": "https://api.github.com/repos/Famicoman/cypherpunks-mailing-list-archives/git/blobs/17c38004548bfe75d5cc6e1e8abb8e9ca51d5afd",
+      "html": "https://github.com/Famicoman/cypherpunks-mailing-list-archives/blob/master/cypherpunks.venona.com.url"
+    }
+  },
+  {
+    "name": "cypherpunks.venona.com",
+    "path": "cypherpunks.venona.com",
+    "sha": "73124402689ae06dbc087b054afce89b312479e3",
+    "size": 0,
+    "url": "https://api.github.com/repos/Famicoman/cypherpunks-mailing-list-archives/contents/cypherpunks.venona.com?ref=master",
+    "html_url": "https://github.com/Famicoman/cypherpunks-mailing-list-archives/tree/master/cypherpunks.venona.com",
+    "git_url": "https://api.github.com/repos/Famicoman/cypherpunks-mailing-list-archives/git/trees/73124402689ae06dbc087b054afce89b312479e3",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Famicoman/cypherpunks-mailing-list-archives/contents/cypherpunks.venona.com?ref=master",
+      "git": "https://api.github.com/repos/Famicoman/cypherpunks-mailing-list-archives/git/trees/73124402689ae06dbc087b054afce89b312479e3",
+      "html": "https://github.com/Famicoman/cypherpunks-mailing-list-archives/tree/master/cypherpunks.venona.com"
+    }
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "name": "date",
+    "path": "cypherpunks.venona.com/date",
+    "sha": "9ff7b8474ba054ea944393ab86389f664cc0a706",
+    "size": 0,
+    "url": "https://api.github.com/repos/Famicoman/cypherpunks-mailing-list-archives/contents/cypherpunks.venona.com/date?ref=master",
+    "html_url": "https://github.com/Famicoman/cypherpunks-mailing-list-archives/tree/master/cypherpunks.venona.com/date",
+    "git_url": "https://api.github.com/repos/Famicoman/cypherpunks-mailing-list-archives/git/trees/9ff7b8474ba054ea944393ab86389f664cc0a706",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Famicoman/cypherpunks-mailing-list-archives/contents/cypherpunks.venona.com/date?ref=master",
+      "git": "https://api.github.com/repos/Famicoman/cypherpunks-mailing-list-archives/git/trees/9ff7b8474ba054ea944393ab86389f664cc0a706",
+      "html": "https://github.com/Famicoman/cypherpunks-mailing-list-archives/tree/master/cypherpunks.venona.com/date"
+    }
+  },
+  {
+    "name": "robots.txt",
+    "path": "cypherpunks.venona.com/robots.txt",
+    "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+    "size": 0,
+    "url": "https://api.github.com/repos/Famicoman/cypherpunks-mailing-list-archives/contents/cypherpunks.venona.com/robots.txt?ref=master",
+    "html_url": "https://github.com/Famicoman/cypherpunks-mailing-list-archives/blob/master/cypherpunks.venona.com/robots.txt",
+    "git_url": "https://api.github.com/repos/Famicoman/cypherpunks-mailing-list-archives/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+    "download_url": "https://raw.githubusercontent.com/Famicoman/cypherpunks-mailing-list-archives/master/cypherpunks.venona.com/robots.txt",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/Famicoman/cypherpunks-mailing-list-archives/contents/cypherpunks.venona.com/robots.txt?ref=master",
+      "git": "https://api.github.com/repos/Famicoman/cypherpunks-mailing-list-archives/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "html": "https://github.com/Famicoman/cypherpunks-mailing-list-archives/blob/master/cypherpunks.venona.com/robots.txt"
+    }
+  }
+]

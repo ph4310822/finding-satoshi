@@ -1,0 +1,37 @@
+# macOS & Python
+.DS_Store
+__pycache__/
+*.pyc
+
+# Large re-downloadable third-party raw corpora & archives (~935 MB)
+05-experiments-and-data/cypherpunks-archives/
+05-experiments-and-data/hashcash.mbox
+05-experiments-and-data/cypherpunks-hashcash-stylometry/raw/
+
+# Downloaded open-source tarballs, extracted source trees & cloned repos
+05-experiments-and-data/blind-scan/batch/*.tar.gz
+05-experiments-and-data/blind-scan/batch/*.tar.bz2
+05-experiments-and-data/blind-scan/batch/_out-of-window-2008/
+05-experiments-and-data/blind-scan/batch/aMule-2.1.3/
+05-experiments-and-data/blind-scan/batch/amaya/
+05-experiments-and-data/blind-scan/batch/amule/
+05-experiments-and-data/blind-scan/batch/amule-upstream/
+05-experiments-and-data/blind-scan/batch/boinc/
+05-experiments-and-data/blind-scan/batch/filezilla/
+05-experiments-and-data/blind-scan/batch/filezilla-3.0.0~beta2/
+05-experiments-and-data/blind-scan/batch/version-scan/
+05-experiments-and-data/blind-scan/batch/xmule/
+05-experiments-and-data/blind-scan/difro/src/
+05-experiments-and-data/blind-scan/difro/*.zip
+05-experiments-and-data/blind-scan/history/amule-git/
+05-experiments-and-data/blind-scan/history/amule-author-collections/
+
+# Raw mailing-list .gz archives & raw HTTP probe dumps (scripts & results remain tracked)
+05-experiments-and-data/pilot-mailfilter/**/*.gz
+05-experiments-and-data/pilot-mailfilter/*.gz
+05-experiments-and-data/probe/*.gz
+05-experiments-and-data/probe/*.html
+05-experiments-and-data/probe/*.bodies/
+05-experiments-and-data/probe/*.out
+05-experiments-and-data/wx-source-candidates/raw/
+05-experiments-and-data/wx-three-audit/raw/

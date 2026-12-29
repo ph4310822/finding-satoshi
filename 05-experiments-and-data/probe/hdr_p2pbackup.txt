@@ -1,0 +1,31 @@
+HTTP/1.1 301 Moved Permanently
+Date: Tue, 22 Dec 2026 11:55:33 GMT
+Content-Type: text/html; charset=UTF-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+Location: https://p2pfoundation.net/backups/p2p_research-archives/
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=7EFlwPO%2FHidFOeze2t7LNSxeL4QdeOWi1f%2BUbBVYGyZXPgk9kgfwViAHAxICVCOKX40yB16d7tD%2BImOAyOvrfbeeGhAomfUqGYyELWQjWfp0dzxqH7DBHMY8DNZpVa4CSCX8Rg%3D%3D"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+CF-RAY: a6def02db8e8882e-HKG
+alt-svc: h3=":443"; ma=86400
+
+HTTP/2 404 
+date: Tue, 22 Dec 2026 11:55:34 GMT
+content-type: text/html; charset=UTF-8
+cache-control: no-cache, must-revalidate, max-age=0, no-store, private
+expires: Wed, 11 Jan 1984 05:00:00 GMT
+link: <https://p2pfoundation.net/wp-json/>; rel="https://api.w.org/"
+permissions-policy: accelerometer=(self), camera=(*), geolocation=(self), gyroscope=(self), magnetometer=(self), microphone=(*), payment=(), display-capture=(*), usb=()
+referrer-policy: strict-origin-when-cross-origin
+server: cloudflare
+vary: User-Agent
+x-content-type-options: nosniff
+x-powered-by: PHP/8.3.36
+x-xss-protection: 1; mode=block
+cf-cache-status: DYNAMIC
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=JApJUfafkIhJ9%2BbpTC1DysAFdP%2BEnqfg%2Fbkzcc542v5GHiSZvxbOmyrJmneXK2OKh1jAkMZl0H40AcveUT02C5svcpKOm4grsulftV1sLcY1QahXlM%2FBkoHUBhiQwgLwfZQXzw%3D%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+cf-ray: a6def02ffb2504bb-HKG
+alt-svc: h3=":443"; ma=86400
+

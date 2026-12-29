@@ -1,0 +1,14 @@
+[
+ {"label":"marc.info list=cypherpunks","url":"https://marc.info/?l=cypherpunks"},
+ {"label":"marc.info list=cryptography","url":"https://marc.info/?l=cryptography"},
+ {"label":"marc.info msg: early archives of cypherpunks","url":"https://marc.info/?l=cryptography&m=150451078103946&w=2"},
+ {"label":"marc.info help/qsearch syntax","url":"https://marc.info/?h=search"},
+ {"label":"marc.info cypherpunks search hashcash","url":"https://marc.info/?l=cypherpunks&w=2&r=1&s=hashcash&q=b"},
+ {"label":"zenodo API record 7765079","url":"https://zenodo.org/api/records/7765079"},
+ {"label":"lists.ourproject.org p2p-foundation hyperkitty","url":"https://lists.ourproject.org/mailman3/hyperkitty/list/p2p-foundation@lists.ourproject.org/"},
+ {"label":"lists.ourproject.org root","url":"https://lists.ourproject.org/"},
+ {"label":"lists.cpunks.org pipermail root","url":"https://lists.cpunks.org/pipermail/"},
+ {"label":"cypherpunks.venona.com root","url":"http://cypherpunks.venona.com/"},
+ {"label":"hashcash.org mailing list mention","url":"http://www.hashcash.org/mailing-list/"},
+ {"label":"metzdowd listinfo cryptography","url":"https://www.metzdowd.com/mailman/listinfo/cryptography"}
+]

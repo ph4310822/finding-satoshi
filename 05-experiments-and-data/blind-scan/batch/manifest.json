@@ -1,0 +1,555 @@
+{
+  "generated_utc": "2026-12-23T02:30:27Z",
+  "purpose": "Pre-2008 FileZilla (wxWidgets/C++) and aMule (wxWidgets/C++/P2P) upstream source provenance. No author-name/keyword searching was performed; only package provenance metadata was read.",
+  "sources_used": [
+    {
+      "source": "snapshot.debian.org",
+      "status": "primary, working",
+      "detail": "Metadata API /mr/package/<pkg>/<version>/srcfiles?fileinfo=1 ; file bytes /file/<sha1>"
+    },
+    {
+      "source": "sourceforge.net (downloads.sourceforge.net)",
+      "status": "partial",
+      "detail": "aMule upstream tarballs 2.1.3 and 2.2.1 retrieved. FileZilla project files (FileZilla_Client/2.2.32 ...) now return HTTP 404 - upstream FileZilla archives are no longer hosted there."
+    },
+    {
+      "source": "archive.softwareheritage.org",
+      "status": "partial / flaky",
+      "detail": "Content SHA256 lookups succeed for 3 artifacts (SWHIDs recorded). FileZilla 2.x classic tarballs are not present; FileZilla3 SVN origin visits recorded as 'failed'. SWH origin http://svn.osdn.net/svnroot/filezilla exists (66 visits, snapshot 3d296ff41f36201ab1776f8a6f6aecb207c0a5c6) and https://github.com/amule-org/amule exists with 2 full visits."
+    },
+    {
+      "source": "web.archive.org",
+      "status": "unavailable",
+      "detail": "Wayback availability API returned 'Temporarily Offline' / timed out; not used."
+    }
+  ],
+  "packages": [
+    {
+      "deb_source_package": "filezilla",
+      "deb_version": "2.9.4+cvs20060919-1",
+      "project": "FileZilla",
+      "upstream_version": "2.9.4 (CVS snapshot, FileZilla 3 development trunk)",
+      "upstream_date": "2006-09-19 (CVS checkout date encoded in Debian version)",
+      "debian_version": "2.9.4+cvs20060919-1",
+      "debian_upload_date": "2006-10-17 (snapshot.debian.org first_seen); debian/changelog: Tue, 19 Sep 2006",
+      "upstream_author": "Tim Kosse <tim.kosse@gmx.de> (Project Leader)",
+      "copyright": "Copyright (C) 2004-2006 FileZilla Development Team",
+      "license": "GNU GPL v2 or later; bundled src/tinyxml (C) 2000-2002 Lee Thomason under Zlib; src/putty derived from Simon Tatham's PuTTY (MIT-style)",
+      "debian_packager": "Adam Cecile (Le_Vert) <gandalf@le-vert.net>",
+      "language_toolkit": "C++ / wxWidgets (AC_INIT(FileZilla, 2.9.4, tim.kosse@gmx.de); wx-config in build system)",
+      "notes": "Pre-Beta-1 FileZilla 3 development tree (the version string in configure.in is still 2.9.4). This is the wxWidgets/C++ rewrite, not the older Win32 FileZilla 2.2.x classic client.",
+      "in_window_pre2008": true
+    },
+    {
+      "deb_source_package": "filezilla",
+      "deb_version": "3.0.0~beta2-4",
+      "project": "FileZilla",
+      "upstream_version": "3.0.0-beta2",
+      "upstream_date": "2006-10-15/2006-10-20 (tarball max mtime 2006-10-15; NEWS: 'Beta 1 (2006-10-05)', Beta 2 entry)",
+      "debian_version": "3.0.0~beta2-4",
+      "debian_upload_date": "2006-10-20 (orig, snapshot first_seen); 2007-02-26 (-4 debian upload); debian/changelog: Sun, 25 Feb 2007",
+      "upstream_author": "Tim Kosse <tim.kosse@gmx.de> (Project Leader)",
+      "copyright": "Copyright (C) 2004-2006 FileZilla Development Team",
+      "license": "GNU GPL v2 or later; bundled src/tinyxml (C) 2000-2002 Lee Thomason under Zlib; src/putty derived from PuTTY",
+      "debian_packager": "Adam Cecile (Le_Vert) <gandalf@le-vert.net>",
+      "language_toolkit": "C++ / wxWidgets (AC_INIT(FileZilla, 3.0.0-beta2, tim.kosse@gmx.de))",
+      "notes": "Includes Debian security backport patch 001_CVE-2007-0317 (format string fix).",
+      "in_window_pre2008": true
+    },
+    {
+      "deb_source_package": "amule",
+      "deb_version": "1.2.6+rc8-4",
+      "project": "aMule",
+      "upstream_version": "1.2.6 (rc8 branch)",
+      "upstream_date": "2004-12-21/22 (docs/Changelog newest entry 2004-12-21; tarball max mtime 2004-12-22)",
+      "debian_version": "1.2.6+rc8-4",
+      "debian_upload_date": "2005-03-12 (orig, snapshot first_seen); 2005-04-28 (-4 debian upload)",
+      "upstream_author": "aMule team; aMule creator Stephane Colin (BigBob) <bigbob@meloo.com>; lmule creator Timo Kujala; xMule lineage",
+      "copyright": "Copyright (C) aMule Project; Debian copyright file: 'Upstream Author: Stephane COLIN <bigbob@meloo.com>'",
+      "license": "GNU GPL v2 (docs/COPYING, docs/license.txt); bundled AMP code under LGPL",
+      "debian_packager": "Julien Delange <julien@gunnm.org>",
+      "language_toolkit": "C++ / wxWidgets (688 '#include <wx/...>' occurrences, 182 files)",
+      "notes": "eD2k/Kademlia P2P client fork lineage lmule -> xMule -> aMule. -4 changelog note: built against gtk1.2 on powerpc rather than wxWidgets for that arch.",
+      "in_window_pre2008": true
+    },
+    {
+      "deb_source_package": "amule",
+      "deb_version": "2.0.0-1",
+      "project": "aMule",
+      "upstream_version": "2.0.0",
+      "upstream_date": "2005-05-01/03 (docs/Changelog 2005-05-01; tarball max mtime 2005-05-03)",
+      "debian_version": "2.0.0-1",
+      "debian_upload_date": "2005-05-13 (snapshot first_seen)",
+      "upstream_author": "aMule team (docs/AUTHORS: maintainers Kry, deltaHF, Xaignar; creator Stephane Colin)",
+      "copyright": "Copyright (C) aMule Project",
+      "license": "GNU GPL v2 (docs/COPYING, docs/license.txt); bundled AMP code under LGPL",
+      "debian_packager": "Julien Delange <julien@gunnm.org>",
+      "language_toolkit": "C++ / wxWidgets (751 '#include <wx/...>' occurrences, 197 files)",
+      "notes": "eD2k/Kademlia P2P client.",
+      "in_window_pre2008": true
+    },
+    {
+      "deb_source_package": "amule",
+      "deb_version": "2.1.3-1",
+      "project": "aMule",
+      "upstream_version": "2.1.3",
+      "upstream_date": "2006-06-11 (docs/Changelog 'Version 2.1.3 ... 2006-06-11'; tarball max mtime 2006-06-11)",
+      "debian_version": "2.1.3-1",
+      "debian_upload_date": "2006-07-22 (snapshot first_seen)",
+      "upstream_author": "aMule team: maintainers Angel Vidal Veiga (Kry), K. B. (deltaHF), Mikkel Schubert (Xaignar); aMule creator Stephane Colin (BigBob); lmule creator Timo Kujala",
+      "copyright": "Copyright (C) aMule Project",
+      "license": "GNU GPL v2 (docs/COPYING); bundled AMP and wx-related code under LGPL",
+      "debian_packager": "Julien Delange <julien@gunnm.org>; co-maintainer Adeodato Simo <dato@net.com.org.es> (2006-06-04)",
+      "language_toolkit": "C++ / wxWidgets (747 '#include <wx/...>' occurrences, 215 files)",
+      "notes": "Source tree content is identical to the upstream SourceForge tarball aMule-2.1.3.tar.bz2 (same 874-file tree digest c5e22215a2204c70eef6777b6f4f84a9).",
+      "in_window_pre2008": true
+    }
+  ],
+  "upstream_tarballs": [
+    {
+      "project": "aMule",
+      "file": "blind-scan/batch/amule-upstream/aMule-2.1.3.tar.bz2",
+      "url": "https://downloads.sourceforge.net/project/amule/aMule/2.1.3/aMule-2.1.3.tar.bz2",
+      "effective_url": "https://master.dl.sourceforge.net/project/amule/aMule/2.1.3/aMule-2.1.3.tar.bz2",
+      "http": "200",
+      "upstream_version": "2.1.3",
+      "upstream_date": "2006-06-11",
+      "sha256": "6e97e947bb7ac231b75e3b21a509a2ec0239bcd7e9dbfc6062c520a6d13b0244",
+      "size": 3248530,
+      "swhid": "swh:1:cnt:207d767c3fc379ac2a17de596b56641e19e22d72",
+      "in_window_pre2008": true,
+      "notes": "Upstream tarball (bzip2). Tree digest identical to Debian orig.tar.gz for 2.1.3."
+    },
+    {
+      "project": "aMule",
+      "file": "blind-scan/batch/_out-of-window-2008/aMule-2.2.1.tar.bz2",
+      "url": "https://downloads.sourceforge.net/project/amule/aMule/2.2.1/aMule-2.2.1.tar.bz2",
+      "effective_url": "https://master.dl.sourceforge.net/project/amule/aMule/2.2.1/aMule-2.2.1.tar.bz2",
+      "http": "200",
+      "upstream_version": "2.2.1",
+      "upstream_date": "2008-06-11/12 (docs/Changelog 2008-06-11; max mtime 2008-06-12)",
+      "sha256": "c9f7a58dfcfc1b8104d9a0cebd0454a0c827dad41e54576f0b9a9eba8cf79a7d",
+      "size": 4569813,
+      "swhid": "swh:1:cnt:5800f1ce1f723dae0ce8c875eec5c19ac12e5594",
+      "in_window_pre2008": false,
+      "notes": "Retrieved for boundary verification only: released 2008-06, i.e. OUTSIDE the pre-2008 window. Moved to _out-of-window-2008/ so the batch stays strictly pre-2008."
+    }
+  ],
+  "files": [
+    {
+      "project": "FileZilla",
+      "debian_version": "2.9.4+cvs20060919-1",
+      "file": "blind-scan/batch/filezilla/filezilla_2.9.4+cvs20060919-1.diff.gz",
+      "url": "https://snapshot.debian.org/file/8dd24c96c8a0f38a8157fcb5edbac47cc0c181bb",
+      "http": "200",
+      "size": 31540,
+      "sha256": "25b2b47bb0c52a9318f1c03c637971c880827606e94e374f92f2077af9d59208",
+      "sha1": "8dd24c96c8a0f38a8157fcb5edbac47cc0c181bb",
+      "snapshot_sha1": "8dd24c96c8a0f38a8157fcb5edbac47cc0c181bb",
+      "sha1_matches_snapshot": true,
+      "archive_first_seen": "20061017T000000Z",
+      "source": "snapshot.debian.org",
+      "swh_swhid": null,
+      "upstream_version": "2.9.4 (CVS snapshot, FileZilla 3 development trunk)",
+      "version_date": "2006-09-19 (CVS checkout date encoded in Debian version)",
+      "copyright_author": {
+        "upstream_author": "Tim Kosse <tim.kosse@gmx.de> (Project Leader)",
+        "copyright": "Copyright (C) 2004-2006 FileZilla Development Team",
+        "license": "GNU GPL v2 or later; bundled src/tinyxml (C) 2000-2002 Lee Thomason under Zlib; src/putty derived from Simon Tatham's PuTTY (MIT-style)",
+        "debian_packager": "Adam Cecile (Le_Vert) <gandalf@le-vert.net>"
+      },
+      "in_window_pre2008": true
+    },
+    {
+      "project": "FileZilla",
+      "debian_version": "2.9.4+cvs20060919-1",
+      "file": "blind-scan/batch/filezilla/filezilla_2.9.4+cvs20060919-1.dsc",
+      "url": "https://snapshot.debian.org/file/603d92b960707cc979780162b1207b45b1ec3fe8",
+      "http": "200",
+      "size": 762,
+      "sha256": "f1d7522c64fdf6cfe7a61e6bba79100e87151f0a4ba162b11fd1c4a675110fc4",
+      "sha1": "603d92b960707cc979780162b1207b45b1ec3fe8",
+      "snapshot_sha1": "603d92b960707cc979780162b1207b45b1ec3fe8",
+      "sha1_matches_snapshot": true,
+      "archive_first_seen": "20061017T000000Z",
+      "source": "snapshot.debian.org",
+      "swh_swhid": null,
+      "upstream_version": "2.9.4 (CVS snapshot, FileZilla 3 development trunk)",
+      "version_date": "2006-09-19 (CVS checkout date encoded in Debian version)",
+      "copyright_author": {
+        "upstream_author": "Tim Kosse <tim.kosse@gmx.de> (Project Leader)",
+        "copyright": "Copyright (C) 2004-2006 FileZilla Development Team",
+        "license": "GNU GPL v2 or later; bundled src/tinyxml (C) 2000-2002 Lee Thomason under Zlib; src/putty derived from Simon Tatham's PuTTY (MIT-style)",
+        "debian_packager": "Adam Cecile (Le_Vert) <gandalf@le-vert.net>"
+      },
+      "in_window_pre2008": true
+    },
+    {
+      "project": "FileZilla",
+      "debian_version": "2.9.4+cvs20060919-1",
+      "file": "blind-scan/batch/filezilla/filezilla_2.9.4+cvs20060919.orig.tar.gz",
+      "url": "https://snapshot.debian.org/file/ec293eeb600111a67b4b046d24a615dedfdd65e0",
+      "http": "200",
+      "size": 1680693,
+      "sha256": "0652bcd4f84b4f6796b6bf6c6b5aa0af950e0d8ec7796ef589f0422ae265ae1e",
+      "sha1": "ec293eeb600111a67b4b046d24a615dedfdd65e0",
+      "snapshot_sha1": "ec293eeb600111a67b4b046d24a615dedfdd65e0",
+      "sha1_matches_snapshot": true,
+      "archive_first_seen": "20061017T000000Z",
+      "source": "snapshot.debian.org",
+      "swh_swhid": null,
+      "contents": {
+        "members": 412,
+        "src_files": 227,
+        "cpp_files": 77,
+        "wx_refs": 4720,
+        "max_mtime_utc": "2006-09-19 02:07:23 UTC",
+        "top_dirs": [
+          "filezilla-2.9.4+cvs20060919"
+        ]
+      },
+      "upstream_version": "2.9.4 (CVS snapshot, FileZilla 3 development trunk)",
+      "version_date": "2006-09-19 (CVS checkout date encoded in Debian version)",
+      "copyright_author": {
+        "upstream_author": "Tim Kosse <tim.kosse@gmx.de> (Project Leader)",
+        "copyright": "Copyright (C) 2004-2006 FileZilla Development Team",
+        "license": "GNU GPL v2 or later; bundled src/tinyxml (C) 2000-2002 Lee Thomason under Zlib; src/putty derived from Simon Tatham's PuTTY (MIT-style)",
+        "debian_packager": "Adam Cecile (Le_Vert) <gandalf@le-vert.net>"
+      },
+      "in_window_pre2008": true
+    },
+    {
+      "project": "FileZilla",
+      "debian_version": "3.0.0~beta2-4",
+      "file": "blind-scan/batch/filezilla/filezilla_3.0.0~beta2-4.diff.gz",
+      "url": "https://snapshot.debian.org/file/b4e528051f5808c33173ab00605b72aa55f7e8d1",
+      "http": "200",
+      "size": 33754,
+      "sha256": "c472abc3fff014e19a3662b6611a16335f7bd48491737fc93047923a6e2b118a",
+      "sha1": "b4e528051f5808c33173ab00605b72aa55f7e8d1",
+      "snapshot_sha1": "b4e528051f5808c33173ab00605b72aa55f7e8d1",
+      "sha1_matches_snapshot": true,
+      "archive_first_seen": "20070226T000000Z",
+      "source": "snapshot.debian.org",
+      "swh_swhid": null,
+      "upstream_version": "3.0.0-beta2",
+      "version_date": "2006-10-15/2006-10-20 (tarball max mtime 2006-10-15; NEWS: 'Beta 1 (2006-10-05)', Beta 2 entry)",
+      "copyright_author": {
+        "upstream_author": "Tim Kosse <tim.kosse@gmx.de> (Project Leader)",
+        "copyright": "Copyright (C) 2004-2006 FileZilla Development Team",
+        "license": "GNU GPL v2 or later; bundled src/tinyxml (C) 2000-2002 Lee Thomason under Zlib; src/putty derived from PuTTY",
+        "debian_packager": "Adam Cecile (Le_Vert) <gandalf@le-vert.net>"
+      },
+      "in_window_pre2008": true
+    },
+    {
+      "project": "FileZilla",
+      "debian_version": "3.0.0~beta2-4",
+      "file": "blind-scan/batch/filezilla/filezilla_3.0.0~beta2-4.dsc",
+      "url": "https://snapshot.debian.org/file/40ba22b421b0d0273fb1d8b61c38fa4217425f48",
+      "http": "200",
+      "size": 744,
+      "sha256": "cdeae5ac59db29c0cee23e0f71aa3665e7a495f1ddb41c9a8fef0947c002cb6f",
+      "sha1": "40ba22b421b0d0273fb1d8b61c38fa4217425f48",
+      "snapshot_sha1": "40ba22b421b0d0273fb1d8b61c38fa4217425f48",
+      "sha1_matches_snapshot": true,
+      "archive_first_seen": "20070226T000000Z",
+      "source": "snapshot.debian.org",
+      "swh_swhid": null,
+      "upstream_version": "3.0.0-beta2",
+      "version_date": "2006-10-15/2006-10-20 (tarball max mtime 2006-10-15; NEWS: 'Beta 1 (2006-10-05)', Beta 2 entry)",
+      "copyright_author": {
+        "upstream_author": "Tim Kosse <tim.kosse@gmx.de> (Project Leader)",
+        "copyright": "Copyright (C) 2004-2006 FileZilla Development Team",
+        "license": "GNU GPL v2 or later; bundled src/tinyxml (C) 2000-2002 Lee Thomason under Zlib; src/putty derived from PuTTY",
+        "debian_packager": "Adam Cecile (Le_Vert) <gandalf@le-vert.net>"
+      },
+      "in_window_pre2008": true
+    },
+    {
+      "project": "FileZilla",
+      "debian_version": "3.0.0~beta2-4",
+      "file": "blind-scan/batch/filezilla/filezilla_3.0.0~beta2.orig.tar.gz",
+      "url": "https://snapshot.debian.org/file/8fb2a26f38c3bf0ff63b95b2ac08759ede09e1e3",
+      "http": "200",
+      "size": 1729611,
+      "sha256": "9c8e988825c7f5d265231ad5d679604c561a6ddbb36aa7b9cb5a024f08439ba9",
+      "sha1": "8fb2a26f38c3bf0ff63b95b2ac08759ede09e1e3",
+      "snapshot_sha1": "8fb2a26f38c3bf0ff63b95b2ac08759ede09e1e3",
+      "sha1_matches_snapshot": true,
+      "archive_first_seen": "20061020T000000Z",
+      "source": "snapshot.debian.org",
+      "swh_swhid": null,
+      "contents": {
+        "members": 415,
+        "src_files": 227,
+        "cpp_files": 77,
+        "wx_refs": 4861,
+        "max_mtime_utc": "2006-10-15 15:36:49 UTC",
+        "top_dirs": [
+          "filezilla-3.0.0~beta2"
+        ]
+      },
+      "upstream_version": "3.0.0-beta2",
+      "version_date": "2006-10-15/2006-10-20 (tarball max mtime 2006-10-15; NEWS: 'Beta 1 (2006-10-05)', Beta 2 entry)",
+      "copyright_author": {
+        "upstream_author": "Tim Kosse <tim.kosse@gmx.de> (Project Leader)",
+        "copyright": "Copyright (C) 2004-2006 FileZilla Development Team",
+        "license": "GNU GPL v2 or later; bundled src/tinyxml (C) 2000-2002 Lee Thomason under Zlib; src/putty derived from PuTTY",
+        "debian_packager": "Adam Cecile (Le_Vert) <gandalf@le-vert.net>"
+      },
+      "in_window_pre2008": true
+    },
+    {
+      "project": "aMule",
+      "debian_version": "1.2.6+rc8-4",
+      "file": "blind-scan/batch/amule/amule_1.2.6+rc8-4.diff.gz",
+      "url": "https://snapshot.debian.org/file/2aea431b88ccfb5676ea9e94ec2badcdf86e2dc2",
+      "http": "200",
+      "size": 20864,
+      "sha256": "65e584a02b1d4993f6e4f892fe3668fb34ad6811dd04693ab70c640c7d7de10f",
+      "sha1": "2aea431b88ccfb5676ea9e94ec2badcdf86e2dc2",
+      "snapshot_sha1": "2aea431b88ccfb5676ea9e94ec2badcdf86e2dc2",
+      "sha1_matches_snapshot": true,
+      "archive_first_seen": "20050428T000000Z",
+      "source": "snapshot.debian.org",
+      "swh_swhid": null,
+      "upstream_version": "1.2.6 (rc8 branch)",
+      "version_date": "2004-12-21/22 (docs/Changelog newest entry 2004-12-21; tarball max mtime 2004-12-22)",
+      "copyright_author": {
+        "upstream_author": "aMule team; aMule creator Stephane Colin (BigBob) <bigbob@meloo.com>; lmule creator Timo Kujala; xMule lineage",
+        "copyright": "Copyright (C) aMule Project; Debian copyright file: 'Upstream Author: Stephane COLIN <bigbob@meloo.com>'",
+        "license": "GNU GPL v2 (docs/COPYING, docs/license.txt); bundled AMP code under LGPL",
+        "debian_packager": "Julien Delange <julien@gunnm.org>"
+      },
+      "in_window_pre2008": true
+    },
+    {
+      "project": "aMule",
+      "debian_version": "1.2.6+rc8-4",
+      "file": "blind-scan/batch/amule/amule_1.2.6+rc8-4.dsc",
+      "url": "https://snapshot.debian.org/file/aa19cd2a641c009b9cda905d681ab13d439e5084",
+      "http": "200",
+      "size": 707,
+      "sha256": "74cc32aa6316389b8b5a2687dc3203d261151d88d6c03cf06ac35f8825b36228",
+      "sha1": "aa19cd2a641c009b9cda905d681ab13d439e5084",
+      "snapshot_sha1": "aa19cd2a641c009b9cda905d681ab13d439e5084",
+      "sha1_matches_snapshot": true,
+      "archive_first_seen": "20050428T000000Z",
+      "source": "snapshot.debian.org",
+      "swh_swhid": null,
+      "upstream_version": "1.2.6 (rc8 branch)",
+      "version_date": "2004-12-21/22 (docs/Changelog newest entry 2004-12-21; tarball max mtime 2004-12-22)",
+      "copyright_author": {
+        "upstream_author": "aMule team; aMule creator Stephane Colin (BigBob) <bigbob@meloo.com>; lmule creator Timo Kujala; xMule lineage",
+        "copyright": "Copyright (C) aMule Project; Debian copyright file: 'Upstream Author: Stephane COLIN <bigbob@meloo.com>'",
+        "license": "GNU GPL v2 (docs/COPYING, docs/license.txt); bundled AMP code under LGPL",
+        "debian_packager": "Julien Delange <julien@gunnm.org>"
+      },
+      "in_window_pre2008": true
+    },
+    {
+      "project": "aMule",
+      "debian_version": "1.2.6+rc8-4",
+      "file": "blind-scan/batch/amule/amule_1.2.6+rc8.orig.tar.gz",
+      "url": "https://snapshot.debian.org/file/de52e8cc46153ad7cccfbdd79a3b75de6b1d0a1c",
+      "http": "200",
+      "size": 2547131,
+      "sha256": "a6e4d5f8685368b57526c1e504296d8b13bf2ce38451a4054c8229c66e1635f2",
+      "sha1": "de52e8cc46153ad7cccfbdd79a3b75de6b1d0a1c",
+      "snapshot_sha1": "de52e8cc46153ad7cccfbdd79a3b75de6b1d0a1c",
+      "sha1_matches_snapshot": true,
+      "archive_first_seen": "20050312T000000Z",
+      "source": "snapshot.debian.org",
+      "swh_swhid": null,
+      "contents": {
+        "members": 530,
+        "src_files": 285,
+        "cpp_files": 108,
+        "wx_refs": 10725,
+        "max_mtime_utc": "2004-12-22 00:20:36 UTC",
+        "top_dirs": [
+          "amule-1.2.6+rc8"
+        ]
+      },
+      "upstream_version": "1.2.6 (rc8 branch)",
+      "version_date": "2004-12-21/22 (docs/Changelog newest entry 2004-12-21; tarball max mtime 2004-12-22)",
+      "copyright_author": {
+        "upstream_author": "aMule team; aMule creator Stephane Colin (BigBob) <bigbob@meloo.com>; lmule creator Timo Kujala; xMule lineage",
+        "copyright": "Copyright (C) aMule Project; Debian copyright file: 'Upstream Author: Stephane COLIN <bigbob@meloo.com>'",
+        "license": "GNU GPL v2 (docs/COPYING, docs/license.txt); bundled AMP code under LGPL",
+        "debian_packager": "Julien Delange <julien@gunnm.org>"
+      },
+      "in_window_pre2008": true
+    },
+    {
+      "project": "aMule",
+      "debian_version": "2.0.0-1",
+      "file": "blind-scan/batch/amule/amule_2.0.0-1.diff.gz",
+      "url": "https://snapshot.debian.org/file/eeb283aaa35f4890e3ecd11ec668c26dff3261bb",
+      "http": "200",
+      "size": 17356,
+      "sha256": "9113785bb3604b2dd19d6e4e2d7efbbbf1ee4b6dc51317e3acbbca819ea7b8af",
+      "sha1": "eeb283aaa35f4890e3ecd11ec668c26dff3261bb",
+      "snapshot_sha1": "eeb283aaa35f4890e3ecd11ec668c26dff3261bb",
+      "sha1_matches_snapshot": true,
+      "archive_first_seen": "20050513T000000Z",
+      "source": "snapshot.debian.org",
+      "swh_swhid": null,
+      "upstream_version": "2.0.0",
+      "version_date": "2005-05-01/03 (docs/Changelog 2005-05-01; tarball max mtime 2005-05-03)",
+      "copyright_author": {
+        "upstream_author": "aMule team (docs/AUTHORS: maintainers Kry, deltaHF, Xaignar; creator Stephane Colin)",
+        "copyright": "Copyright (C) aMule Project",
+        "license": "GNU GPL v2 (docs/COPYING, docs/license.txt); bundled AMP code under LGPL",
+        "debian_packager": "Julien Delange <julien@gunnm.org>"
+      },
+      "in_window_pre2008": true
+    },
+    {
+      "project": "aMule",
+      "debian_version": "2.0.0-1",
+      "file": "blind-scan/batch/amule/amule_2.0.0-1.dsc",
+      "url": "https://snapshot.debian.org/file/c53608b276c42f59901e374f049df0f5776baa6d",
+      "http": "200",
+      "size": 682,
+      "sha256": "5ec18d0636d8040b7fc3dca8e2d5d02f5e64c37a575aa567a1d5de8c4041616d",
+      "sha1": "c53608b276c42f59901e374f049df0f5776baa6d",
+      "snapshot_sha1": "c53608b276c42f59901e374f049df0f5776baa6d",
+      "sha1_matches_snapshot": true,
+      "archive_first_seen": "20050513T000000Z",
+      "source": "snapshot.debian.org",
+      "swh_swhid": null,
+      "upstream_version": "2.0.0",
+      "version_date": "2005-05-01/03 (docs/Changelog 2005-05-01; tarball max mtime 2005-05-03)",
+      "copyright_author": {
+        "upstream_author": "aMule team (docs/AUTHORS: maintainers Kry, deltaHF, Xaignar; creator Stephane Colin)",
+        "copyright": "Copyright (C) aMule Project",
+        "license": "GNU GPL v2 (docs/COPYING, docs/license.txt); bundled AMP code under LGPL",
+        "debian_packager": "Julien Delange <julien@gunnm.org>"
+      },
+      "in_window_pre2008": true
+    },
+    {
+      "project": "aMule",
+      "debian_version": "2.0.0-1",
+      "file": "blind-scan/batch/amule/amule_2.0.0.orig.tar.gz",
+      "url": "https://snapshot.debian.org/file/977c44a0bba91dccd936c45701e50a819a2e499c",
+      "http": "200",
+      "size": 3020037,
+      "sha256": "9baef09995debdb408bc9a6b289726df8439d79d8ff25b5c4f716b9405b5e79d",
+      "sha1": "977c44a0bba91dccd936c45701e50a819a2e499c",
+      "snapshot_sha1": "977c44a0bba91dccd936c45701e50a819a2e499c",
+      "sha1_matches_snapshot": true,
+      "archive_first_seen": "20050513T000000Z",
+      "source": "snapshot.debian.org",
+      "swh_swhid": null,
+      "contents": {
+        "members": 675,
+        "src_files": 315,
+        "cpp_files": 121,
+        "wx_refs": 13415,
+        "max_mtime_utc": "2005-05-03 00:55:26 UTC",
+        "top_dirs": [
+          "amule-2.0.0"
+        ]
+      },
+      "upstream_version": "2.0.0",
+      "version_date": "2005-05-01/03 (docs/Changelog 2005-05-01; tarball max mtime 2005-05-03)",
+      "copyright_author": {
+        "upstream_author": "aMule team (docs/AUTHORS: maintainers Kry, deltaHF, Xaignar; creator Stephane Colin)",
+        "copyright": "Copyright (C) aMule Project",
+        "license": "GNU GPL v2 (docs/COPYING, docs/license.txt); bundled AMP code under LGPL",
+        "debian_packager": "Julien Delange <julien@gunnm.org>"
+      },
+      "in_window_pre2008": true
+    },
+    {
+      "project": "aMule",
+      "debian_version": "2.1.3-1",
+      "file": "blind-scan/batch/amule/amule_2.1.3-1.diff.gz",
+      "url": "https://snapshot.debian.org/file/ecdc5c88b9de63f5a76023224508ee436064745e",
+      "http": "200",
+      "size": 18086,
+      "sha256": "e792cc76fd7e868b14053204e83c2967b0f0b58629eb157a2c37b6561fdd01ae",
+      "sha1": "ecdc5c88b9de63f5a76023224508ee436064745e",
+      "snapshot_sha1": "ecdc5c88b9de63f5a76023224508ee436064745e",
+      "sha1_matches_snapshot": true,
+      "archive_first_seen": "20060722T000000Z",
+      "source": "snapshot.debian.org",
+      "swh_swhid": null,
+      "upstream_version": "2.1.3",
+      "version_date": "2006-06-11 (docs/Changelog 'Version 2.1.3 ... 2006-06-11'; tarball max mtime 2006-06-11)",
+      "copyright_author": {
+        "upstream_author": "aMule team: maintainers Angel Vidal Veiga (Kry), K. B. (deltaHF), Mikkel Schubert (Xaignar); aMule creator Stephane Colin (BigBob); lmule creator Timo Kujala",
+        "copyright": "Copyright (C) aMule Project",
+        "license": "GNU GPL v2 (docs/COPYING); bundled AMP and wx-related code under LGPL",
+        "debian_packager": "Julien Delange <julien@gunnm.org>; co-maintainer Adeodato Simo <dato@net.com.org.es> (2006-06-04)"
+      },
+      "in_window_pre2008": true
+    },
+    {
+      "project": "aMule",
+      "debian_version": "2.1.3-1",
+      "file": "blind-scan/batch/amule/amule_2.1.3-1.dsc",
+      "url": "https://snapshot.debian.org/file/ad7410a1e720f868ebe7cb49068880d12b9fdb6d",
+      "http": "200",
+      "size": 910,
+      "sha256": "17ca588644d02651d671007a79f9e02fec1e9c79f472feada52e4da8b2fb6aa4",
+      "sha1": "ad7410a1e720f868ebe7cb49068880d12b9fdb6d",
+      "snapshot_sha1": "ad7410a1e720f868ebe7cb49068880d12b9fdb6d",
+      "sha1_matches_snapshot": true,
+      "archive_first_seen": "20060722T000000Z",
+      "source": "snapshot.debian.org",
+      "swh_swhid": "swh:1:cnt:1ea2844883927730889f30c0211f3c43a82606e5",
+      "upstream_version": "2.1.3",
+      "version_date": "2006-06-11 (docs/Changelog 'Version 2.1.3 ... 2006-06-11'; tarball max mtime 2006-06-11)",
+      "copyright_author": {
+        "upstream_author": "aMule team: maintainers Angel Vidal Veiga (Kry), K. B. (deltaHF), Mikkel Schubert (Xaignar); aMule creator Stephane Colin (BigBob); lmule creator Timo Kujala",
+        "copyright": "Copyright (C) aMule Project",
+        "license": "GNU GPL v2 (docs/COPYING); bundled AMP and wx-related code under LGPL",
+        "debian_packager": "Julien Delange <julien@gunnm.org>; co-maintainer Adeodato Simo <dato@net.com.org.es> (2006-06-04)"
+      },
+      "in_window_pre2008": true
+    },
+    {
+      "project": "aMule",
+      "debian_version": "2.1.3-1",
+      "file": "blind-scan/batch/amule/amule_2.1.3.orig.tar.gz",
+      "url": "https://snapshot.debian.org/file/6fd565eb9ec8d81b821d5fd32de49a1f2cb21e6e",
+      "http": "200",
+      "size": 4087524,
+      "sha256": "088a1b3dbd4f51f09e2995d5d4f48c22ea25e555b483b40403e604b45e6074d0",
+      "sha1": "6fd565eb9ec8d81b821d5fd32de49a1f2cb21e6e",
+      "snapshot_sha1": "6fd565eb9ec8d81b821d5fd32de49a1f2cb21e6e",
+      "sha1_matches_snapshot": true,
+      "archive_first_seen": "20060722T000000Z",
+      "source": "snapshot.debian.org",
+      "swh_swhid": null,
+      "contents": {
+        "members": 927,
+        "src_files": 371,
+        "cpp_files": 156,
+        "wx_refs": 13657,
+        "max_mtime_utc": "2006-06-11 15:10:58 UTC",
+        "top_dirs": [
+          "aMule-2.1.3"
+        ]
+      },
+      "upstream_version": "2.1.3",
+      "version_date": "2006-06-11 (docs/Changelog 'Version 2.1.3 ... 2006-06-11'; tarball max mtime 2006-06-11)",
+      "copyright_author": {
+        "upstream_author": "aMule team: maintainers Angel Vidal Veiga (Kry), K. B. (deltaHF), Mikkel Schubert (Xaignar); aMule creator Stephane Colin (BigBob); lmule creator Timo Kujala",
+        "copyright": "Copyright (C) aMule Project",
+        "license": "GNU GPL v2 (docs/COPYING); bundled AMP and wx-related code under LGPL",
+        "debian_packager": "Julien Delange <julien@gunnm.org>; co-maintainer Adeodato Simo <dato@net.com.org.es> (2006-06-04)"
+      },
+      "in_window_pre2008": true
+    }
+  ],
+  "gaps": [
+    "FileZilla 2.2.x classic (Win32/wxWidgets 2.x) source: no pre-2008 copy obtained. Debian never packaged FileZilla 2.x; SourceForge project files for FileZilla_Client/2.2.32 return 404; Software Heritage has no such origin/tarball; Wayback was offline.",
+    "FileZilla 3.0.x stable releases of 2007 (3.0.0 final, 3.0.5, ...): first Debian snapshot upload after 3.0.0~beta2 is filezilla 3.0.7.1-1 (2008-02-22), i.e. outside the window. Pre-2008 FileZilla 3 coverage here is therefore 2.9.4+cvs20060919 (2006-09-19) and 3.0.0~beta2 (2006-10).",
+    "aMule 2.2.x: first upstream 2.2.x releases are 2008 (aMule 2.2.0 ~2008-03, 2.2.1 2008-06), so pre-2008 aMule coverage stops at 2.1.3 (2006-06-11)."
+  ]
+}

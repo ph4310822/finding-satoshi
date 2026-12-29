@@ -1,0 +1,16 @@
+{
+  "host": "news.gmane.io",
+  "port": 119,
+  "group": "gmane.mail.spam.hashcash",
+  "timestamp_utc": "2026-12-23T00:28:32Z",
+  "banner": "200 news.gmane.io InterNetNews NNRP server INN 2.7.3 ready (posting ok)",
+  "group_response": "211 1013 1 1025 gmane.mail.spam.hashcash",
+  "xover_response": "224 Overview information for 1-1025 follows",
+  "xover_rows": 1013,
+  "articles_fetched": 1013,
+  "articles_failed": 0,
+  "failed_detail": [],
+  "mbox_path": "cypherpunks-hashcash-stylometry/raw/hashcash/hashcash-gmane-nntp.mbox",
+  "elapsed_s": 462.1,
+  "quit": "205 Bye!"
+}

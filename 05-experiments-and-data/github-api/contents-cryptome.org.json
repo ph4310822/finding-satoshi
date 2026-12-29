@@ -1,0 +1,130 @@
+[
+  {
+    "name": "cpnkwho-102296.txt",
+    "path": "cryptome.org/cpnkwho-102296.txt",
+    "sha": "c3ce37ae1cf5af6d9782b52c09f552a64a1a4760",
+    "size": 35278,
+    "url": "https://api.github.com/repos/Famicoman/cypherpunks-mailing-list-archives/contents/cryptome.org/cpnkwho-102296.txt?ref=master",
+    "html_url": "https://github.com/Famicoman/cypherpunks-mailing-list-archives/blob/master/cryptome.org/cpnkwho-102296.txt",
+    "git_url": "https://api.github.com/repos/Famicoman/cypherpunks-mailing-list-archives/git/blobs/c3ce37ae1cf5af6d9782b52c09f552a64a1a4760",
+    "download_url": "https://raw.githubusercontent.com/Famicoman/cypherpunks-mailing-list-archives/master/cryptome.org/cpnkwho-102296.txt",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/Famicoman/cypherpunks-mailing-list-archives/contents/cryptome.org/cpnkwho-102296.txt?ref=master",
+      "git": "https://api.github.com/repos/Famicoman/cypherpunks-mailing-list-archives/git/blobs/c3ce37ae1cf5af6d9782b52c09f552a64a1a4760",
+      "html": "https://github.com/Famicoman/cypherpunks-mailing-list-archives/blob/master/cryptome.org/cpnkwho-102296.txt"
+    }
+  },
+  {
+    "name": "cyp-1992.txt",
+    "path": "cryptome.org/cyp-1992.txt",
+    "sha": "82ec241b8b4e400b85a75fe3434906bad245f6cf",
+    "size": 2254089,
+    "url": "https://api.github.com/repos/Famicoman/cypherpunks-mailing-list-archives/contents/cryptome.org/cyp-1992.txt?ref=master",
+    "html_url": "https://github.com/Famicoman/cypherpunks-mailing-list-archives/blob/master/cryptome.org/cyp-1992.txt",
+    "git_url": "https://api.github.com/repos/Famicoman/cypherpunks-mailing-list-archives/git/blobs/82ec241b8b4e400b85a75fe3434906bad245f6cf",
+    "download_url": "https://raw.githubusercontent.com/Famicoman/cypherpunks-mailing-list-archives/master/cryptome.org/cyp-1992.txt",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/Famicoman/cypherpunks-mailing-list-archives/contents/cryptome.org/cyp-1992.txt?ref=master",
+      "git": "https://api.github.com/repos/Famicoman/cypherpunks-mailing-list-archives/git/blobs/82ec241b8b4e400b85a75fe3434906bad245f6cf",
+      "html": "https://github.com/Famicoman/cypherpunks-mailing-list-archives/blob/master/cryptome.org/cyp-1992.txt"
+    }
+  },
+  {
+    "name": "cyp-1993.txt",
+    "path": "cryptome.org/cyp-1993.txt",
+    "sha": "974cdfa0af40643cf9d13354777ab61c018d1b53",
+    "size": 21564267,
+    "url": "https://api.github.com/repos/Famicoman/cypherpunks-mailing-list-archives/contents/cryptome.org/cyp-1993.txt?ref=master",
+    "html_url": "https://github.com/Famicoman/cypherpunks-mailing-list-archives/blob/master/cryptome.org/cyp-1993.txt",
+    "git_url": "https://api.github.com/repos/Famicoman/cypherpunks-mailing-list-archives/git/blobs/974cdfa0af40643cf9d13354777ab61c018d1b53",
+    "download_url": "https://raw.githubusercontent.com/Famicoman/cypherpunks-mailing-list-archives/master/cryptome.org/cyp-1993.txt",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/Famicoman/cypherpunks-mailing-list-archives/contents/cryptome.org/cyp-1993.txt?ref=master",
+      "git": "https://api.github.com/repos/Famicoman/cypherpunks-mailing-list-archives/git/blobs/974cdfa0af40643cf9d13354777ab61c018d1b53",
+      "html": "https://github.com/Famicoman/cypherpunks-mailing-list-archives/blob/master/cryptome.org/cyp-1993.txt"
+    }
+  },
+  {
+    "name": "cyp-1994.txt",
+    "path": "cryptome.org/cyp-1994.txt",
+    "sha": "e4f23f337bef2e2e6ec56383a52747bb9fb7bc01",
+    "size": 34176952,
+    "url": "https://api.github.com/repos/Famicoman/cypherpunks-mailing-list-archives/contents/cryptome.org/cyp-1994.txt?ref=master",
+    "html_url": "https://github.com/Famicoman/cypherpunks-mailing-list-archives/blob/master/cryptome.org/cyp-1994.txt",
+    "git_url": "https://api.github.com/repos/Famicoman/cypherpunks-mailing-list-archives/git/blobs/e4f23f337bef2e2e6ec56383a52747bb9fb7bc01",
+    "download_url": "https://raw.githubusercontent.com/Famicoman/cypherpunks-mailing-list-archives/master/cryptome.org/cyp-1994.txt",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/Famicoman/cypherpunks-mailing-list-archives/contents/cryptome.org/cyp-1994.txt?ref=master",
+      "git": "https://api.github.com/repos/Famicoman/cypherpunks-mailing-list-archives/git/blobs/e4f23f337bef2e2e6ec56383a52747bb9fb7bc01",
+      "html": "https://github.com/Famicoman/cypherpunks-mailing-list-archives/blob/master/cryptome.org/cyp-1994.txt"
+    }
+  },
+  {
+    "name": "cyp-1995.txt",
+    "path": "cryptome.org/cyp-1995.txt",
+    "sha": "b29291640939555c52461ba2bdf816e62c27d29b",
+    "size": 29133386,
+    "url": "https://api.github.com/repos/Famicoman/cypherpunks-mailing-list-archives/contents/cryptome.org/cyp-1995.txt?ref=master",
+    "html_url": "https://github.com/Famicoman/cypherpunks-mailing-list-archives/blob/master/cryptome.org/cyp-1995.txt",
+    "git_url": "https://api.github.com/repos/Famicoman/cypherpunks-mailing-list-archives/git/blobs/b29291640939555c52461ba2bdf816e62c27d29b",
+    "download_url": "https://raw.githubusercontent.com/Famicoman/cypherpunks-mailing-list-archives/master/cryptome.org/cyp-1995.txt",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/Famicoman/cypherpunks-mailing-list-archives/contents/cryptome.org/cyp-1995.txt?ref=master",
+      "git": "https://api.github.com/repos/Famicoman/cypherpunks-mailing-list-archives/git/blobs/b29291640939555c52461ba2bdf816e62c27d29b",
+      "html": "https://github.com/Famicoman/cypherpunks-mailing-list-archives/blob/master/cryptome.org/cyp-1995.txt"
+    }
+  },
+  {
+    "name": "cyp-1996.txt",
+    "path": "cryptome.org/cyp-1996.txt",
+    "sha": "3caa96691375fa5f09834712afe9a405f8b9bce0",
+    "size": 61664183,
+    "url": "https://api.github.com/repos/Famicoman/cypherpunks-mailing-list-archives/contents/cryptome.org/cyp-1996.txt?ref=master",
+    "html_url": "https://github.com/Famicoman/cypherpunks-mailing-list-archives/blob/master/cryptome.org/cyp-1996.txt",
+    "git_url": "https://api.github.com/repos/Famicoman/cypherpunks-mailing-list-archives/git/blobs/3caa96691375fa5f09834712afe9a405f8b9bce0",
+    "download_url": "https://raw.githubusercontent.com/Famicoman/cypherpunks-mailing-list-archives/master/cryptome.org/cyp-1996.txt",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/Famicoman/cypherpunks-mailing-list-archives/contents/cryptome.org/cyp-1996.txt?ref=master",
+      "git": "https://api.github.com/repos/Famicoman/cypherpunks-mailing-list-archives/git/blobs/3caa96691375fa5f09834712afe9a405f8b9bce0",
+      "html": "https://github.com/Famicoman/cypherpunks-mailing-list-archives/blob/master/cryptome.org/cyp-1996.txt"
+    }
+  },
+  {
+    "name": "cyp-1997.txt",
+    "path": "cryptome.org/cyp-1997.txt",
+    "sha": "90cb1b9540950e6ce7d743ea11b160a8adcbc1a4",
+    "size": 59523642,
+    "url": "https://api.github.com/repos/Famicoman/cypherpunks-mailing-list-archives/contents/cryptome.org/cyp-1997.txt?ref=master",
+    "html_url": "https://github.com/Famicoman/cypherpunks-mailing-list-archives/blob/master/cryptome.org/cyp-1997.txt",
+    "git_url": "https://api.github.com/repos/Famicoman/cypherpunks-mailing-list-archives/git/blobs/90cb1b9540950e6ce7d743ea11b160a8adcbc1a4",
+    "download_url": "https://raw.githubusercontent.com/Famicoman/cypherpunks-mailing-list-archives/master/cryptome.org/cyp-1997.txt",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/Famicoman/cypherpunks-mailing-list-archives/contents/cryptome.org/cyp-1997.txt?ref=master",
+      "git": "https://api.github.com/repos/Famicoman/cypherpunks-mailing-list-archives/git/blobs/90cb1b9540950e6ce7d743ea11b160a8adcbc1a4",
+      "html": "https://github.com/Famicoman/cypherpunks-mailing-list-archives/blob/master/cryptome.org/cyp-1997.txt"
+    }
+  },
+  {
+    "name": "cyp-1998.txt",
+    "path": "cryptome.org/cyp-1998.txt",
+    "sha": "85020e33046bcfe49c1f5d0d0413fe8612b4a9c4",
+    "size": 31488001,
+    "url": "https://api.github.com/repos/Famicoman/cypherpunks-mailing-list-archives/contents/cryptome.org/cyp-1998.txt?ref=master",
+    "html_url": "https://github.com/Famicoman/cypherpunks-mailing-list-archives/blob/master/cryptome.org/cyp-1998.txt",
+    "git_url": "https://api.github.com/repos/Famicoman/cypherpunks-mailing-list-archives/git/blobs/85020e33046bcfe49c1f5d0d0413fe8612b4a9c4",
+    "download_url": "https://raw.githubusercontent.com/Famicoman/cypherpunks-mailing-list-archives/master/cryptome.org/cyp-1998.txt",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/Famicoman/cypherpunks-mailing-list-archives/contents/cryptome.org/cyp-1998.txt?ref=master",
+      "git": "https://api.github.com/repos/Famicoman/cypherpunks-mailing-list-archives/git/blobs/85020e33046bcfe49c1f5d0d0413fe8612b4a9c4",
+      "html": "https://github.com/Famicoman/cypherpunks-mailing-list-archives/blob/master/cryptome.org/cyp-1998.txt"
+    }
+  }
+]

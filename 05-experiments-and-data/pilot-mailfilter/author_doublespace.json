@@ -1,0 +1,450 @@
+[
+ {
+  "author": "David Wagner",
+  "ratio": 0.9852941176470589,
+  "bounds": 68,
+  "double": 67,
+  "words": 2060,
+  "msgs": 6
+ },
+ {
+  "author": "Dan Kaminsky",
+  "ratio": 0.9722222222222222,
+  "bounds": 36,
+  "double": 35,
+  "words": 799,
+  "msgs": 4
+ },
+ {
+  "author": "Satoshi Nakamoto",
+  "ratio": 0.946969696969697,
+  "bounds": 132,
+  "double": 125,
+  "words": 4065,
+  "msgs": 15
+ },
+ {
+  "author": "Jerry Leichter",
+  "ratio": 0.9259259259259259,
+  "bounds": 108,
+  "double": 100,
+  "words": 3361,
+  "msgs": 14
+ },
+ {
+  "author": "IanG",
+  "ratio": 0.9041095890410958,
+  "bounds": 73,
+  "double": 66,
+  "words": 1579,
+  "msgs": 7
+ },
+ {
+  "author": "Ray Dillinger",
+  "ratio": 0.9012345679012346,
+  "bounds": 81,
+  "double": 73,
+  "words": 3286,
+  "msgs": 6
+ },
+ {
+  "author": "Steven M. Bellovin",
+  "ratio": 0.8836206896551724,
+  "bounds": 232,
+  "double": 205,
+  "words": 8449,
+  "msgs": 77
+ },
+ {
+  "author": "William Allen Simpson",
+  "ratio": 0.8611111111111112,
+  "bounds": 36,
+  "double": 31,
+  "words": 1281,
+  "msgs": 6
+ },
+ {
+  "author": "John Denker",
+  "ratio": 0.8561151079136691,
+  "bounds": 139,
+  "double": 119,
+  "words": 4911,
+  "msgs": 13
+ },
+ {
+  "author": "Florian Weimer",
+  "ratio": 0.8529411764705882,
+  "bounds": 68,
+  "double": 58,
+  "words": 2678,
+  "msgs": 32
+ },
+ {
+  "author": "Matt Blaze",
+  "ratio": 0.8392857142857143,
+  "bounds": 56,
+  "double": 47,
+  "words": 2541,
+  "msgs": 9
+ },
+ {
+  "author": "Crawford Nathan-HMGT87",
+  "ratio": 0.8297872340425532,
+  "bounds": 47,
+  "double": 39,
+  "words": 1431,
+  "msgs": 5
+ },
+ {
+  "author": "Nicolas Williams",
+  "ratio": 0.8192771084337349,
+  "bounds": 83,
+  "double": 68,
+  "words": 2794,
+  "msgs": 26
+ },
+ {
+  "author": "Charles Jackson",
+  "ratio": 0.8,
+  "bounds": 40,
+  "double": 32,
+  "words": 1203,
+  "msgs": 6
+ },
+ {
+  "author": "Leichter, Jerry",
+  "ratio": 0.7947214076246334,
+  "bounds": 682,
+  "double": 542,
+  "words": 23986,
+  "msgs": 64
+ },
+ {
+  "author": "John Gilmore",
+  "ratio": 0.7887323943661971,
+  "bounds": 71,
+  "double": 56,
+  "words": 2274,
+  "msgs": 5
+ },
+ {
+  "author": "Alex Alten",
+  "ratio": 0.7837837837837838,
+  "bounds": 37,
+  "double": 29,
+  "words": 1113,
+  "msgs": 7
+ },
+ {
+  "author": "James A. Donald",
+  "ratio": 0.7763975155279503,
+  "bounds": 161,
+  "double": 125,
+  "words": 10429,
+  "msgs": 56
+ },
+ {
+  "author": "Dave Korn",
+  "ratio": 0.775,
+  "bounds": 40,
+  "double": 31,
+  "words": 1998,
+  "msgs": 18
+ },
+ {
+  "author": "Ian G",
+  "ratio": 0.7738095238095238,
+  "bounds": 84,
+  "double": 65,
+  "words": 2599,
+  "msgs": 10
+ },
+ {
+  "author": "Peter Gutmann",
+  "ratio": 0.7516198704103672,
+  "bounds": 463,
+  "double": 348,
+  "words": 21538,
+  "msgs": 129
+ },
+ {
+  "author": "Arshad Noor",
+  "ratio": 0.6796116504854369,
+  "bounds": 103,
+  "double": 70,
+  "words": 5579,
+  "msgs": 29
+ },
+ {
+  "author": "zooko",
+  "ratio": 0.6554621848739496,
+  "bounds": 238,
+  "double": 156,
+  "words": 12432,
+  "msgs": 21
+ },
+ {
+  "author": "David G. Koontz",
+  "ratio": 0.5378787878787878,
+  "bounds": 132,
+  "double": 71,
+  "words": 5491,
+  "msgs": 24
+ },
+ {
+  "author": "dan at geer.org",
+  "ratio": 0.47560975609756095,
+  "bounds": 82,
+  "double": 39,
+  "words": 4666,
+  "msgs": 28
+ },
+ {
+  "author": "Bill Frantz",
+  "ratio": 0.38,
+  "bounds": 50,
+  "double": 19,
+  "words": 1741,
+  "msgs": 13
+ },
+ {
+  "author": "' =JeffH '",
+  "ratio": 0.3157894736842105,
+  "bounds": 38,
+  "double": 12,
+  "words": 2251,
+  "msgs": 17
+ },
+ {
+  "author": "David Chessler",
+  "ratio": 0.19718309859154928,
+  "bounds": 71,
+  "double": 14,
+  "words": 2306,
+  "msgs": 2
+ },
+ {
+  "author": "mclausen at deloitte.dk (Clausen, Martin (DK - Copenhagen))",
+  "ratio": 0.1388888888888889,
+  "bounds": 36,
+  "double": 5,
+  "words": 1109,
+  "msgs": 2
+ },
+ {
+  "author": "Alexander Klimov",
+  "ratio": 0.1,
+  "bounds": 30,
+  "double": 3,
+  "words": 2093,
+  "msgs": 12
+ },
+ {
+  "author": "Jack Lloyd",
+  "ratio": 0.08163265306122448,
+  "bounds": 49,
+  "double": 4,
+  "words": 2874,
+  "msgs": 18
+ },
+ {
+  "author": "R.A. Hettinga",
+  "ratio": 0.0641025641025641,
+  "bounds": 78,
+  "double": 5,
+  "words": 4085,
+  "msgs": 11
+ },
+ {
+  "author": "Hal Finney",
+  "ratio": 0.06349206349206349,
+  "bounds": 189,
+  "double": 12,
+  "words": 6866,
+  "msgs": 21
+ },
+ {
+  "author": "Sherri Davidoff",
+  "ratio": 0.05555555555555555,
+  "bounds": 36,
+  "double": 2,
+  "words": 1345,
+  "msgs": 6
+ },
+ {
+  "author": "Victor Duchovni",
+  "ratio": 0.050505050505050504,
+  "bounds": 99,
+  "double": 5,
+  "words": 3649,
+  "msgs": 30
+ },
+ {
+  "author": "Perry E. Metzger",
+  "ratio": 0.041666666666666664,
+  "bounds": 480,
+  "double": 20,
+  "words": 18978,
+  "msgs": 150
+ },
+ {
+  "author": "Eric Rescorla",
+  "ratio": 0.03669724770642202,
+  "bounds": 109,
+  "double": 4,
+  "words": 3841,
+  "msgs": 33
+ },
+ {
+  "author": "Dirk-Willem van Gulik",
+  "ratio": 0.030303030303030304,
+  "bounds": 33,
+  "double": 1,
+  "words": 2123,
+  "msgs": 11
+ },
+ {
+  "author": "Guus Sliepen",
+  "ratio": 0.02857142857142857,
+  "bounds": 35,
+  "double": 1,
+  "words": 1048,
+  "msgs": 3
+ },
+ {
+  "author": "Anne & Lynn Wheeler",
+  "ratio": 0.02109704641350211,
+  "bounds": 237,
+  "double": 5,
+  "words": 7355,
+  "msgs": 29
+ },
+ {
+  "author": "Ed Gerck",
+  "ratio": 0.014814814814814815,
+  "bounds": 135,
+  "double": 2,
+  "words": 5002,
+  "msgs": 23
+ },
+ {
+  "author": "Jon Callas",
+  "ratio": 0.0,
+  "bounds": 164,
+  "double": 0,
+  "words": 4625,
+  "msgs": 22
+ },
+ {
+  "author": "Ben Laurie",
+  "ratio": 0.0,
+  "bounds": 157,
+  "double": 0,
+  "words": 5538,
+  "msgs": 67
+ },
+ {
+  "author": "Allen",
+  "ratio": 0.0,
+  "bounds": 120,
+  "double": 0,
+  "words": 4984,
+  "msgs": 29
+ },
+ {
+  "author": "=?UTF-8?Q?Ivan_Krsti=C4=87?=",
+  "ratio": 0.0,
+  "bounds": 80,
+  "double": 0,
+  "words": 3187,
+  "msgs": 27
+ },
+ {
+  "author": "Greg Rose",
+  "ratio": 0.0,
+  "bounds": 72,
+  "double": 0,
+  "words": 1784,
+  "msgs": 12
+ },
+ {
+  "author": "mheyman at gmail.com",
+  "ratio": 0.0,
+  "bounds": 58,
+  "double": 0,
+  "words": 1963,
+  "msgs": 13
+ },
+ {
+  "author": "Thierry Moreau",
+  "ratio": 0.0,
+  "bounds": 45,
+  "double": 0,
+  "words": 2165,
+  "msgs": 14
+ },
+ {
+  "author": "Eugen Leitl",
+  "ratio": 0.0,
+  "bounds": 45,
+  "double": 0,
+  "words": 2004,
+  "msgs": 7
+ },
+ {
+  "author": "Paul Hoffman",
+  "ratio": 0.0,
+  "bounds": 45,
+  "double": 0,
+  "words": 1403,
+  "msgs": 17
+ },
+ {
+  "author": "David Molnar",
+  "ratio": 0.0,
+  "bounds": 44,
+  "double": 0,
+  "words": 1542,
+  "msgs": 4
+ },
+ {
+  "author": "Ali, Saqib",
+  "ratio": 0.0,
+  "bounds": 37,
+  "double": 0,
+  "words": 1372,
+  "msgs": 25
+ },
+ {
+  "author": "Marcos el Ruptor",
+  "ratio": 0.0,
+  "bounds": 33,
+  "double": 0,
+  "words": 1186,
+  "msgs": 7
+ },
+ {
+  "author": "Sampo Syreeni",
+  "ratio": 0.0,
+  "bounds": 31,
+  "double": 0,
+  "words": 971,
+  "msgs": 2
+ },
+ {
+  "author": "Jacob Appelbaum",
+  "ratio": 0.0,
+  "bounds": 31,
+  "double": 0,
+  "words": 949,
+  "msgs": 7
+ },
+ {
+  "author": "Philipp =?iso-8859-1?q?G=FChring?=",
+  "ratio": 0.0,
+  "bounds": 30,
+  "double": 0,
+  "words": 1558,
+  "msgs": 6
+ }
+]

@@ -1,0 +1,14 @@
+gna.org|https://gna.org/
+savannah.gnu.org|https://savannah.gnu.org/
+savannah stats|https://savannah.gnu.org/stats/
+alioth.debian.org|https://alioth.debian.org/
+tigris.org|https://www.tigris.org/
+java.net|https://www.java.net/
+dev.java.net|https://dev.java.net/
+cgit.kde.org|https://cgit.kde.org/
+invent.kde.org|https://invent.kde.org/
+launchpad.net|https://launchpad.net/
+freshmeat.net|http://freshmeat.net/
+freecode.com|http://freecode.com/
+git.gnome.org|https://git.gnome.org/
+sourceforge.net|https://sourceforge.net/

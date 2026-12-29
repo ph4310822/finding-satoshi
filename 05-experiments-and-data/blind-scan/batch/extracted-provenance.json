@@ -1,0 +1,803 @@
+{
+  "archives": [
+    {
+      "archive": "amule_1.2.6+rc8.orig.tar.gz",
+      "members": 530,
+      "src_files": 285,
+      "cpp_files": 108,
+      "wx_refs": 10725,
+      "tops": [
+        "amule-1.2.6+rc8"
+      ],
+      "max_mtime": "2004-12-22 00:20:36 UTC",
+      "copyright_snippets": [
+        {
+          "path": "amule-1.2.6+rc8/docs/AUTHORS",
+          "lines": [
+            "Current (aMule)  author(s):",
+            "| Maintainer(s):                                                        |",
+            "Original (xMule) author(s):",
+            "| Maintainer(s):                                                        |",
+            "Original (lMule)  author(s):",
+            "| Maintainer(s):                                                        |"
+          ]
+        },
+        {
+          "path": "amule-1.2.6+rc8/docs/license.txt",
+          "lines": [
+            "GNU GENERAL PUBLIC LICENSE",
+            "Copyright (C) 1989, 1991 Free Software Foundation, Inc.",
+            "of this license document, but changing it is not allowed.",
+            "The licenses for most software are designed to take away your",
+            "License is intended to guarantee your freedom to share and change free",
+            "General Public License applies to most of the Free Software",
+            "Foundation's software and to any other program whose authors commit to",
+            "the GNU Library General Public License instead.)  You can apply it to",
+            "price.  Our General Public Licenses are designed to make sure that you",
+            "We protect your rights with two steps: (1) copyright the software, and",
+            "(2) offer you this license which gives you legal permission to copy,",
+            "Also, for each author's protection and ours, we want to make certain",
+            "authors' reputations.",
+            "program will individually obtain patent licenses, in effect making the"
+          ]
+        },
+        {
+          "path": "amule-1.2.6+rc8/docs/COPYING",
+          "lines": [
+            "GNU GENERAL PUBLIC LICENSE",
+            "Copyright (C) 1989, 1991 Free Software Foundation, Inc.",
+            "of this license document, but changing it is not allowed.",
+            "The licenses for most software are designed to take away your",
+            "License is intended to guarantee your freedom to share and change free",
+            "General Public License applies to most of the Free Software",
+            "Foundation's software and to any other program whose authors commit to",
+            "the GNU Library General Public License instead.)  You can apply it to",
+            "price.  Our General Public Licenses are designed to make sure that you",
+            "We protect your rights with two steps: (1) copyright the software, and",
+            "(2) offer you this license which gives you legal permission to copy,",
+            "Also, for each author's protection and ours, we want to make certain",
+            "authors' reputations.",
+            "program will individually obtain patent licenses, in effect making the"
+          ]
+        }
+      ],
+      "date_evidence": [
+        {
+          "path": "amule-1.2.6+rc8/docs/Changelog",
+          "first_date_lines": [
+            "2004-12-21",
+            "2004-10-19"
+          ]
+        },
+        {
+          "path": "amule-1.2.6+rc8/intl/ChangeLog",
+          "first_date_lines": [
+            "2002-08-06  GNU  <bug-gnu-gettext@gnu.org>"
+          ]
+        }
+      ],
+      "project": "amule",
+      "sha256": "a6e4d5f8685368b57526c1e504296d8b13bf2ce38451a4054c8229c66e1635f2",
+      "size": 2547131
+    },
+    {
+      "archive": "amule_2.0.0.orig.tar.gz",
+      "members": 675,
+      "src_files": 315,
+      "cpp_files": 121,
+      "wx_refs": 13415,
+      "tops": [
+        "amule-2.0.0"
+      ],
+      "max_mtime": "2005-05-03 00:55:26 UTC",
+      "copyright_snippets": [
+        {
+          "path": "amule-2.0.0/docs/AUTHORS",
+          "lines": [
+            "Current (aMule) author(s):",
+            "| Maintainer(s):                                                                   |",
+            "Original (xMule) author(s):",
+            "| Maintainer(s):                                                                   |",
+            "Original (lMule) author(s):",
+            "| Maintainer(s):                                                                   |"
+          ]
+        },
+        {
+          "path": "amule-2.0.0/docs/COPYING",
+          "lines": [
+            "GNU GENERAL PUBLIC LICENSE",
+            "Copyright (C) 1989, 1991 Free Software Foundation, Inc.",
+            "of this license document, but changing it is not allowed.",
+            "The licenses for most software are designed to take away your",
+            "License is intended to guarantee your freedom to share and change free",
+            "General Public License applies to most of the Free Software",
+            "Foundation's software and to any other program whose authors commit to",
+            "the GNU Library General Public License instead.)  You can apply it to",
+            "price.  Our General Public Licenses are designed to make sure that you",
+            "We protect your rights with two steps: (1) copyright the software, and",
+            "(2) offer you this license which gives you legal permission to copy,",
+            "Also, for each author's protection and ours, we want to make certain",
+            "authors' reputations.",
+            "program will individually obtain patent licenses, in effect making the"
+          ]
+        },
+        {
+          "path": "amule-2.0.0/docs/license.txt",
+          "lines": [
+            "GNU GENERAL PUBLIC LICENSE",
+            "Copyright (C) 1989, 1991 Free Software Foundation, Inc.",
+            "of this license document, but changing it is not allowed.",
+            "The licenses for most software are designed to take away your",
+            "License is intended to guarantee your freedom to share and change free",
+            "General Public License applies to most of the Free Software",
+            "Foundation's software and to any other program whose authors commit to",
+            "the GNU Library General Public License instead.)  You can apply it to",
+            "price.  Our General Public Licenses are designed to make sure that you",
+            "We protect your rights with two steps: (1) copyright the software, and",
+            "(2) offer you this license which gives you legal permission to copy,",
+            "Also, for each author's protection and ours, we want to make certain",
+            "authors' reputations.",
+            "program will individually obtain patent licenses, in effect making the"
+          ]
+        }
+      ],
+      "date_evidence": [
+        {
+          "path": "amule-2.0.0/docs/Changelog",
+          "first_date_lines": [
+            "2005-05-01"
+          ]
+        },
+        {
+          "path": "amule-2.0.0/intl/ChangeLog",
+          "first_date_lines": [
+            "2002-08-06  GNU  <bug-gnu-gettext@gnu.org>"
+          ]
+        }
+      ],
+      "project": "amule",
+      "sha256": "9baef09995debdb408bc9a6b289726df8439d79d8ff25b5c4f716b9405b5e79d",
+      "size": 3020037
+    },
+    {
+      "archive": "amule_2.1.3.orig.tar.gz",
+      "members": 927,
+      "src_files": 371,
+      "cpp_files": 156,
+      "wx_refs": 13657,
+      "tops": [
+        "aMule-2.1.3"
+      ],
+      "max_mtime": "2006-06-11 15:10:58 UTC",
+      "copyright_snippets": [
+        {
+          "path": "aMule-2.1.3/src/utils/amps/COPYING",
+          "lines": [
+            "GNU LIBRARY GENERAL PUBLIC LICENSE",
+            "Copyright (C) 1991 Free Software Foundation, Inc.",
+            "of this license document, but changing it is not allowed.",
+            "[This is the first released version of the library GPL.  It is",
+            "numbered 2 because it goes with version 2 of the ordinary GPL.]",
+            "The licenses for most software are designed to take away your",
+            "Licenses are intended to guarantee your freedom to share and change",
+            "This license, the Library General Public License, applies to some",
+            "other libraries whose authors decide to use it.  You can use it for",
+            "price.  Our General Public Licenses are designed to make sure that you",
+            "Our method of protecting your rights has two steps: (1) copyright",
+            "the library, and (2) offer you this license which gives you legal",
+            "the original authors' reputations.",
+            "software will individually obtain patent licenses, thus in effect"
+          ]
+        },
+        {
+          "path": "aMule-2.1.3/docs/AUTHORS",
+          "lines": [
+            "Current (aMule) author(s):",
+            "| Maintainer(s):                                                                   |",
+            "Original (xMule) author(s):",
+            "| Maintainer(s):                                                                   |",
+            "Original (lMule) author(s):",
+            "| Maintainer(s):                                                                   |"
+          ]
+        },
+        {
+          "path": "aMule-2.1.3/docs/license.txt",
+          "lines": [
+            "GNU GENERAL PUBLIC LICENSE",
+            "Copyright (C) 1989, 1991 Free Software Foundation, Inc.",
+            "of this license document, but changing it is not allowed.",
+            "The licenses for most software are designed to take away your",
+            "License is intended to guarantee your freedom to share and change free",
+            "General Public License applies to most of the Free Software",
+            "Foundation's software and to any other program whose authors commit to",
+            "the GNU Library General Public License instead.)  You can apply it to",
+            "price.  Our General Public Licenses are designed to make sure that you",
+            "We protect your rights with two steps: (1) copyright the software, and",
+            "(2) offer you this license which gives you legal permission to copy,",
+            "Also, for each author's protection and ours, we want to make certain",
+            "authors' reputations.",
+            "program will individually obtain patent licenses, in effect making the"
+          ]
+        },
+        {
+          "path": "aMule-2.1.3/docs/COPYING",
+          "lines": [
+            "GNU GENERAL PUBLIC LICENSE",
+            "Copyright (C) 1989, 1991 Free Software Foundation, Inc.",
+            "of this license document, but changing it is not allowed.",
+            "The licenses for most software are designed to take away your",
+            "License is intended to guarantee your freedom to share and change free",
+            "General Public License applies to most of the Free Software",
+            "Foundation's software and to any other program whose authors commit to",
+            "the GNU Library General Public License instead.)  You can apply it to",
+            "price.  Our General Public Licenses are designed to make sure that you",
+            "We protect your rights with two steps: (1) copyright the software, and",
+            "(2) offer you this license which gives you legal permission to copy,",
+            "Also, for each author's protection and ours, we want to make certain",
+            "authors' reputations.",
+            "program will individually obtain patent licenses, in effect making the"
+          ]
+        },
+        {
+          "path": "aMule-2.1.3/unittests/muleunit/license.txt",
+          "lines": [
+            "GNU LESSER GENERAL PUBLIC LICENSE",
+            "Copyright (C) 1991, 1999 Free Software Foundation, Inc.",
+            "of this license document, but changing it is not allowed.",
+            "[This is the first released version of the Lesser GPL.  It also counts",
+            "as the successor of the GNU Library Public License, version 2, hence",
+            "The licenses for most software are designed to take away your",
+            "Licenses are intended to guarantee your freedom to share and change",
+            "This license, the Lesser General Public License, applies to some",
+            "Free Software Foundation and other authors who decide to use it.  You",
+            "this license or the ordinary General Public License is the better",
+            "not price.  Our General Public Licenses are designed to make sure that",
+            "We protect your rights with a two-step method: (1) we copyright the",
+            "library, and (2) we offer you this license, which gives you legal",
+            "author's reputation will not be affected by problems that might be"
+          ]
+        }
+      ],
+      "date_evidence": [
+        {
+          "path": "aMule-2.1.3/docs/Changelog",
+          "first_date_lines": [
+            "2006-06-11",
+            "2006-05-28",
+            "2006-03-18",
+            "2006-01-01"
+          ]
+        },
+        {
+          "path": "aMule-2.1.3/intl/ChangeLog",
+          "first_date_lines": [
+            "2002-08-06  GNU  <bug-gnu-gettext@gnu.org>"
+          ]
+        }
+      ],
+      "project": "amule",
+      "sha256": "088a1b3dbd4f51f09e2995d5d4f48c22ea25e555b483b40403e604b45e6074d0",
+      "size": 4087524
+    },
+    {
+      "archive": "aMule-2.1.3.tar.bz2",
+      "members": 927,
+      "src_files": 371,
+      "cpp_files": 156,
+      "wx_refs": 13657,
+      "tops": [
+        "aMule-2.1.3"
+      ],
+      "max_mtime": "2006-06-11 15:10:58 UTC",
+      "copyright_snippets": [
+        {
+          "path": "aMule-2.1.3/src/utils/amps/COPYING",
+          "lines": [
+            "GNU LIBRARY GENERAL PUBLIC LICENSE",
+            "Copyright (C) 1991 Free Software Foundation, Inc.",
+            "of this license document, but changing it is not allowed.",
+            "[This is the first released version of the library GPL.  It is",
+            "numbered 2 because it goes with version 2 of the ordinary GPL.]",
+            "The licenses for most software are designed to take away your",
+            "Licenses are intended to guarantee your freedom to share and change",
+            "This license, the Library General Public License, applies to some",
+            "other libraries whose authors decide to use it.  You can use it for",
+            "price.  Our General Public Licenses are designed to make sure that you",
+            "Our method of protecting your rights has two steps: (1) copyright",
+            "the library, and (2) offer you this license which gives you legal",
+            "the original authors' reputations.",
+            "software will individually obtain patent licenses, thus in effect"
+          ]
+        },
+        {
+          "path": "aMule-2.1.3/docs/AUTHORS",
+          "lines": [
+            "Current (aMule) author(s):",
+            "| Maintainer(s):                                                                   |",
+            "Original (xMule) author(s):",
+            "| Maintainer(s):                                                                   |",
+            "Original (lMule) author(s):",
+            "| Maintainer(s):                                                                   |"
+          ]
+        },
+        {
+          "path": "aMule-2.1.3/docs/license.txt",
+          "lines": [
+            "GNU GENERAL PUBLIC LICENSE",
+            "Copyright (C) 1989, 1991 Free Software Foundation, Inc.",
+            "of this license document, but changing it is not allowed.",
+            "The licenses for most software are designed to take away your",
+            "License is intended to guarantee your freedom to share and change free",
+            "General Public License applies to most of the Free Software",
+            "Foundation's software and to any other program whose authors commit to",
+            "the GNU Library General Public License instead.)  You can apply it to",
+            "price.  Our General Public Licenses are designed to make sure that you",
+            "We protect your rights with two steps: (1) copyright the software, and",
+            "(2) offer you this license which gives you legal permission to copy,",
+            "Also, for each author's protection and ours, we want to make certain",
+            "authors' reputations.",
+            "program will individually obtain patent licenses, in effect making the"
+          ]
+        },
+        {
+          "path": "aMule-2.1.3/docs/COPYING",
+          "lines": [
+            "GNU GENERAL PUBLIC LICENSE",
+            "Copyright (C) 1989, 1991 Free Software Foundation, Inc.",
+            "of this license document, but changing it is not allowed.",
+            "The licenses for most software are designed to take away your",
+            "License is intended to guarantee your freedom to share and change free",
+            "General Public License applies to most of the Free Software",
+            "Foundation's software and to any other program whose authors commit to",
+            "the GNU Library General Public License instead.)  You can apply it to",
+            "price.  Our General Public Licenses are designed to make sure that you",
+            "We protect your rights with two steps: (1) copyright the software, and",
+            "(2) offer you this license which gives you legal permission to copy,",
+            "Also, for each author's protection and ours, we want to make certain",
+            "authors' reputations.",
+            "program will individually obtain patent licenses, in effect making the"
+          ]
+        },
+        {
+          "path": "aMule-2.1.3/unittests/muleunit/license.txt",
+          "lines": [
+            "GNU LESSER GENERAL PUBLIC LICENSE",
+            "Copyright (C) 1991, 1999 Free Software Foundation, Inc.",
+            "of this license document, but changing it is not allowed.",
+            "[This is the first released version of the Lesser GPL.  It also counts",
+            "as the successor of the GNU Library Public License, version 2, hence",
+            "The licenses for most software are designed to take away your",
+            "Licenses are intended to guarantee your freedom to share and change",
+            "This license, the Lesser General Public License, applies to some",
+            "Free Software Foundation and other authors who decide to use it.  You",
+            "this license or the ordinary General Public License is the better",
+            "not price.  Our General Public Licenses are designed to make sure that",
+            "We protect your rights with a two-step method: (1) we copyright the",
+            "library, and (2) we offer you this license, which gives you legal",
+            "author's reputation will not be affected by problems that might be"
+          ]
+        }
+      ],
+      "date_evidence": [
+        {
+          "path": "aMule-2.1.3/docs/Changelog",
+          "first_date_lines": [
+            "2006-06-11",
+            "2006-05-28",
+            "2006-03-18",
+            "2006-01-01"
+          ]
+        },
+        {
+          "path": "aMule-2.1.3/intl/ChangeLog",
+          "first_date_lines": [
+            "2002-08-06  GNU  <bug-gnu-gettext@gnu.org>"
+          ]
+        }
+      ],
+      "project": "amule",
+      "sha256": "6e97e947bb7ac231b75e3b21a509a2ec0239bcd7e9dbfc6062c520a6d13b0244",
+      "size": 3248530
+    },
+    {
+      "archive": "aMule-2.2.1.tar.bz2",
+      "members": 1634,
+      "src_files": 433,
+      "cpp_files": 178,
+      "wx_refs": 15364,
+      "tops": [
+        "aMule-2.2.1"
+      ],
+      "max_mtime": "2008-06-12 02:44:28 UTC",
+      "copyright_snippets": [
+        {
+          "path": "aMule-2.2.1/debian/copyright",
+          "lines": [
+            "Upstream Author: Kry <kry@amule.org>",
+            "Copyright:",
+            "it under the terms of the GNU General Public License as published by",
+            "See /usr/share/common-licenses/GPL."
+          ]
+        },
+        {
+          "path": "aMule-2.2.1/src/utils/amps/COPYING",
+          "lines": [
+            "GNU LIBRARY GENERAL PUBLIC LICENSE",
+            "Copyright (C) 1991 Free Software Foundation, Inc.",
+            "of this license document, but changing it is not allowed.",
+            "[This is the first released version of the library GPL.  It is",
+            "numbered 2 because it goes with version 2 of the ordinary GPL.]",
+            "The licenses for most software are designed to take away your",
+            "Licenses are intended to guarantee your freedom to share and change",
+            "This license, the Library General Public License, applies to some",
+            "other libraries whose authors decide to use it.  You can use it for",
+            "price.  Our General Public Licenses are designed to make sure that you",
+            "Our method of protecting your rights has two steps: (1) copyright",
+            "the library, and (2) offer you this license which gives you legal",
+            "the original authors' reputations.",
+            "software will individually obtain patent licenses, thus in effect"
+          ]
+        },
+        {
+          "path": "aMule-2.2.1/docs/AUTHORS",
+          "lines": [
+            "Current (aMule) author(s):",
+            "| Maintainer(s):                                                                   |",
+            "Original (xMule) author(s):",
+            "| Maintainer(s):                                                                   |",
+            "Original (lMule) author(s):",
+            "| Maintainer(s):                                                                   |"
+          ]
+        },
+        {
+          "path": "aMule-2.2.1/docs/license.txt",
+          "lines": [
+            "GNU GENERAL PUBLIC LICENSE",
+            "Copyright (C) 1989, 1991 Free Software Foundation, Inc.",
+            "of this license document, but changing it is not allowed.",
+            "The licenses for most software are designed to take away your",
+            "License is intended to guarantee your freedom to share and change free",
+            "General Public License applies to most of the Free Software",
+            "Foundation's software and to any other program whose authors commit to",
+            "the GNU Library General Public License instead.)  You can apply it to",
+            "price.  Our General Public Licenses are designed to make sure that you",
+            "We protect your rights with two steps: (1) copyright the software, and",
+            "(2) offer you this license which gives you legal permission to copy,",
+            "Also, for each author's protection and ours, we want to make certain",
+            "authors' reputations.",
+            "program will individually obtain patent licenses, in effect making the"
+          ]
+        },
+        {
+          "path": "aMule-2.2.1/docs/COPYING",
+          "lines": [
+            "GNU GENERAL PUBLIC LICENSE",
+            "Copyright (C) 1989, 1991 Free Software Foundation, Inc.",
+            "of this license document, but changing it is not allowed.",
+            "The licenses for most software are designed to take away your",
+            "License is intended to guarantee your freedom to share and change free",
+            "General Public License applies to most of the Free Software",
+            "Foundation's software and to any other program whose authors commit to",
+            "the GNU Library General Public License instead.)  You can apply it to",
+            "price.  Our General Public Licenses are designed to make sure that you",
+            "We protect your rights with two steps: (1) copyright the software, and",
+            "(2) offer you this license which gives you legal permission to copy,",
+            "Also, for each author's protection and ours, we want to make certain",
+            "authors' reputations.",
+            "program will individually obtain patent licenses, in effect making the"
+          ]
+        },
+        {
+          "path": "aMule-2.2.1/unittests/muleunit/license.txt",
+          "lines": [
+            "GNU LESSER GENERAL PUBLIC LICENSE",
+            "Copyright (C) 1991, 1999 Free Software Foundation, Inc.",
+            "of this license document, but changing it is not allowed.",
+            "[This is the first released version of the Lesser GPL.  It also counts",
+            "as the successor of the GNU Library Public License, version 2, hence",
+            "The licenses for most software are designed to take away your",
+            "Licenses are intended to guarantee your freedom to share and change",
+            "This license, the Lesser General Public License, applies to some",
+            "Free Software Foundation and other authors who decide to use it.  You",
+            "this license or the ordinary General Public License is the better",
+            "not price.  Our General Public Licenses are designed to make sure that",
+            "We protect your rights with a two-step method: (1) we copyright the",
+            "library, and (2) we offer you this license, which gives you legal",
+            "author's reputation will not be affected by problems that might be"
+          ]
+        }
+      ],
+      "date_evidence": [
+        {
+          "path": "aMule-2.2.1/docs/Changelog",
+          "first_date_lines": [
+            "2008-06-11"
+          ]
+        },
+        {
+          "path": "aMule-2.2.1/intl/ChangeLog",
+          "first_date_lines": [
+            "2002-08-06  GNU  <bug-gnu-gettext@gnu.org>"
+          ]
+        }
+      ],
+      "project": "amule",
+      "sha256": "c9f7a58dfcfc1b8104d9a0cebd0454a0c827dad41e54576f0b9a9eba8cf79a7d",
+      "size": 4569813
+    },
+    {
+      "archive": "filezilla_2.9.4+cvs20060919.orig.tar.gz",
+      "members": 412,
+      "src_files": 227,
+      "cpp_files": 77,
+      "wx_refs": 4720,
+      "tops": [
+        "filezilla-2.9.4+cvs20060919"
+      ],
+      "max_mtime": "2006-09-19 02:07:23 UTC",
+      "copyright_snippets": [
+        {
+          "path": "filezilla-2.9.4+cvs20060919/COPYING",
+          "lines": [
+            "GNU GENERAL PUBLIC LICENSE",
+            "Copyright (C) 1989, 1991 Free Software Foundation, Inc.",
+            "of this license document, but changing it is not allowed.",
+            "The licenses for most software are designed to take away your",
+            "License is intended to guarantee your freedom to share and change free",
+            "General Public License applies to most of the Free Software",
+            "Foundation's software and to any other program whose authors commit to",
+            "the GNU Library General Public License instead.)  You can apply it to",
+            "price.  Our General Public Licenses are designed to make sure that you",
+            "We protect your rights with two steps: (1) copyright the software, and",
+            "(2) offer you this license which gives you legal permission to copy,",
+            "Also, for each author's protection and ours, we want to make certain",
+            "authors' reputations.",
+            "program will individually obtain patent licenses, in effect making the"
+          ]
+        }
+      ],
+      "date_evidence": [],
+      "project": "filezilla",
+      "sha256": "0652bcd4f84b4f6796b6bf6c6b5aa0af950e0d8ec7796ef589f0422ae265ae1e",
+      "size": 1680693
+    },
+    {
+      "archive": "filezilla_3.0.0~beta2.orig.tar.gz",
+      "members": 415,
+      "src_files": 227,
+      "cpp_files": 77,
+      "wx_refs": 4861,
+      "tops": [
+        "filezilla-3.0.0~beta2"
+      ],
+      "max_mtime": "2006-10-15 15:36:49 UTC",
+      "copyright_snippets": [
+        {
+          "path": "filezilla-3.0.0~beta2/COPYING",
+          "lines": [
+            "GNU GENERAL PUBLIC LICENSE",
+            "Copyright (C) 1989, 1991 Free Software Foundation, Inc.",
+            "of this license document, but changing it is not allowed.",
+            "The licenses for most software are designed to take away your",
+            "License is intended to guarantee your freedom to share and change free",
+            "General Public License applies to most of the Free Software",
+            "Foundation's software and to any other program whose authors commit to",
+            "the GNU Library General Public License instead.)  You can apply it to",
+            "price.  Our General Public Licenses are designed to make sure that you",
+            "We protect your rights with two steps: (1) copyright the software, and",
+            "(2) offer you this license which gives you legal permission to copy,",
+            "Also, for each author's protection and ours, we want to make certain",
+            "authors' reputations.",
+            "program will individually obtain patent licenses, in effect making the"
+          ]
+        }
+      ],
+      "date_evidence": [
+        {
+          "path": "filezilla-3.0.0~beta2/NEWS",
+          "first_date_lines": [
+            "Beta 1 (2006-10-05):"
+          ]
+        }
+      ],
+      "project": "filezilla",
+      "sha256": "9c8e988825c7f5d265231ad5d679604c561a6ddbb36aa7b9cb5a024f08439ba9",
+      "size": 1729611
+    }
+  ],
+  "debian_diff_copyright": [
+    {
+      "diff": "amule_1.2.6+rc8-4.diff.gz",
+      "debian_files": [
+        "debian/amule-utils.README.Debian",
+        "debian/amule-utils.dirs",
+        "debian/amule-utils.manpages",
+        "debian/amule-utils.menu",
+        "debian/amule.README.Debian",
+        "debian/amule.dirs",
+        "debian/amule.docs",
+        "debian/amule.manpages",
+        "debian/amule.menu",
+        "debian/amule.postinst",
+        "debian/amule.postrm",
+        "debian/amule.preinst",
+        "debian/changelog",
+        "debian/compat",
+        "debian/control",
+        "debian/copyright",
+        "debian/mans/alc.1",
+        "debian/mans/alcc.1",
+        "debian/mans/amule.1",
+        "debian/mans/amule.fr.1",
+        "debian/mans/amulecmd.1",
+        "debian/mans/amulecmd.fr.1",
+        "debian/mans/amulecmdDLG.1",
+        "debian/mans/amulecmdDLG.fr.1",
+        "debian/mans/amuleweb.1",
+        "debian/mans/amulewebDLG.1",
+        "debian/mans/cas.1",
+        "debian/mans/ed2k.amule.1",
+        "debian/mans/ed2k.amule.fr.1",
+        "debian/mans/ed2k.wrapper.1",
+        "debian/mans/ed2k.wrapper.fr.1",
+        "debian/mans/wxcas.1",
+        "debian/patches/284308.patch",
+        "debian/patches/295104-2.patch",
+        "debian/patches/295104.patch",
+        "debian/rules",
+        "debian/wrapper/wrapper"
+      ],
+      "copyright_text": "This package was debianized by Julien Delange <julien@gunnm.org> on\nSat, 27 Sep 2003 00:11:07 +0200.\n\nIt was downloaded from http://sourceforge.net/project/showfiles.php?group_id=88225\n\nUpstream Author: Stephane COLIN <bigbob@meloo.com>\n\nCopyright: \n\n   This program is free software; you can redistribute it and/or modify\n   it under the terms of the GNU General Public License as published by\n   the Free Software Foundation; version 2 dated June, 1991.\n\n   See /usr/share/common-licenses/GPL.",
+      "changelog_head": "amule (1.2.6+rc8-4) unstable; urgency=low\n\n  * Will run on powerpc now (compile against gtk1.2) \n  * Don't use wxwidgets (Closes: #306062)\n\n -- Julien Delange <julien@gunnm.org>  Tue, 26 Apr 2005 20:25:13 +0200\n\namule (1.2.6+rc8-3) unstable; urgency=low\n\n  * Fix ed2k wrapper bug (Closes: #303007)\n  * Fix some crashes (Closes: #295104)\n  * Fix non-UTF8 file (alc.desktop), no longer create error when upgrading\n    (Closes: #284308, #295409, #285358 )\n  * Can use now distcc to compile aMule (Closes: #298935)\n  * Add a diversion for ed2k manpage (Closes: #301226)\n  * Add amuled in package. Be careful, this version is no longer stable, the\n    next will be ok\n\n -- Julien Delange <julien@gunnm.org>  Sat,  9 Apr 2005 00:08:30 +0200\n\namule (1.2.6+rc8-2) unstable; urgency=low\n\n  * Add missing dependencies (Closes: #289057) \n\n -- Julien Delange <julien@gunnm.org>  Sun,  9 Jan 2005 11:24:39 +0100\n\namule (1.2.6+rc8-1) unstable; urgency=low\n\n  * Fix wxTextCtrl bug, use now less CPU (Closes: #279475)\n  * Remove muuli.wdr (Closes: #287005)",
+      "control_head": "Source: amule\nSection: x11\nPriority: optional\nMaintainer: Julien Delange <julien@gunnm.org>\nBuild-Depends: debhelper(>= 4.0.0), libglib2.0-dev, libgtk1.2-dev, zlib1g-dev, libwxgtk2.4-dev, libgd2-xpm-dev, libreadline5-dev, libcurl3-dev, libwxbase2.4-dev \nStandards-Version: 3.6.1.0\n\nPackage: amule\nArchitecture: any\nRecommends: amule-utils\nDepends: ${shlibs:Depends}, ${misc:Depends}\nDescription: aNOTHER eMule P2P Client\n aMule stand for another eMule file-sharing program, it is also\n another fork of the xMule project. It connects to eDonkey2000\n network, supports Linux, *BSD and MacOS X platforms, and has\n a new vision of the GUI.\n\n\nPackage: amule-utils\nArchitecture: any\nReplaces: astats\nDepends: ${shlibs:Depends}, ${misc:Depends}, amule (>=1.2.6+2.0.0rc3-1)\nDescription: utilities for amule\n amule-utils is a set of tools to control amule.\n ."
+    },
+    {
+      "diff": "amule_2.0.0-1.diff.gz",
+      "debian_files": [
+        "debian/amule-utils.README.Debian",
+        "debian/amule-utils.dirs",
+        "debian/amule-utils.manpages",
+        "debian/amule-utils.menu",
+        "debian/amule.README.Debian",
+        "debian/amule.dirs",
+        "debian/amule.docs",
+        "debian/amule.manpages",
+        "debian/amule.menu",
+        "debian/amule.postinst",
+        "debian/amule.postrm",
+        "debian/amule.preinst",
+        "debian/changelog",
+        "debian/compat",
+        "debian/control",
+        "debian/copyright",
+        "debian/mans/alc.1",
+        "debian/mans/alcc.1",
+        "debian/mans/amule.1",
+        "debian/mans/amule.fr.1",
+        "debian/mans/amulecmd.1",
+        "debian/mans/amulecmd.fr.1",
+        "debian/mans/amulecmdDLG.1",
+        "debian/mans/amulecmdDLG.fr.1",
+        "debian/mans/amuleweb.1",
+        "debian/mans/amulewebDLG.1",
+        "debian/mans/cas.1",
+        "debian/mans/ed2k.amule.1",
+        "debian/mans/ed2k.amule.fr.1",
+        "debian/mans/ed2k.wrapper.1",
+        "debian/mans/ed2k.wrapper.fr.1",
+        "debian/mans/wxcas.1",
+        "debian/patches/284308.patch",
+        "debian/patches/295104-2.patch",
+        "debian/patches/295104.patch",
+        "debian/rules",
+        "debian/wrapper/wrapper"
+      ],
+      "copyright_text": "This package was debianized by Julien Delange <julien@gunnm.org> on\nSat, 27 Sep 2003 00:11:07 +0200.\n\nIt was downloaded from http://sourceforge.net/project/showfiles.php?group_id=88225\n\nUpstream Author: Stephane COLIN <bigbob@meloo.com>\n\nCopyright: \n\n   This program is free software; you can redistribute it and/or modify\n   it under the terms of the GNU General Public License as published by\n   the Free Software Foundation; version 2 dated June, 1991.\n\n   See /usr/share/common-licenses/GPL.",
+      "changelog_head": "amule (2.0.0-1) unstable; urgency=high\n\n  * New upstream version\n  * Don't need libcurl (Closes: #305156)\n  * Fix buggy display (Closes: #306271)\n  * French trans is now fixed (Closes: #287813)\n  * Handling properly all filename (Closes: #295529)\n  * The time remaining bug is fixed, print now the good time remaining\n    (Closes: #274715)\n  * Fix transparency error in taskbar (Closes: #285179)\n  * Don't need libwxgtk2.5.3 (Closes: #307782)\n\n -- Julien Delange <julien@gunnm.org>  Tue,  3 May 2005 15:32:28 +0200\n\namule (1.2.6+rc8-4) unstable; urgency=low\n\n  * Will run on powerpc now (compile against gtk1.2) \n  * Don't use wxwidgets (Closes: #306062)\n\n -- Julien Delange <julien@gunnm.org>  Tue, 26 Apr 2005 20:25:13 +0200\n\namule (1.2.6+rc8-3) unstable; urgency=low\n\n  * Fix ed2k wrapper bug (Closes: #303007)\n  * Fix some crashes (Closes: #295104)\n  * Fix non-UTF8 file (alc.desktop), no longer create error when upgrading\n    (Closes: #284308, #295409, #285358 )\n  * Can use now distcc to compile aMule (Closes: #298935)\n  * Add a diversion for ed2k manpage (Closes: #301226)\n  * Add amuled in package. Be careful, this version is no longer stable, the",
+      "control_head": "Source: amule\nSection: x11\nPriority: optional\nMaintainer: Julien Delange <julien@gunnm.org>\nBuild-Depends: debhelper(>= 4.0.0), libglib2.0-dev, libgtk1.2-dev, zlib1g-dev, libwxgtk2.4-dev, libgd2-xpm-dev, libreadline5-dev,  libwxbase2.4-dev \nStandards-Version: 3.6.1.0\n\nPackage: amule\nArchitecture: any\nRecommends: amule-utils\nDepends: ${shlibs:Depends}, ${misc:Depends}\nDescription: aNOTHER eMule P2P Client\n aMule stand for another eMule file-sharing program, it is also\n another fork of the xMule project. It connects to eDonkey2000\n network, supports Linux, *BSD and MacOS X platforms, and has\n a new vision of the GUI.\n\n\nPackage: amule-utils\nArchitecture: any\nReplaces: astats\nDepends: ${shlibs:Depends}, ${misc:Depends}, amule (>=1.2.6+2.0.0rc3-1)\nDescription: utilities for amule\n amule-utils is a set of tools to control amule.\n ."
+    },
+    {
+      "diff": "amule_2.1.3-1.diff.gz",
+      "debian_files": [
+        "debian/TODO",
+        "debian/amule-32.xpm",
+        "debian/amule-common.install",
+        "debian/amule-daemon.README.Debian",
+        "debian/amule-daemon.default",
+        "debian/amule-daemon.init",
+        "debian/amule-daemon.install",
+        "debian/amule-daemon.manpages",
+        "debian/amule-utils-gui.install",
+        "debian/amule-utils-gui.manpages",
+        "debian/amule-utils-gui.menu",
+        "debian/amule-utils.install",
+        "debian/amule-utils.manpages",
+        "debian/amule-utils.preinst",
+        "debian/amule.docs",
+        "debian/amule.install",
+        "debian/amule.manpages",
+        "debian/amule.menu",
+        "debian/amulegui.desktop",
+        "debian/changelog",
+        "debian/compat",
+        "debian/control",
+        "debian/copyright",
+        "debian/mans/amulegui.1",
+        "debian/patches/cas_configfile.c_good_default_paths.diff",
+        "debian/patches/configure_ignore_gdlib-config_garbage.diff",
+        "debian/patches/for_upstream-manpage_typos.diff",
+        "debian/patches/series",
+        "debian/rules",
+        "debian/watch"
+      ],
+      "copyright_text": "Debianized by Julien Delange <julien@gunnm.org>\t\t\t2003-09-27\nNew co-maintainer Adeodato Simó <dato@net.com.org.es>\t\t2006-06-04\n\nIt was downloaded from:\n\n    <http://sourceforge.net/project/showfiles.php?group_id=88225&package_id=92596>\n\nAnd the project homepage is:\n\n    <http://www.amule.org>\n\nUpstream authors (from docs/AUTHORS in the tarball):\n\n    | Maintainer(s):\n    |     Angel Vidal Veiga  aka Kry               <kry@amule.org>\n    |     K. B.              aka deltaHF           <deltahf@amule.org>\n    |     Mikkel Schubert    aka Xaignar           <xaignar@amule.org>\n    |\n    | Developer(s):\n    |     Alex Martinez      aka Unleashed         <alex@unleashed.kicks-ass.org>\n    |     Ariano Bertacca    aka bootstrap         <ariano@hirnriss.net>\n    |     Dévai Tamás        aka GonoszTopi        <gonosztopi@amule.org>\n    |     efe                aka the polish        <thepolish@vipmail.ru>\n    |     Jacobo Vilella     aka Jacobo221         <jacobo221@amule.org>\n    |     Jayson Cowan       aka hellimod          <jayson@spelljammer.com>\n    |     Ken Thomases       aka ken               <ken@codeweavers.com>\n    |     Leonid Froenchenko aka lfroen            <lfroen@gmail.com>\n    |     Marcelo Jimenez    aka Phoenix           <mrjimenez@globo.com>\n    |     Patrizio Bassi     aka Hetfield          <hetfield@amule.org>\n    |     Pedro De Oliveira  aka falso             <falso@rdk.homeip.net>\n    |     Stefan Baldus      aka stefanero         <stefanero@amule.org>\n    |     Tobias Ottmar      aka Citroklar         <citroklar@gmx.net>\n    |\n    | Web Administration:\n    |     K. B.              aka deltaHF           <deltahf@amule.org>\n    |\n    | Graphics Designer(s):\n    |     Matt Britt         aka uberpenguin       <uberpenguin@hotpop.com>\n    |\n    | Former developer(s):\n    |     George L.          aka croaker           <croaker@users.berlios.de>\n    |     JT                 aka lemofan           <lemonfan@users.berlios.de>\n    |     Luca Vagnozzi      aka shakraw           <shakraw@users.sourceforge.net>\n    |     Nikolay Igotti     aka olonho            <nike@lyola.com>\n    |     Norbert Lataille   aka nonal             <Norbert.Lataille@m4x.org>\n    |     pure_ascii                               <pure_ascii@users.sourceforge.net>\n    |     Santiago Gomez     aka aquatroll         <aquatroll@users.sourceforge.net>\n    |     Thomas Landsberger aka EmilioSandoz      <emiliosandoz@users.sourceforge.net>\n    |     umale                                    <umale@web.de>\n    |\n    | Gold Member(s):\n    |     aMule Creator:\n    |     Stephane Colin   aka Creteil or BigBob <bigbob@meloo.com>\n    |     lmule Creator:\n    |     Timo Kujala      aka Tiku              <tkujala@lut.fi>\n    |     Guest Coder and Good Friend:\n    |     Alo Sarv         aka Madcat            <madcat_@users.sf.net>\n\nCopyright: \n\n  - The aMule sources from src, src/kademlia, src/libs, and src/webserver are:\n\n    | Copyright (c) 2003-2006 aMule Team ( admin@amule.org / http://www.amule.org )\n    | Copyright (c) 2002 Merkur ( devs@emule-project.net / http://www.emule-project.net )\n    | Copyright (c) 2003-2006 Angel Vidal (Kry) ( kry@amule.org )\n    | Copyright (c) 2003 Barry Dunne (http://www.emule-project.net)\n    | Copyright (C) 2005-2006 Froenchenko Leonid ( lfroen@amule.org )\n    | Copyright (c) 2004-2006 Mikkel Schubert ( xaignar@users.sourceforge.net )\n    | Copyright (C) 2005-2006 Dévai Tamás ( gonosztopi@amule.org )\n    | Copyright (c) 2004-2006 shakraw ( shakraw@users.sourceforge.net )\n    | Copyright (C) 2002 Petar Maymounkov [petar@post.harvard.edu]\n    | Copyright (c) 2003-2006 Alo Sarv ( madcat@_@users.sf.net / sharedaemon.sf.net )\n    | Copyright (c) 2004-2006 Marcelo Jimenez (phoenix@amule.org)\n    | Copyright (c) 2003-2006 Timo Kujala <tiku@users.sourceforge.net>\n    | Copyright (c) 1998 Vadim Zeitlin ( zeitlin@dptmaths.ens-cachan.fr )\n\n  - The wxcas and alc utilities from src/utils/wxCas and src/utils/aLinkCreator\n    are:\n    \n    | C",
+      "changelog_head": "amule (2.1.3-1) unstable; urgency=low\n\n  * The \"Over my dead body you'll wear those sneakers to college!\" release.\n\n  * New upstream release packaged.\n\n  * Ship an amulegui.desktop file in /usr/share/applications.\n\n  * Fix typos in manpages, spotted by A. Costa.  (Closes: #377760, 377761)\n\n  * Now that xmule has been removed from the archive (#370524), get rid of\n    diversions in the package completely:\n\n    + make amule-utils conflict with xmule (<= 1.10.0b-1).\n    + loose ed2k.wrapper, and don't have /usr/bin/ed2k be a link to it, but\n      the real ed2k binary.\n\n    If xmule ever comes back, this will be handled with alternatives instead.\n\n  * Introduce code in amule-utils.preinst to clean up all the diversion mess\n    that previous versions left behind. Kudos to Steinar H. Gunderson for the\n    detailed analysis of the situation.  (Closes: #372279, #374806)\n\n -- Adeodato Simó <dato@net.com.org.es>  Fri, 21 Jul 2006 04:37:15 +0200\n\namule (2.1.2-3) unstable; urgency=low\n\n  * The \"Look at you now, young man\" release.\n\n  * Move /usr/share/amule/webserver from amule-daemon to amule-common:",
+      "control_head": "Source: amule\nSection: x11\nPriority: optional\nMaintainer: Julien Delange <julien@gunnm.org>\nBuild-Depends: autotools-dev, debhelper, quilt, libglib2.0-dev, zlib1g-dev, libgd2-xpm-dev, libreadline5-dev, libcrypto++-dev, libwxgtk2.6-dev, wx2.6-i18n\nStandards-Version: 3.7.2\nUploaders: Adeodato Simó <dato@net.com.org.es>\nXS-X-VCS-Bzr: http://people.debian.org/~adeodato/code/packages/amule\n\nPackage: amule\nArchitecture: any\nDepends: amule-common (= ${Source-Version}), ${shlibs:Depends}, ${misc:Depends}\nRecommends: amule-utils\nSuggests: amule-utils-gui\nDescription: client for the eD2k and Kad networks, like eMule\n aMule is a peer-to-peer file sharing application, designed to connect\n to the eDonkey and Kad networks. It has a wide range of features,\n including many of the original eMule client, like:\n .\n  * online signature, source exchange, compressed transfers, secure\n    identification, and IP filter support\n  * boolean search, which can be local, global, or in the Kad network\n  * checks against aggressive clients\n  * slot allocation, to decide the number of remote clients\n  * systray works well both in GNOME and KDE"
+    },
+    {
+      "diff": "filezilla_2.9.4+cvs20060919-1.diff.gz",
+      "debian_files": [
+        "debian/README.Debian",
+        "debian/changelog",
+        "debian/compat",
+        "debian/control",
+        "debian/copyright",
+        "debian/filezilla-common.dirs",
+        "debian/filezilla-common.docs",
+        "debian/filezilla-common.install",
+        "debian/filezilla-locales.dirs",
+        "debian/filezilla-locales.install",
+        "debian/filezilla-locales.links",
+        "debian/filezilla.1",
+        "debian/filezilla.desktop",
+        "debian/filezilla.dirs",
+        "debian/filezilla.install",
+        "debian/filezilla.links",
+        "debian/filezilla.manpages",
+        "debian/filezilla.menu",
+        "debian/filezilla.xpm",
+        "debian/fzsftp.1",
+        "debian/patches/000-Remove_nag_screen",
+        "debian/patches/00list",
+        "debian/rules",
+        "debian/watch"
+      ],
+      "copyright_text": "This package was debianized by Adam Cécile (Le_Vert) <gandalf@le-vert.net> on\nTue, 19 Sep 2006 17:33:36 +0200.\n\nIt was downloaded from http://filezilla-project.org/\n\nUpstream Author: Tim Kosse <tim.kosse@gmx.de> (Project Leader)\n\nCopyright: (C) 2004-2006 FileZilla Development Team\n\nLicense:\n\n   This package is free software; you can redistribute it and/or modify\n   it under the terms of the GNU General Public License as published by\n   the Free Software Foundation; either version 2 of the License, or\n   (at your option) any later version.\n\n   This package is distributed in the hope that it will be useful,\n   but WITHOUT ANY WARRANTY; without even the implied warranty of\n   MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the\n   GNU General Public License for more details.\n\n   You should have received a copy of the GNU General Public License\n   along with this package; if not, write to the Free Software\n   Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA  02110-1301 USA\n\nOn Debian systems, the complete text of the GNU General\nPublic License can be found in `/usr/share/common-licenses/GPL'.\n\nAll files except those listed below are distributed under the GPL with the\ncopyright above.\n\n\n\n\"src/tinyxml/*\" are (C) 2000-2002 Lee Thomason <www.grinninglizard.com>\nand distributed under Zlib license:\n\n  This software is provided 'as-is', without any express or implied \n  warranty. In no event will the authors be held liable for any \n  damages arising from the use of this software.\n\n  Permission is granted to anyone to use this software for any \n  purpose, including commercial applications, and to alter it and \n  redistribute it freely, subject to the following restrictions:\n\n  1. The origin of this software must not be misrepresented; you must \n  not claim that you wrote the original software. If you use this\n  software in a product, an acknowledgment in the product documentation\n  would be appreciated but is not required.\n\n  2. Altered source versions must be plainly marked as such, and \n  must not be misrepresented as being the original software.\n\n  3. This notice may not be removed or altered from any source \n  distribution.\n\n\n\n\"src/putty/*\" are (C) 1997-2006 Simon Tatham and distributed under \nMIT license :\n\nPortions copyright Robert de Bath, Joris van Rantwijk, Delian Delchev, \nAndreas Schultz, Jeroen Massar, Wez Furlong, Nicolas Barry, Justin Bradford,\nBen Harris, Malcolm Smith, Ahmad Khalifa, Markus Kuhn, and CORE SDI S.A.\n\n  Permission is hereby granted, free of charge, to any person obtaining a copy\n  of this software and associated documentation files (the \"Software\"), to deal\n  in the Software without restriction, including without limitation the rights \n  to use, copy, modify, merge, publish, distribute, sublicense, and/or sell\n  copies of the Software, and to permit persons to whom the Software is \n  furnished to do so, subject to the following conditions: \n\n  The above copyright notice and this permission notice shall be included in\n  all copies or substantial portions of the Software. \n\n  THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\n  IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\n  FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL SIMON\n  TATHAM BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN\n  ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION\n  WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. \n\n\n\n\"src/include/threadex.h\" and \"src/engine/threadex.cpp\" are (C) 2006 Tim Kosse\nand distributed under MIT license.\n\n\n\n\"src/putty/sshcrcda.c\" is (C) 1998 CORE SDI S.A., Buenos Aires, Argentina.\nand distributed under terms of the license below :\n\n   All rights reserved. Redistribution and use in source and binary\n   forms, with or without modification, are permitted provided that\n   this copyright notice is retained.\n \n   THIS SOFTWARE IS PROVIDED ``AS IS'' AND ANY EXPRESS OR IMP",
+      "changelog_head": "filezilla (2.9.4+cvs20060919-1) unstable; urgency=low\n\n  * Initial release (Closes: #330678).\n\n -- Adam Cécile (Le_Vert) <gandalf@le-vert.net>  Tue, 19 Sep 2006 17:33:36 +0200\n",
+      "control_head": "Source: filezilla\nSection: net\nPriority: optional\nMaintainer: Adam Cécile (Le_Vert) <gandalf@le-vert.net>\nBuild-Depends: debhelper (>= 5), autotools-dev, dpatch, libwxgtk2.6-dev (>= 2.6.3) | libwxgtk-dev (>= 2.6.3), wx-common, libidn11-dev, gettext\nStandards-Version: 3.7.2\n\nPackage: filezilla\nArchitecture: any\nDepends: ${shlibs:Depends}, filezilla-common (= ${source:Version}) \nDescription: Port of the famous Win32 graphical FTP client\n FileZilla is a fast and reliable FTP client for windows with lots of useful\n features and an intuitive interface.\n .\n It's now multi-platform.\n .\n FileZilla includes the following features :\n   * Easy to use\n   * Multilingual (English, German, French, Japanese, just to name a few)\n   * Strong encryption support using SFTP over SSH and FTP over SSL/TLS\n   * Supports transfer resuming and files larger than 4 GiB\n   * Site Manager\n   * Queue support\n   * Proxy support\n   * Speed limits"
+    },
+    {
+      "diff": "filezilla_3.0.0~beta2-4.diff.gz",
+      "debian_files": [
+        "debian/README.Debian",
+        "debian/changelog",
+        "debian/compat",
+        "debian/control",
+        "debian/copyright",
+        "debian/filezilla-common.dirs",
+        "debian/filezilla-common.docs",
+        "debian/filezilla-common.install",
+        "debian/filezilla-locales.dirs",
+        "debian/filezilla-locales.install",
+        "debian/filezilla-locales.links",
+        "debian/filezilla.1",
+        "debian/filezilla.desktop",
+        "debian/filezilla.dirs",
+        "debian/filezilla.install",
+        "debian/filezilla.links",
+        "debian/filezilla.manpages",
+        "debian/filezilla.menu",
+        "debian/filezilla.xpm",
+        "debian/fzsftp.1",
+        "debian/patches/001_CVE-2007-0317_Fix_format_string_issues",
+        "debian/patches/002_Fix_crash_at_startup",
+        "debian/patches/00list",
+        "debian/rules",
+        "debian/watch"
+      ],
+      "copyright_text": "This package was debianized by Adam Cécile (Le_Vert) <gandalf@le-vert.net> on\nTue, 19 Sep 2006 17:33:36 +0200.\n\nIt was downloaded from http://filezilla-project.org/\n\nUpstream Author: Tim Kosse <tim.kosse@gmx.de> (Project Leader)\n\nCopyright: (C) 2004-2006 FileZilla Development Team\n\nLicense:\n\n   This package is free software; you can redistribute it and/or modify\n   it under the terms of the GNU General Public License as published by\n   the Free Software Foundation; either version 2 of the License, or\n   (at your option) any later version.\n\n   This package is distributed in the hope that it will be useful,\n   but WITHOUT ANY WARRANTY; without even the implied warranty of\n   MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the\n   GNU General Public License for more details.\n\n   You should have received a copy of the GNU General Public License\n   along with this package; if not, write to the Free Software\n   Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA  02110-1301 USA\n\nOn Debian systems, the complete text of the GNU General\nPublic License can be found in `/usr/share/common-licenses/GPL'.\n\nAll files except those listed below are distributed under the GPL with the\ncopyright above.\n\n\n\n\"src/tinyxml/*\" are (C) 2000-2002 Lee Thomason <www.grinninglizard.com>\nand distributed under Zlib license:\n\n  This software is provided 'as-is', without any express or implied \n  warranty. In no event will the authors be held liable for any \n  damages arising from the use of this software.\n\n  Permission is granted to anyone to use this software for any \n  purpose, including commercial applications, and to alter it and \n  redistribute it freely, subject to the following restrictions:\n\n  1. The origin of this software must not be misrepresented; you must \n  not claim that you wrote the original software. If you use this\n  software in a product, an acknowledgment in the product documentation\n  would be appreciated but is not required.\n\n  2. Altered source versions must be plainly marked as such, and \n  must not be misrepresented as being the original software.\n\n  3. This notice may not be removed or altered from any source \n  distribution.\n\n\n\n\"src/putty/*\" are (C) 1997-2006 Simon Tatham and distributed under \nMIT license :\n\nPortions copyright Robert de Bath, Joris van Rantwijk, Delian Delchev, \nAndreas Schultz, Jeroen Massar, Wez Furlong, Nicolas Barry, Justin Bradford,\nBen Harris, Malcolm Smith, Ahmad Khalifa, Markus Kuhn, and CORE SDI S.A.\n\n  Permission is hereby granted, free of charge, to any person obtaining a copy\n  of this software and associated documentation files (the \"Software\"), to deal\n  in the Software without restriction, including without limitation the rights \n  to use, copy, modify, merge, publish, distribute, sublicense, and/or sell\n  copies of the Software, and to permit persons to whom the Software is \n  furnished to do so, subject to the following conditions: \n\n  The above copyright notice and this permission notice shall be included in\n  all copies or substantial portions of the Software. \n\n  THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\n  IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\n  FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL SIMON\n  TATHAM BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN\n  ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION\n  WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. \n\n\n\n\"src/include/threadex.h\" and \"src/engine/threadex.cpp\" are (C) 2006 Tim Kosse\nand distributed under MIT license.\n\n\n\n\"src/putty/sshcrcda.c\" is (C) 1998 CORE SDI S.A., Buenos Aires, Argentina.\nand distributed under terms of the license below :\n\n   All rights reserved. Redistribution and use in source and binary\n   forms, with or without modification, are permitted provided that\n   this copyright notice is retained.\n \n   THIS SOFTWARE IS PROVIDED ``AS IS'' AND ANY EXPRESS OR IMP",
+      "changelog_head": "filezilla (3.0.0~beta2-4) unstable; urgency=low\n\n  * Patch to avoid filezilla crash when ~/.filezilla doesn't exist, thanks to\n    Adrien Cunin.\n\n -- Adam Cécile (Le_Vert) <gandalf@le-vert.net>  Sun, 25 Feb 2007 18:56:08 +0100\n\nfilezilla (3.0.0~beta2-3) unstable; urgency=HIGH\n\n  * Backport patch from filezilla 3.0.0~beta5 to fix format string\n    vulnerabilities, see CVE-2007-0317 (Closes: #407683).\n  * Add dpatch build-dependency to handle patches.\n\n -- Adam Cécile (Le_Vert) <gandalf@le-vert.net>  Sat, 20 Jan 2007 18:11:31 +0100\n\nfilezilla (3.0.0~beta2-2) unstable; urgency=low\n\n  * Really update debian/watch. \n\n -- Adam Cécile (Le_Vert) <gandalf@le-vert.net>  Sun, 22 Oct 2006 18:22:15 +0200\n\nfilezilla (3.0.0~beta2-1) unstable; urgency=low\n\n  * New upstream release.\n  * Fix debian/watch to check SF project page instead of nighly builds.\n  * Remove 000-Remove_nag_screen patch, not needed anymore.\n\n -- Adam Cécile (Le_Vert) <gandalf@le-vert.net>  Mon, 16 Oct 2006 19:27:56 +0200\n\nfilezilla (2.9.4+cvs20060919-1) unstable; urgency=low",
+      "control_head": "Source: filezilla\nSection: net\nPriority: optional\nMaintainer: Adam Cécile (Le_Vert) <gandalf@le-vert.net>\nBuild-Depends: debhelper (>= 5), autotools-dev, libwxgtk2.6-dev (>= 2.6.3) | libwxgtk-dev (>= 2.6.3), wx-common, libidn11-dev, gettext, dpatch\nStandards-Version: 3.7.2\n\nPackage: filezilla\nArchitecture: any\nDepends: ${shlibs:Depends}, filezilla-common (= ${source:Version})\nRecommends: filezilla-locales\nDescription: Port of the famous Win32 graphical FTP client\n FileZilla is a fast and reliable FTP client for windows with lots of useful\n features and an intuitive interface.\n .\n It's now multi-platform.\n .\n FileZilla includes the following features :\n   * Easy to use\n   * Multilingual (English, German, French, Japanese, just to name a few)\n   * Strong encryption support using SFTP over SSH and FTP over SSL/TLS\n   * Supports transfer resuming and files larger than 4 GiB\n   * Site Manager\n   * Queue support\n   * Proxy support"
+    }
+  ]
+}

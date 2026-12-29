@@ -1,0 +1,4 @@
+savannah.nongnu.org|https://savannah.nongnu.org/
+savannah.gnu.org|https://savannah.gnu.org/
+cypherpunks.venona.com|https://cypherpunks.venona.com/
+berlios.de|https://berlios.de/

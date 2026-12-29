@@ -1,0 +1,234 @@
+{
+ "dates_parsed": 99421,
+ "dates_unparsed": 5,
+ "per_year_messages": {
+  "cypherpunks:1992": 975,
+  "cypherpunks:1993": 9457,
+  "cypherpunks:1994": 15059,
+  "cypherpunks:1995": 12966,
+  "cypherpunks:1996": 27258,
+  "cypherpunks:1997": 22086,
+  "cypherpunks:1998": 10555,
+  "cypherpunks:1999": 52,
+  "hashcash:2004": 713,
+  "hashcash:2005": 114,
+  "hashcash:2006": 102,
+  "hashcash:2007": 24,
+  "hashcash:2008": 1,
+  "hashcash:2011": 53,
+  "hashcash:2012": 6
+ },
+ "per_year_words": {
+  "cypherpunks:1992": 257083,
+  "cypherpunks:1993": 2276973,
+  "cypherpunks:1994": 3430427,
+  "cypherpunks:1995": 2750222,
+  "cypherpunks:1996": 5618065,
+  "cypherpunks:1997": 5639727,
+  "cypherpunks:1998": 3080904,
+  "cypherpunks:1999": 20228,
+  "hashcash:2004": 175600,
+  "hashcash:2005": 123570,
+  "hashcash:2006": 34704,
+  "hashcash:2007": 4980,
+  "hashcash:2008": 161,
+  "hashcash:2011": 8276,
+  "hashcash:2012": 986
+ },
+ "per_year_keywords": {
+  "cypherpunks:1992": {
+   "kw_timestamp": 16,
+   "kw_ecash": 1
+  },
+  "cypherpunks:1993": {
+   "kw_timestamp": 107,
+   "kw_p2p": 6,
+   "kw_ecash": 2
+  },
+  "cypherpunks:1994": {
+   "kw_ecash": 283,
+   "kw_timestamp": 216,
+   "kw_p2p": 9
+  },
+  "cypherpunks:1995": {
+   "kw_ecash": 823,
+   "kw_timestamp": 99,
+   "kw_p2p": 9
+  },
+  "cypherpunks:1996": {
+   "kw_timestamp": 122,
+   "kw_ecash": 896,
+   "kw_p2p": 16
+  },
+  "cypherpunks:1997": {
+   "kw_ecash": 497,
+   "kw_timestamp": 93,
+   "kw_hashcash": 335,
+   "kw_p2p": 7
+  },
+  "cypherpunks:1998": {
+   "kw_hashcash": 30,
+   "kw_timestamp": 40,
+   "kw_ecash": 139,
+   "kw_p2p": 7,
+   "kw_bmoney": 56
+  },
+  "cypherpunks:1999": {
+   "kw_ecash": 6
+  },
+  "hashcash:2004": {
+   "kw_hashcash": 1400,
+   "kw_p2p": 10,
+   "kw_timestamp": 3,
+   "kw_bmoney": 2,
+   "kw_ecash": 1,
+   "kw_bitgold": 2
+  },
+  "hashcash:2005": {
+   "kw_hashcash": 301,
+   "kw_timestamp": 20,
+   "kw_ecash": 1
+  },
+  "hashcash:2006": {
+   "kw_hashcash": 194,
+   "kw_timestamp": 2
+  },
+  "hashcash:2007": {
+   "kw_hashcash": 28
+  },
+  "hashcash:2011": {
+   "kw_hashcash": 136
+  },
+  "hashcash:2012": {
+   "kw_bitcoin": 3,
+   "kw_hashcash": 3
+  }
+ },
+ "per_year_keyword_authors": {
+  "cypherpunks:1992": {
+   "kw_timestamp": 6,
+   "kw_ecash": 1
+  },
+  "cypherpunks:1993": {
+   "kw_timestamp": 30,
+   "kw_p2p": 6,
+   "kw_ecash": 2
+  },
+  "cypherpunks:1994": {
+   "kw_ecash": 48,
+   "kw_timestamp": 53,
+   "kw_p2p": 8
+  },
+  "cypherpunks:1995": {
+   "kw_ecash": 126,
+   "kw_timestamp": 44,
+   "kw_p2p": 6
+  },
+  "cypherpunks:1996": {
+   "kw_timestamp": 44,
+   "kw_ecash": 141,
+   "kw_p2p": 8
+  },
+  "cypherpunks:1997": {
+   "kw_ecash": 70,
+   "kw_timestamp": 28,
+   "kw_hashcash": 27,
+   "kw_p2p": 1
+  },
+  "cypherpunks:1998": {
+   "kw_hashcash": 6,
+   "kw_timestamp": 17,
+   "kw_ecash": 25,
+   "kw_p2p": 5,
+   "kw_bmoney": 3
+  },
+  "cypherpunks:1999": {
+   "kw_ecash": 1
+  },
+  "hashcash:2004": {
+   "kw_hashcash": 36,
+   "kw_p2p": 4,
+   "kw_timestamp": 2,
+   "kw_bmoney": 1,
+   "kw_ecash": 1,
+   "kw_bitgold": 1
+  },
+  "hashcash:2005": {
+   "kw_hashcash": 16,
+   "kw_timestamp": 4,
+   "kw_ecash": 1
+  },
+  "hashcash:2006": {
+   "kw_hashcash": 19,
+   "kw_timestamp": 2
+  },
+  "hashcash:2007": {
+   "kw_hashcash": 9
+  },
+  "hashcash:2011": {
+   "kw_hashcash": 11
+  },
+  "hashcash:2012": {
+   "kw_bitcoin": 2,
+   "kw_hashcash": 1
+  }
+ },
+ "first_seen": {
+  "kw_timestamp": [
+   1992,
+   "Tue, 6 Oct 92 18:15:28 PDT",
+   "Fen Labalme",
+   "crypto bibliography",
+   "fen@genmagic.com",
+   1
+  ],
+  "kw_ecash": [
+   1992,
+   "Mon, 7 Dec 92 19:51:29 PST",
+   "ghsvax! Hal Finney",
+   "Anonymous address problems, etc.",
+   "hal@uunet.uu.net",
+   1
+  ],
+  "kw_p2p": [
+   1993,
+   "Thu, 29 Apr 93 05:22:23 PDT",
+   "Nickey MacDonald",
+   "A link encryption protocol to crytique ;-)",
+   "i6t4@jupiter.sun.csd.unb.ca",
+   1
+  ],
+  "kw_hashcash": [
+   1997,
+   "Fri, 28 Mar 1997 08:57:18 -0800 (PST)",
+   "Adam Back",
+   "[ANNOUNCE] hash cash postage implementation",
+   "aba@dcs.ex.ac.uk",
+   18
+  ],
+  "kw_bmoney": [
+   1998,
+   "Fri, 27 Nov 1998 08:07:43 +0800",
+   "Wei Dai",
+   "PipeNet 1.1 and b-money",
+   "weidai@eskimo.com",
+   1
+  ],
+  "kw_bitgold": [
+   2004,
+   "Wed, 25 Aug 2004 01:45:45 +0100",
+   "Jonathan Morton",
+   "A summary of the state of play",
+   "chromi@chromatix.demon.co.uk",
+   2
+  ],
+  "kw_bitcoin": [
+   2012,
+   "Sat, 16 Jun 2012 16:07:31 +0200",
+   "Bas Steendijk",
+   "Re: Hashcash and GPGPU",
+   "beware@bircd.org",
+   1
+  ]
+ }
+}

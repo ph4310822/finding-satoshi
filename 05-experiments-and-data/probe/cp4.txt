@@ -1,0 +1,7 @@
+slashdot old story|https://slashdot.org/story/98/01/01/000000/
+slashdot 1998 real|https://news.slashdot.org/story/98/01/02/0016214/
+slashdot comments.pl|https://slashdot.org/comments.pl?sid=1
+SF code tree|https://sourceforge.net/p/gnuplot/code/HEAD/tree/
+SF discussion|https://sourceforge.net/p/gnuplot/discussion/
+SF REST|https://sourceforge.net/rest/p/gnuplot
+SF svn host|https://svn.code.sf.net/p/gnuplot/code/

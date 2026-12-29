@@ -1,0 +1,132 @@
+rows: 9194
+{
+ "ds_ge_0.90": 0.137,
+ "ds_ge_0.95": 0.0336,
+ "ds_ge_0.977": 0.0108,
+ "ds_le_0.50": 0.3763,
+ "emdash_zero": 1.0,
+ "email_hyphen_only": 0.2566,
+ "email_plain_only": 0.4183,
+ "I_share_0.6_0.8": 0.333,
+ "ds_n": 2883,
+ "emdash_n": 2205,
+ "I_n": 2195,
+ "email_n": 1621
+}
+ranking_ge20000w.csv: 176 authors
+ranking_ge5000w.csv: 654 authors
+ranking_all_ge1000w.csv: 1318 authors
+
+=== TOP 25 proximity (words>=20000) ===
+  0.9572  Eric S. Johansson                      46649w ds=0.9181 em=0.0 eml=0.9146 sl=18.64 Ish=0.693 ab=15.76
+  0.9267  Carl Ellison                           22105w ds=0.9312 em=0.0 eml=0.9524 sl=23.77 Ish=0.7592 ab=14.11
+  0.9039  Peter Hendrickson                      29608w ds=0.8931 em=0.0 eml=1.0 sl=16.4 Ish=0.6713 ab=9.83
+  0.8980  Jim Miller                             34885w ds=0.8931 em=0.0 eml=0.9706 sl=18.02 Ish=0.8152 ab=9.55
+  0.8870  Mike McNally                           22293w ds=0.9247 em=0.0 eml=1.0 sl=23.32 Ish=0.8462 ab=21.94
+  0.8802  Scott Collins                          20116w ds=0.8764 em=0.0 eml=0.9 sl=19.12 Ish=0.799 ab=7.36
+  0.8733  Black Unicorn                         151954w ds=0.8366 em=0.0 eml=1.0 sl=19.89 Ish=0.8809 ab=8.5
+  0.8483  Jeff Weinstein                         20774w ds=0.9205 em=0.0 eml=0.85 sl=21.44 Ish=0.449 ab=9.19
+  0.8429                                         22167w ds=0.8901 em=0.0 eml=0.7 sl=24.12 Ish=0.741 ab=8.71
+  0.8337  Black Unicorn                          82123w ds=0.794 em=0.0 eml=0.8182 sl=18.11 Ish=0.8344 ab=8.35
+  0.8272  Jean-Francois Avon                     69783w ds=0.7559 em=0.0 eml=0.881 sl=22.06 Ish=0.722 ab=5.35
+  0.8200  Alan Olsen                             65379w ds=0.7877 em=0.0 eml=1.0 sl=21.76 Ish=0.7966 ab=1.99
+  0.8190  Paul Robichaux                         20317w ds=0.5147 em=0.0 eml=1.0 sl=22.06 Ish=0.8007 ab=15.46
+  0.8176                                         39947w ds=0.8253 em=0.0 eml=0.4167 sl=20.53 Ish=0.8183 ab=18.6
+  0.8174  Alan Olsen                             32054w ds=0.8876 em=0.0 eml=1.0 sl=25.91 Ish=0.8369 ab=3.09
+  0.8169                                         27953w ds=0.7239 em=0.0 eml=0.7778 sl=22.24 Ish=0.7914 ab=10.2
+  0.8159  Ernest Hua                             20739w ds=0.8351 em=0.0 eml=0.6897 sl=20.35 Ish=0.5683 ab=6.75
+  0.8152  Eric Hughes                            84825w ds=0.9173 em=0.0 eml=0.125 sl=16.02 Ish=0.7276 ab=14.82
+  0.8146  Edgar W. Swank                         29617w ds=0.7611 em=0.0 eml=0.9348 sl=26.21 Ish=0.811 ab=9.79
+  0.8059  Eric Hughes                            71991w ds=0.907 em=0.0 eml=0.375 sl=15.39 Ish=0.6359 ab=10.88
+  0.8053  jim bell                              271375w ds=0.9169 em=0.0 eml=0.1034 sl=23.02 Ish=0.7273 ab=17.56
+  0.8035  Adam Shostack                          41543w ds=0.7486 em=0.0 eml=0.5 sl=19.34 Ish=0.748 ab=8.95
+  0.7973  Sean Roach                             30375w ds=0.6536 em=0.0 eml=1.0 sl=22.48 Ish=0.8503 ab=7.51
+  0.7972  The Deviant                            20480w ds=0.8869 em=0.0 eml=None sl=33.57 Ish=0.723 ab=10.21
+  0.7968                                         25286w ds=0.7722 em=0.0 eml=0.5263 sl=22.86 Ish=0.7221 ab=9.1
+
+=== TOP 25 proximity (words>=5000) ===
+  0.9711  Michael H. Warfield                     6310w ds=0.9496 em=0.0 eml=1.0 sl=18.72 Ish=0.6471 ab=15.69
+  0.9572  Eric S. Johansson                      46649w ds=0.9181 em=0.0 eml=0.9146 sl=18.64 Ish=0.693 ab=15.76
+  0.9442  Brad Huntting                           5709w ds=0.9338 em=0.0 eml=1.0 sl=19.89 Ish=0.7887 ab=11.91
+  0.9357  Shaen Bernhardt                         5429w ds=0.8384 em=0.0 eml=1.0 sl=18.28 Ish=0.7607 ab=15.29
+  0.9312  Carl Ellison                            5365w ds=0.8677 em=0.0 eml=1.0 sl=20.88 Ish=0.6471 ab=17.33
+  0.9281  John Deters                            12200w ds=0.8893 em=0.0 eml=0.9412 sl=21.44 Ish=0.625 ab=16.07
+  0.9267  Carl Ellison                           22105w ds=0.9312 em=0.0 eml=0.9524 sl=23.77 Ish=0.7592 ab=14.11
+  0.9258  Eli Brandt                              9807w ds=0.9007 em=0.0 eml=1.0 sl=17.7 Ish=0.8654 ab=14.89
+  0.9249  Frank Willoughby                        7685w ds=0.9202 em=0.0 eml=1.0 sl=21.89 Ish=0.7619 ab=11.06
+  0.9192  Mark Aldrich                            6620w ds=0.8825 em=0.0 eml=1.0 sl=19.94 Ish=0.6106 ab=11.48
+  0.9158  Jim Gillogly                           16467w ds=0.7522 em=0.0 eml=1.0 sl=20.61 Ish=0.715 ab=16.7
+  0.9144  Jon 'Iain' Boone                        5377w ds=0.9805 em=0.0 eml=None sl=26.23 Ish=0.7412 ab=13.39
+  0.9093  David L Womack                          5394w ds=0.9212 em=0.0 eml=0.75 sl=16.35 Ish=0.767 ab=15.76
+  0.9085                                          6866w ds=0.9572 em=0.0 eml=1.0 sl=18.36 Ish=0.5698 ab=8.45
+  0.9083  John Kelsey                             9632w ds=0.8561 em=0.0 eml=1.0 sl=24.32 Ish=0.7636 ab=14.53
+  0.9073                                         13748w ds=0.8998 em=0.0 eml=1.0 sl=25.04 Ish=0.6116 ab=16.44
+  0.9056  Ben                                     5272w ds=0.9055 em=0.0 eml=1.0 sl=19.17 Ish=0.5689 ab=21.81
+  0.9039  Peter Hendrickson                      29608w ds=0.8931 em=0.0 eml=1.0 sl=16.4 Ish=0.6713 ab=9.83
+  0.9019  strick at Jihad                         6375w ds=0.9189 em=0.0 eml=None sl=21.54 Ish=0.886 ab=13.49
+  0.9018  Joey Grasty                             5732w ds=0.9269 em=0.0 eml=1.0 sl=19.04 Ish=0.8481 ab=7.68
+  0.9013  Mark O. Aldrich                        11424w ds=0.9441 em=0.0 eml=1.0 sl=23.65 Ish=0.5556 ab=19.35
+  0.9012                                          9159w ds=0.8193 em=0.0 eml=1.0 sl=18.81 Ish=0.7868 ab=11.03
+  0.9011  Joel McNamara                           9057w ds=0.8602 em=0.0 eml=1.0 sl=21.46 Ish=0.9167 ab=14.8
+  0.8986  Claborne, Chris                         5167w ds=0.9007 em=0.0 eml=1.0 sl=18.32 Ish=0.6282 ab=7.74
+  0.8980  Jim Miller                             34885w ds=0.8931 em=0.0 eml=0.9706 sl=18.02 Ish=0.8152 ab=9.55
+
+keyword_authors: 654 authors with >=1 target term
+    920  Robert Hettinga                  hc=6 bm=0 bg=0 ec=476 ts=6 p2p=21 bc=0
+    624  Adam Back                        hc=599 bm=2 bg=0 ec=1 ts=15 p2p=5 bc=2
+    381  Jonathan Morton                  hc=377 bm=0 bg=2 ec=0 ts=1 p2p=1 bc=0
+    327  Adam Back                        hc=181 bm=15 bg=0 ec=67 ts=32 p2p=0 bc=0
+    185  Hal                              hc=0 bm=0 bg=0 ec=122 ts=5 p2p=1 bc=0
+    136  Lucky Green                      hc=0 bm=0 bg=0 ec=82 ts=0 p2p=0 bc=0
+    113                                   hc=0 bm=0 bg=0 ec=56 ts=6 p2p=0 bc=0
+    112  Eric S. Johansson                hc=108 bm=0 bg=0 ec=0 ts=1 p2p=3 bc=0
+    111  Atom 'Smasher'                   hc=111 bm=0 bg=0 ec=0 ts=0 p2p=0 bc=0
+    105  Marcel van der Peijl             hc=0 bm=0 bg=0 ec=51 ts=0 p2p=0 bc=0
+    104  Bill Stewart                     hc=3 bm=0 bg=0 ec=12 ts=14 p2p=2 bc=0
+    103  Hubert Chan                      hc=102 bm=0 bg=0 ec=0 ts=0 p2p=1 bc=0
+     95  Anonymous                        hc=0 bm=18 bg=0 ec=47 ts=14 p2p=0 bc=0
+     94  Timothy C. May                   hc=1 bm=0 bg=0 ec=25 ts=6 p2p=0 bc=0
+     92  Wei Dai                          hc=1 bm=23 bg=0 ec=24 ts=43 p2p=0 bc=0
+     81  Kyle Hasselbacher                hc=81 bm=0 bg=0 ec=0 ts=0 p2p=0 bc=0
+     78  +1-510-484-6204                  hc=0 bm=0 bg=0 ec=0 ts=23 p2p=1 bc=0
+     78  sameer                           hc=0 bm=0 bg=0 ec=51 ts=0 p2p=0 bc=0
+     66  Bryce                            hc=0 bm=0 bg=0 ec=26 ts=7 p2p=0 bc=0
+     63  Todd A. Jacobs                   hc=63 bm=0 bg=0 ec=0 ts=0 p2p=0 bc=0
+
+keyword totals: {"kw_hashcash": 2427, "kw_bmoney": 58, "kw_bitgold": 2, "kw_ecash": 2649, "kw_timestamp": 718, "kw_p2p": 64, "kw_bitcoin": 3, "kw_digicash": 2033, "kw_chaum": 1416, "kw_weidai": 303, "kw_adam_back": 752, "kw_double_spend": 444}
+watchlist rows: 119
+
+strict-signature authors (ds>=0.95 & em=0 & all-e-mail & I_share .60-.85 & words>=5000): 0
+
+name-merged ranking (words>=5000): 602 people
+  0.9711  Michael H. Warfield                6310w addrs=1 ds=0.9496 eml=1.0 Ish=0.6471 sl=18.72 ab=15.69
+  0.9566  Eric S. Johansson                 46751w addrs=2 ds=0.9177 eml=0.9091 Ish=0.6924 sl=18.67 ab=15.72
+  0.9561  Eric Hollander                     5412w addrs=3 ds=0.9622 eml=None Ish=0.7364 sl=18.6 ab=12.38
+  0.9423  Brad Huntting                      6275w addrs=4 ds=0.934 eml=1.0 Ish=0.8148 sl=19.73 ab=12.27
+  0.9383  Lee Tien                           7420w addrs=2 ds=0.8564 eml=1.0 Ish=0.7 sl=19.03 ab=18.46
+  0.9357  Shaen Bernhardt                    5429w addrs=1 ds=0.8384 eml=1.0 Ish=0.7607 sl=18.28 ab=15.29
+  0.9281  John Deters                       12200w addrs=1 ds=0.8893 eml=0.9412 Ish=0.625 sl=21.44 ab=16.07
+  0.9249  Frank Willoughby                   7685w addrs=1 ds=0.9202 eml=1.0 Ish=0.7619 sl=21.89 ab=11.06
+  0.9248  Carl Ellison                      50881w addrs=6 ds=0.8995 eml=0.925 Ish=0.6992 sl=23.67 ab=14.88
+  0.9192  Mark Aldrich                       6620w addrs=1 ds=0.8825 eml=1.0 Ish=0.6106 sl=19.94 ab=11.48
+  0.9144  Jon 'Iain' Boone                   5377w addrs=1 ds=0.9805 eml=None Ish=0.7412 sl=26.23 ab=13.39
+  0.9114  Ben                                6408w addrs=5 ds=0.9066 eml=1.0 Ish=0.5866 sl=19.3 ab=21.69
+  0.9093  David L Womack                     5394w addrs=1 ds=0.9212 eml=0.75 Ish=0.767 sl=16.35 ab=15.76
+  0.9085                                     6866w addrs=1 ds=0.9572 eml=1.0 Ish=0.5698 sl=18.36 ab=8.45
+  0.9083  John Kelsey                        9632w addrs=1 ds=0.8561 eml=1.0 Ish=0.7636 sl=24.32 ab=14.53
+  0.9073                                    13748w addrs=1 ds=0.8998 eml=1.0 Ish=0.6116 sl=25.04 ab=16.44
+  0.9052  Eli Brandt                        17472w addrs=6 ds=0.8702 eml=1.0 Ish=0.8321 sl=17.58 ab=19.17
+  0.9021  Claborne, Chris                    5643w addrs=3 ds=0.8981 eml=1.0 Ish=0.6437 sl=17.97 ab=8.33
+  0.9018  Peter Hendrickson                 34144w addrs=2 ds=0.8965 eml=1.0 Ish=0.6582 sl=15.92 ab=10.34
+  0.9018  Joey Grasty                        5732w addrs=1 ds=0.9269 eml=1.0 Ish=0.8481 sl=19.04 ab=7.68
+  0.9013  Mark O. Aldrich                   11424w addrs=1 ds=0.9441 eml=1.0 Ish=0.5556 sl=23.65 ab=19.35
+  0.9012                                     9159w addrs=1 ds=0.8193 eml=1.0 Ish=0.7868 sl=18.81 ab=11.03
+  0.9011  Joel McNamara                      9057w addrs=1 ds=0.8602 eml=1.0 Ish=0.9167 sl=21.46 ab=14.8
+  0.9004  strick at Jihad                    6407w addrs=2 ds=0.9189 eml=None Ish=0.886 sl=21.65 ab=13.42
+  0.9001  Joe Thomas                         9169w addrs=9 ds=0.8807 eml=0.875 Ish=0.8047 sl=23.27 ab=16.25
+  0.8984  Jim Miller                        36515w addrs=2 ds=0.8951 eml=0.9706 Ish=0.82 sl=18.16 ab=9.5
+  0.8902  Jim Gillogly                      31364w addrs=5 ds=0.797 eml=0.8 Ish=0.7651 sl=20.74 ab=16.36
+  0.8886  Against Moderation                 7949w addrs=1 ds=0.7852 eml=1.0 Ish=0.9342 sl=18.97 ab=15.35
+  0.8869  andrew fabbro                      6325w addrs=1 ds=0.8598 eml=1.0 Ish=0.8654 sl=23.96 ab=13.91
+  0.8850  Mark Shewmaker                     6804w addrs=2 ds=0.8489 eml=None Ish=0.5164 sl=20.56 ab=17.05
+added percentile columns

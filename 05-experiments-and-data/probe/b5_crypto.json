@@ -1,0 +1,22 @@
+[
+ {"label":"weidai b-money","url":"http://www.weidai.com/bmoney.txt"},
+ {"label":"bit gold unenumerated","url":"https://unenumerated.blogspot.com/2005/12/bit-gold.html"},
+ {"label":"hashcash.org root","url":"http://www.hashcash.org/"},
+ {"label":"hashcash.org history","url":"http://www.hashcash.org/history/"},
+ {"label":"hashcash.org oracle/mailing","url":"http://www.hashcash.org/mailinglist/"},
+ {"label":"eprint.iacr.org root","url":"https://eprint.iacr.org/"},
+ {"label":"eprint search hashcash","url":"https://eprint.iacr.org/search?q=hashcash"},
+ {"label":"mixminion.net","url":"https://mixminion.net/"},
+ {"label":"mixmaster sourceforge","url":"https://mixmaster.sourceforge.net/"},
+ {"label":"nym.alias.net","url":"https://nym.alias.net/"},
+ {"label":"ifca.ai financial cryptography","url":"http://ifca.ai/"},
+ {"label":"usenix.org","url":"https://www.usenix.org/"},
+ {"label":"slashdot old story (curl UA)","url":"https://slashdot.org/story/98/01/01/000000/"},
+ {"label":"slashdot comments.pl","url":"https://slashdot.org/comments.pl?sid=1"},
+ {"label":"SF code browser svn example","url":"https://sourceforge.net/p/gnuplot/code/HEAD/tree/"},
+ {"label":"SF mailman list page","url":"https://sourceforge.net/p/gnuplot/discussion/"},
+ {"label":"SF REST project json","url":"https://sourceforge.net/rest/p/gnuplot"},
+ {"label":"github api rails created_at","url":"https://api.github.com/repos/rails/rails"},
+ {"label":"github api gson created_at","url":"https://api.github.com/repos/google-gson/google-gson"},
+ {"label":"p2pfoundation.net (generator)","url":"https://p2pfoundation.net/"}
+]

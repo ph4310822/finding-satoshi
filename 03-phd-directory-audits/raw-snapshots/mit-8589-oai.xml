@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type="text/xsl" href="static/style.xsl"?><OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd"><responseDate>2026-12-22T15:04:28Z</responseDate><request verb="GetRecord" identifier="oai:dspace.mit.edu:1721.1/8589" metadataPrefix="oai_dc">https://dspace.mit.edu/server/oai/request</request><GetRecord><record><header><identifier>oai:dspace.mit.edu:1721.1/8589</identifier><datestamp>2022-01-13T07:54:29Z</datestamp><setSpec>com_1721.1_7582</setSpec><setSpec>com_1721.1_7581</setSpec><setSpec>col_1721.1_131022</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:doc="http://www.lyncode.com/xoai" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+   <dc:title>Computational disclosure control : a primer on data privacy protection</dc:title>
+   <dc:creator>Sweeney, Latanya</dc:creator>
+   <dc:contributor>Hal Abelson.</dc:contributor>
+   <dc:contributor>Massachusetts Institute of Technology. Dept. of Electrical Engineering and Computer Science.</dc:contributor>
+   <dc:subject>Electrical Engineering and Computer Science.</dc:subject>
+   <dc:description>Thesis (Ph. D.)--Massachusetts Institute of Technology, Dept. of Electrical Engineering and Computer Science, 2001.</dc:description>
+   <dc:description>Includes bibliographical references (leaves 213-216) and index.</dc:description>
+   <dc:description>Today's globally networked society places great demand on the dissemination and sharing of person specific data for many new and exciting uses. When these data are linked together, they provide an electronic shadow of a person or organization that is as identifying and personal as a fingerprint even when the information contains no explicit identifiers, such as name and phone number. Other distinctive data, such as birth date and ZIP code, often combine uniquely and can be linked to publicly available information to re-identify individuals. Producing anonymous data that remains specific enough to be useful is often a very difficult task and practice today tends to either incorrectly believe confidentiality is maintained when it is not or produces data that are practically useless. The goal of the work presented in this book is to explore computational techniques for releasing useful information in such a way that the identity of any individual or entity contained in data cannot be recognized while the data remain practically useful. I begin by demonstrating ways to learn information about entities from publicly available information. I then provide a formal framework for reasoning about disclosure control and the ability to infer the identities of entities contained within the data. I formally define and present null-map, k-map and wrong-map as models of protection. Each model provides protection by ensuring that released information maps to no, k or incorrect entities, respectively. The book ends by examining four computational systems that attempt to maintain privacy while releasing electronic information. These systems are: (1) my Scrub System, which locates personally-identifying information in letters between doctors and notes written by clinicians; (2) my Datafly II System, which generalizes and suppresses values in field-structured data sets; (3) Statistics Netherlands' pt-Argus System, which is becoming a European standard for producing public-use data; and, (4) my k-Similar algorithm, which finds optimal solutions such that data are minimally distorted while still providing adequate protection. By introducing anonymity and quality metrics, I show that Datafly II can overprotect data, Scrub and p-Argus can fail to provide adequate protection, but k-similar finds optimal results.</dc:description>
+   <dc:description>by Latanya Sweeney.</dc:description>
+   <dc:description>Ph.D.</dc:description>
+   <dc:date>2005-08-23T21:31:24Z</dc:date>
+   <dc:date>2005-08-23T21:31:24Z</dc:date>
+   <dc:date>2001</dc:date>
+   <dc:date>2001</dc:date>
+   <dc:type>Thesis</dc:type>
+   <dc:identifier>http://hdl.handle.net/1721.1/8589</dc:identifier>
+   <dc:identifier>49279409</dc:identifier>
+   <dc:language>en</dc:language>
+   <dc:relation>Massachusetts Institute of Technology. Department of Electrical Engineering and Computer Science</dc:relation>
+   <dc:rights>M.I.T. theses are protected by copyright. They may be viewed from this source for any purpose, but reproduction or distribution in any format is prohibited without written permission. See provided URL for inquiries about permission.</dc:rights>
+   <dc:rights>http://dspace.mit.edu/handle/1721.1/7582</dc:rights>
+   <dc:format>217 leaves</dc:format>
+   <dc:format>19145835 bytes</dc:format>
+   <dc:format>19145596 bytes</dc:format>
+   <dc:format>application/pdf</dc:format>
+   <dc:format>application/pdf</dc:format>
+   <dc:format>application/pdf</dc:format>
+   <dc:format>application/pdf</dc:format>
+   <dc:publisher>Massachusetts Institute of Technology</dc:publisher>
+</oai_dc:dc>
+</metadata></record></GetRecord></OAI-PMH>

@@ -1,0 +1,655 @@
+addr,best_name,messages,words,kw_hashcash,kw_bmoney,kw_bitgold,kw_ecash,kw_timestamp,kw_p2p,kw_bitcoin,kw_digicash,kw_total,in_cypherpunks,in_hashcash
+rah@shipwright.com,Robert Hettinga,1476.0,715362.0,6.0,0,0,476.0,6.0,21.0,0,411.0,920.0,True,False
+adam@cypherspace.org,Adam Back,232.0,46478.0,599.0,2.0,0,1.0,15.0,5.0,2.0,0,624.0,False,True
+chromi@chromatix.demon.co.uk,Jonathan Morton,120.0,59816.0,377.0,0,2.0,0,1.0,1.0,0,0,381.0,False,True
+aba@dcs.ex.ac.uk,Adam Back,732.0,267783.0,181.0,15.0,0,67.0,32.0,0,0,32.0,327.0,True,False
+hfinney@shell.portal.com,Hal,635.0,229613.0,0,0,0,122.0,5.0,1.0,0,57.0,185.0,True,False
+shamrock@netcom.com,Lucky Green,826.0,88135.0,0,0,0,82.0,0,0,0,54.0,136.0,True,False
+bryce@digicash.com,,100.0,22167.0,0,0,0,56.0,6.0,0,0,51.0,113.0,True,False
+esj@harvee.org,Eric S. Johansson,173.0,46649.0,108.0,0,0,0,1.0,3.0,0,0,112.0,False,True
+atom@suspicious.org,Atom 'Smasher',72.0,10415.0,111.0,0,0,0,0,0,0,0,111.0,False,True
+bigmac@digicash.com,Marcel van der Peijl,12.0,5199.0,0,0,0,51.0,0,0,0,54.0,105.0,True,False
+stewarts@ix.netcom.com,Bill Stewart,1328.0,291834.0,3.0,0,0,12.0,14.0,2.0,0,73.0,104.0,True,False
+hubert@uhoreg.ca,Hubert Chan,70.0,11162.0,102.0,0,0,0,0,1.0,0,0,103.0,False,True
+nobody@replay.com,Anonymous,1916.0,473527.0,0,18.0,0,47.0,14.0,0,0,16.0,95.0,True,False
+tcmay@got.net,Timothy C. May,2957.0,914111.0,1.0,0,0,25.0,6.0,0,0,62.0,94.0,True,False
+weidai@eskimo.com,Wei Dai,132.0,32795.0,1.0,23.0,0,24.0,43.0,0,0,1.0,92.0,True,False
+kyle@toehold.com,Kyle Hasselbacher,37.0,7039.0,81.0,0,0,0,0,0,0,0,81.0,False,True
+wcs@anchor.ho.att.com,+1-510-484-6204,381.0,77587.0,0,0,0,0,23.0,1.0,0,54.0,78.0,True,False
+sameer@c2.org,sameer,318.0,24213.0,0,0,0,51.0,0,0,0,27.0,78.0,True,False
+wilcoxb@nagina.cs.colorado.edu,Bryce,59.0,18288.0,0,0,0,26.0,7.0,0,0,33.0,66.0,True,False
+nospam@codegnome.org,Todd A. Jacobs,14.0,3225.0,63.0,0,0,0,0,0,0,0,63.0,False,True
+pooh@efga.org,Robert A. Costner,94.0,24166.0,46.0,0,0,9.0,5.0,0,0,2.0,62.0,True,False
+justin-hashcash@soze.net,Justin,16.0,3208.0,55.0,0,0,0,5.0,0,0,0,60.0,False,True
+mitch.denny@notgartner.com,Mitch Denny,7.0,3012.0,57.0,0,0,0,0,0,0,0,57.0,False,True
+tcmay@netcom.com,Timothy C. May,1092.0,390321.0,0,0,0,3.0,26.0,0,0,27.0,56.0,True,False
+dlv@bwalk.dm.com,Dr.Dimitri Vulis KOTM,1962.0,381882.0,0,0,0,35.0,4.0,0,0,14.0,53.0,True,False
+davidm@iconz.co.nz,David Murray,10.0,6565.0,0,0,0,46.0,0,0,0,6.0,52.0,True,False
+eallensmith@ocelot.rutgers.edu,E. ALLEN SMITH,647.0,174535.0,0,0,0,38.0,2.0,0,0,9.0,49.0,True,False
+eric@remailer.net,Eric Hughes,208.0,44325.0,0,0,0,5.0,28.0,1.0,0,15.0,49.0,True,False
+pati@ipied.tu.ac.th,Patiwat Panurach akira rising,16.0,2362.0,0,0,0,48.0,0,0,0,1.0,49.0,True,False
+aba@dcs.exeter.ac.uk,,70.0,31431.0,0,0,0,20.0,0,0,0,26.0,46.0,True,False
+anon@anon.efga.org,Anonymous,331.0,82602.0,0,0,0,39.0,0,0,0,6.0,45.0,True,False
+iang@cs.berkeley.edu,Ian Goldberg,103.0,19699.0,0,0,0,37.0,1.0,0,0,6.0,44.0,True,False
+hal@finney.org,Hal Finney,18.0,3846.0,43.0,0,0,0,0,0,0,0,43.0,False,True
+mark@unicorn.com,Rev. Mark Grant,139.0,24037.0,1.0,0,0,35.0,0,0,0,6.0,42.0,True,False
+cclark@cnri.reston.va.us,Cynthia Clark,1.0,10283.0,0,0,0,0,41.0,0,0,0,41.0,True,False
+aaron.toponce@gmail.com,Aaron Toponce,22.0,3086.0,41.0,0,0,0,0,0,0,0,41.0,False,True
+vznuri@netcom.com,Vladimir Z. Nuri,713.0,500868.0,0,0,0,12.0,1.0,0,0,27.0,40.0,True,False
+rishab@dxm.ernet.in,,238.0,45387.0,0,0,0,21.0,0,0,0,19.0,40.0,True,False
+mcarpent@dusk.obscure.net,Matt Carpenter,6.0,4261.0,0,0,0,18.0,21.0,0,0,1.0,40.0,True,False
+mertz@gnosis.cx,"David Mertz, Ph.D.",7.0,2153.0,40.0,0,0,0,0,0,0,0,40.0,False,True
+azur@netcom.com,Steve Schear,331.0,58459.0,5.0,0,0,29.0,0,0,0,3.0,37.0,True,False
+jya@pipeline.com,John Young,1856.0,393786.0,0,0,0,23.0,3.0,0,0,9.0,35.0,True,False
+mikeingle@delphi.com,Mike Ingle,105.0,28955.0,0,0,0,0,8.0,0,0,26.0,34.0,True,False
+hughes@ah.com,Eric Hughes,463.0,84825.0,0,0,0,15.0,1.0,0,0,16.0,32.0,True,False
+jrochkin@cs.oberlin.edu,Jonathan Rochkind,125.0,32079.0,0,0,0,20.0,4.0,0,0,8.0,32.0,True,False
+paul@poboy.b17c.ingr.com,Paul Robichaux,94.0,20317.0,0,0,0,13.0,0,0,0,19.0,32.0,True,False
+listpost@bananasplit.info,Steve Crook,6.0,462.0,29.0,0,0,0,2.0,0,0,0,31.0,False,True
+jhonan@silveronion.com,John Honan,27.0,3487.0,30.0,0,0,0,0,0,0,0,30.0,False,True
+wilcoxb@nag.cs.colorado.edu,Bryce,22.0,6195.0,0,0,0,18.0,4.0,0,0,5.0,27.0,True,False
+cman@communities.com,Douglas Barnes,73.0,17892.0,0,0,0,14.0,0,0,0,12.0,26.0,True,False
+info@digicash.nl,DigiCash Information,4.0,1419.0,0,0,0,2.0,0,0,0,23.0,25.0,True,False
+nsb@nsb.fv.com,Nathaniel Borenstein,94.0,29807.0,0,0,0,15.0,2.0,0,0,7.0,24.0,True,False
+ftrotter@marktwain.com,"Frank O. Trotter, III",2.0,838.0,0,0,0,24.0,0,0,0,0,24.0,True,False
+jmkelsey@delphi.com,,27.0,13748.0,0,0,0,0,21.0,0,0,2.0,23.0,True,False
+fotiii@crl.com,"Frank O. Trotter, III",7.0,2014.0,0,0,0,22.0,0,1.0,0,0,23.0,True,False
+support@marktwain.com,Mark Twain Ecash Support,4.0,505.0,0,0,0,18.0,0,0,0,5.0,23.0,True,False
+frissell@panix.com,Duncan Frissell,991.0,180148.0,0,0,0,12.0,0,3.0,0,7.0,22.0,True,False
+szabo@netcom.com,Nick Szabo,66.0,20742.0,0,0,0,8.0,0,0,0,14.0,22.0,True,False
+db@tadpole.com,Doug Barnes,22.0,5005.0,0,0,0,12.0,0,1.0,0,9.0,22.0,True,False
+mhamilton@mdsi.ca,"Hamilton, Michael",5.0,2089.0,22.0,0,0,0,0,0,0,0,22.0,False,True
+bill.stewart@pobox.com,Bill Stewart,280.0,60552.0,9.0,0,0,0,0,0,0,12.0,21.0,True,False
+jhonan@gmail.com,John Honan,10.0,3077.0,21.0,0,0,0,0,0,0,0,21.0,False,True
+mailer-daemon@yahoo.com,,7.0,1541.0,21.0,0,0,0,0,0,0,0,21.0,False,True
+please.post@publicly.invalid,Andreas Mattheiss,2.0,703.0,21.0,0,0,0,0,0,0,0,21.0,False,True
+hal@rain.org,Hal Finney,64.0,19824.0,0,0,0,15.0,0,0,0,5.0,20.0,True,False
+iagoldbe@calum.csclub.uwaterloo.ca,Ian Goldberg,22.0,2952.0,0,0,0,16.0,0,0,0,4.0,20.0,True,False
+marc@digicash.com,Marc Briceno,3.0,341.0,0,0,0,14.0,0,0,0,6.0,20.0,True,False
+solman@mit.edu,,94.0,19706.0,0,0,0,9.0,0,0,0,10.0,19.0,True,False
+beware@bircd.org,bas,15.0,1483.0,17.0,0,0,0,1.0,0,1.0,0,19.0,False,True
+mpd@netcom.com,Mike Duvos,313.0,61921.0,0,0,0,6.0,2.0,1.0,0,9.0,18.0,True,False
+prz@acm.org,Philip Zimmermann,29.0,20569.0,0,0,0,0,18.0,0,0,0,18.0,True,False
+jirib@sweeney.cs.monash.edu.au,Jiri Baum,66.0,14969.0,0,0,0,14.0,0,0,0,4.0,18.0,True,False
+unicorn@schloss.li,Black Unicorn,634.0,151954.0,0,0,0,10.0,0,2.0,0,5.0,17.0,True,False
+alano@teleport.com,Alan Olsen,366.0,65379.0,0,0,0,17.0,0,0,0,0,17.0,True,False
+nobody@huge.cajones.com,Huge Cajones Remailer,360.0,63165.0,0,0,0,10.0,3.0,0,0,4.0,17.0,True,False
+alzheimer@juno.com,Ronald Raygun Remailer,18.0,38810.0,0,0,0,9.0,0,0,0,8.0,17.0,True,False
+ph@netcom.com,Peter Hendrickson,110.0,29608.0,0,0,0,14.0,2.0,0,0,1.0,17.0,True,False
+nobody@secret.squirrel.owl.de,Secret Squirrel,50.0,8588.0,15.0,0,0,2.0,0,0,0,0,17.0,True,False
+mycroft@actrix.gen.nz,Paul Foley,34.0,7636.0,17.0,0,0,0,0,0,0,0,17.0,True,False
+lucre@alpha.c2.org,,1.0,1226.0,0,0,0,14.0,0,0,0,3.0,17.0,True,False
+steven@knoware.nl,Steven Seyffert,2.0,696.0,0,0,0,14.0,0,0,0,3.0,17.0,True,False
+jimbell@pacifier.com,jim bell,1177.0,271375.0,0,0,0,10.0,0,0,0,6.0,16.0,True,False
+adam@bwh.harvard.edu,Adam Shostack,207.0,41543.0,0,0,0,0,12.0,0,0,4.0,16.0,True,False
+jamesd@netcom.com,James A. Donald,216.0,35785.0,0,0,0,2.0,4.0,0,0,10.0,16.0,True,False
+ses@tipper.oit.unc.edu,Simon Spero,280.0,30959.0,0,0,0,7.0,0,0,0,9.0,16.0,True,False
+aba@atlas.ex.ac.uk,,21.0,8535.0,0,0,0,7.0,0,0,0,9.0,16.0,True,False
+hashcash_list@danner-net.de,Christian Danner,4.0,1283.0,16.0,0,0,0,0,0,0,0,16.0,False,True
+anders@pobox.com,Anders Green,3.0,236.0,16.0,0,0,0,0,0,0,0,16.0,False,True
+unicorn@access.digex.net,Black Unicorn,291.0,82123.0,0,0,0,15.0,0,0,0,0,15.0,True,False
+markm@voicenet.com,Mark M.,312.0,57558.0,0,0,0,8.0,7.0,0,0,0,15.0,True,False
+wlkngowl@unix.asb.com,Deranged Mutant,381.0,56837.0,0,0,0,11.0,1.0,0,0,3.0,15.0,True,False
+rjc@gnu.ai.mit.edu,Ray,83.0,23634.0,0,0,0,3.0,4.0,0,0,8.0,15.0,True,False
+banisar@washofc.epic.org,Dave Banisar,7.0,6140.0,0,0,0,0,0,0,0,15.0,15.0,True,False
+usura@replay.com,Alex de Joode,52.0,6010.0,0,0,0,10.0,0,0,0,5.0,15.0,True,False
+clarissa_wong@alpha.c2.org,Clarissa Wong,3.0,1464.0,0,0,0,15.0,0,0,0,0,15.0,True,False
+paul@digicash.com,Paul Dinnissen,1.0,729.0,0,0,0,11.0,0,0,0,4.0,15.0,True,False
+gbroiles@netbox.com,Greg Broiles,238.0,75871.0,0,0,0,3.0,1.0,0,0,10.0,14.0,True,False
+jamesd@echeque.com,James A. Donald,484.0,63708.0,0,0,0,8.0,0,0,0,6.0,14.0,True,False
+jim@bilbo.suite.com,Jim Miller,158.0,34885.0,0,0,0,0,5.0,0,0,9.0,14.0,True,False
+r.hirschfeld@cwi.nl,,11.0,8759.0,0,0,0,10.0,0,0,0,4.0,14.0,True,False
+alex@omaha.com,Alex Strasheim,21.0,8004.0,0,0,0,0,0,0,0,14.0,14.0,True,False
+matts@pi.se,Matts Kallioniemi,21.0,2185.0,0,0,0,9.0,0,0,0,5.0,14.0,True,False
+daw@boston.cs.berkeley.edu,David A Wagner,3.0,613.0,0,0,0,11.0,0,0,0,3.0,14.0,True,False
+davidsj@gmail.com,David Schneider-Joseph,6.0,415.0,14.0,0,0,0,0,0,0,0,14.0,False,True
+ichudov@algebra.com,Igor Chudov @ home,817.0,83236.0,0,0,0,7.0,1.0,0,0,5.0,13.0,True,False
+perry@piermont.com,Perry E. Metzger,815.0,78510.0,0,0,0,6.0,1.0,0,0,6.0,13.0,True,False
+adam@homeport.org,Adam Shostack,339.0,60910.0,0,0,0,3.0,2.0,0,0,8.0,13.0,True,False
+whgiii@invweb.net,William H. Geiger III,334.0,74515.0,7.0,0,0,3.0,2.0,0,0,0,12.0,True,False
+nobody@shell.portal.com,,170.0,61192.0,0,0,0,0,0,0,0,12.0,12.0,True,False
+talon57@well.sf.ca.us,Brian D Williams,82.0,23931.0,0,0,0,2.0,1.0,0,0,9.0,12.0,True,False
+andrew_loewenstern@il.us.swissbank.com,Andrew Loewenstern,119.0,15647.0,0,0,0,5.0,0,0,0,7.0,12.0,True,False
+shamrock@cypherpunks.to,Lucky Green,124.0,11159.0,0,0,0,5.0,0,0,0,7.0,12.0,True,False
+jeremey@veriweb.com,Jeremey Barrett,17.0,6756.0,0,0,0,12.0,0,0,0,0,12.0,True,False
+rfarmer@hiwaay.net,Uhh...this is Joe [Randall Farmer],25.0,4388.0,12.0,0,0,0,0,0,0,0,12.0,True,False
+loofbour@cis.ohio-state.edu,Nathan Loofbourrow,27.0,3297.0,0,0,0,5.0,0,0,0,7.0,12.0,True,False
+iang@cory.eecs.berkeley.edu,Ian Goldberg,6.0,1733.0,0,0,0,7.0,0,0,0,5.0,12.0,True,False
+root@lorax.mv.com,Cal Page,1.0,605.0,0,0,0,0,12.0,0,0,0,12.0,True,False
+trotterf@huck.marktwain.com,Frank Trotter,1.0,421.0,0,0,0,11.0,0,0,0,1.0,12.0,True,False
+ravage@ssz.com,Jim Choate,866.0,179521.0,0,0,0,8.0,3.0,0,0,0,11.0,True,False
+adam@lighthouse.homeport.org,Adam Shostack,179.0,31637.0,0,0,0,7.0,0,0,0,4.0,11.0,True,False
+hallam@w3.org,,147.0,24545.0,0,0,0,3.0,0,0,0,8.0,11.0,True,False
+nzook@bga.com,Nathan Zook,51.0,18271.0,0,0,0,3.0,8.0,0,0,0,11.0,True,False
+elee9sf@menudo.uh.edu,Karl Barrus,66.0,15579.0,0,0,0,0,2.0,0,0,9.0,11.0,True,False
+schear@lvdi.net,Steve Schear,81.0,12230.0,11.0,0,0,0,0,0,0,0,11.0,True,False
+phelix@vallnet.com,,43.0,10347.0,10.0,0,0,1.0,0,0,0,0,11.0,True,False
+richard.johnson@colorado.edu,Richard Johnson,41.0,7679.0,0,0,0,9.0,0,0,0,2.0,11.0,True,False
+shields@tembel.org,Michael Shields,31.0,4513.0,0,0,0,5.0,0,0,0,6.0,11.0,True,False
+wilcoxb@taussky.cs.colorado.edu,Bryce,8.0,3527.0,0,0,0,8.0,0,0,0,3.0,11.0,True,False
+simbo040@student.liu.se,Simon Bohlin,4.0,2989.0,11.0,0,0,0,0,0,0,0,11.0,False,True
+tjunker@phoenix.net,Thomas Junker,2.0,692.0,0,0,0,0,0,0,0,11.0,11.0,True,False
+lukasz.stelmach@iem.pw.edu.pl,=?utf-8?Q?=C5=81ukasz?= Stelmach,2.0,295.0,11.0,0,0,0,0,0,0,0,11.0,False,True
+sesam@lysator.liu.se,Simon Bohlin,2.0,106525.0,10.0,0,0,0,0,0,0,0,10.0,False,True
+frantz@netcom.com,Bill Frantz,587.0,75596.0,0,0,0,5.0,0,0,0,5.0,10.0,True,False
+mg5n+@andrew.cmu.edu,Matthew J Ghio,214.0,32045.0,0,0,0,0,2.0,0,0,8.0,10.0,True,False
+collins@newton.apple.com,Scott Collins,62.0,20116.0,0,0,0,0,10.0,0,0,0,10.0,True,False
+nospam-seesignature@ceddec.com,,50.0,13217.0,7.0,0,0,3.0,0,0,0,0,10.0,True,False
+cwe@it.kth.se,Christian Wettergren,21.0,9725.0,0,0,0,7.0,1.0,0,0,2.0,10.0,True,False
+s1113645@tesla.cc.uottawa.ca,,80.0,9638.0,0,0,0,8.0,0,0,0,2.0,10.0,True,False
+jk@stallion.ee,=?ISO-8859-1?Q?J=FCri_Kaljundi?=,49.0,5552.0,0,0,0,7.0,0,0,0,3.0,10.0,True,False
+jkenth@c2.net,J. Kent Hastings,1.0,3890.0,0,0,0,9.0,0,0,0,1.0,10.0,True,False
+iagoldbe@csclub.uwaterloo.ca,Ian Goldberg,25.0,3244.0,0,0,0,7.0,0,0,0,3.0,10.0,True,False
+justin@soze.net,Justin Guyett,13.0,2185.0,10.0,0,0,0,0,0,0,0,10.0,False,True
+daw@guaymas.cs.berkeley.edu,David A Wagner,2.0,1040.0,0,0,0,0,0,0,0,10.0,10.0,True,False
+msoos@freemail.hu,Mate Soos,3.0,961.0,10.0,0,0,0,0,0,0,0,10.0,False,True
+decoder@own-hero.net,decoder,7.0,881.0,10.0,0,0,0,0,0,0,0,10.0,False,True
+gabriel.klein@epfl.ch,Gabriel Klein,1.0,607.0,10.0,0,0,0,0,0,0,0,10.0,False,True
+mtwain@netcom.com,Mark Twain Ecash Support,2.0,122.0,0,0,0,8.0,0,0,0,2.0,10.0,True,False
+ld231782@longs.lance.colostate.edu,L. Detweiler,303.0,188749.0,0,0,0,0,7.0,0,0,2.0,9.0,True,False
+paul@fatmans.demon.co.uk,,502.0,135750.0,9.0,0,0,0,0,0,0,0,9.0,True,False
+mech@eff.org,Stanton McCandlish,208.0,80751.0,0,0,0,0,2.0,2.0,0,5.0,9.0,True,False
+warlord@mit.edu,Derek Atkins,271.0,43066.0,0,0,0,0,8.0,0,0,1.0,9.0,True,False
+wex@media.mit.edu,Alan Miburi-san Wexelblat,62.0,17970.0,0,0,0,0,3.0,0,0,6.0,9.0,True,False
+sjb@universe.digex.net,Scott Brickner,86.0,13873.0,0,0,0,6.0,0,1.0,0,2.0,9.0,True,False
+perry@snark.imsi.com,Perry E. Metzger,88.0,7058.0,0,0,0,1.0,0,0,0,8.0,9.0,True,False
+mccoy@io.com,Jim McCoy,40.0,5851.0,0,0,0,1.0,1.0,0,0,7.0,9.0,True,False
+sdavidm@iconz.co.nz,David Murray,9.0,5390.0,0,0,0,8.0,0,0,0,1.0,9.0,True,False
+entropy@intnet.net,Jonathan Cooper,43.0,3572.0,0,0,0,2.0,0,0,0,7.0,9.0,True,False
+gary@kampai.euronet.nl,Gary Howland,24.0,2901.0,0,0,0,8.0,0,0,0,1.0,9.0,True,False
+nobody@menudo.uh.edu,,9.0,1247.0,0,0,0,0,9.0,0,0,0,9.0,True,False
+jlcooke@certainkey.com,Jean-Luc Cooke,8.0,901.0,9.0,0,0,0,0,0,0,0,9.0,False,True
+usura@berserk.com,Alex de Joode,8.0,502.0,0,0,0,5.0,0,0,0,4.0,9.0,True,False
+anonymous-remailer@shell.portal.com,,283.0,85566.0,0,0,0,6.0,2.0,0,0,0,8.0,True,False
+whgiii@amaranth.com,William H. Geiger III,408.0,83713.0,0,0,0,3.0,5.0,0,0,0,8.0,True,False
+froomkin@law.miami.edu,Michael Froomkin,169.0,28285.0,0,0,0,1.0,1.0,0,0,6.0,8.0,True,False
+adamsc@io-online.com,Adamsc,192.0,23869.0,0,0,0,5.0,0,0,0,3.0,8.0,True,False
+phantom@u.washington.edu,Matt Thomlinson,71.0,17052.0,0,0,0,0,5.0,0,0,3.0,8.0,True,False
+jcobb@ahcbsd1.ovnet.com,James M. Cobb,72.0,15912.0,0,0,0,1.0,0,0,0,7.0,8.0,True,False
+root@edmweb.com,Steve Reid,25.0,6711.0,0,0,0,8.0,0,0,0,0,8.0,True,False
+reece@taz.nceye.net,Bryan Reece,25.0,4832.0,0,0,0,6.0,0,0,0,2.0,8.0,True,False
+a.back@exeter.ac.uk,,8.0,2772.0,0,0,0,4.0,0,0,0,4.0,8.0,True,False
+michael.johnson@mejl.com,Mike,26.0,2201.0,1.0,0,0,6.0,0,0,0,1.0,8.0,True,False
+somogyi@digmedia.com,Stephan Somogyi,15.0,2054.0,0,0,0,2.0,0,1.0,0,5.0,8.0,True,False
+sidney@apple.com,Sidney Markowitz,6.0,1283.0,0,0,0,2.0,0,0,0,6.0,8.0,True,False
+usura@utopia.hacktic.nl,Alex de Joode,13.0,998.0,0,0,0,3.0,0,0,0,5.0,8.0,True,False
+ryan@netaxs.com,Ryan Lackey,2.0,309.0,0,0,0,8.0,0,0,0,0,8.0,True,False
+ccgary@mizzou1.missouri.edu,Gary Jeffers,78.0,40353.0,0,0,0,7.0,0,0,0,0,7.0,True,False
+kent@songbird.com,Kent Crispin,275.0,39806.0,3.0,0,0,4.0,0,0,0,0,7.0,True,False
+mixmaster@remail.obscura.com,Mixmaster,178.0,33072.0,0,0,0,2.0,5.0,0,0,0,7.0,True,False
+roach_s@alph.swosu.edu,Sean Roach,190.0,30375.0,0,0,0,7.0,0,0,0,0,7.0,True,False
+agermain@cmp.com,Germain Arthur,25.0,8324.0,0,0,0,6.0,0,0,0,1.0,7.0,True,False
+barrett@daisy.ee.und.ac.za,Alan Barrett,28.0,4030.0,0,0,0,0,7.0,0,0,0,7.0,True,False
+hh@soda.berkeley.edu,Eric Hollander,29.0,3594.0,0,0,0,0,7.0,0,0,0,7.0,True,False
+andy@neptune.chem.uga.edu,Andy Dustman,11.0,3431.0,7.0,0,0,0,0,0,0,0,7.0,True,False
+zeus@pinsight.com,J. Kent Hastings,12.0,3236.0,0,0,0,7.0,0,0,0,0,7.0,True,False
+yerazunis@aidev.enet.dec.com,"Communism is like MS-DOS: It doesn't work, and you wouldn't want to use it even if it did. 21-Apr-1993 1120",15.0,3185.0,0,0,0,0,7.0,0,0,0,7.0,True,False
+kping@nym.alias.net,Kay Ping,6.0,3026.0,1.0,0,0,1.0,5.0,0,0,0,7.0,True,False
+wclerke@emirates.net.ae,Wayne Clerke,10.0,1601.0,0,0,0,5.0,0,0,0,2.0,7.0,True,False
+daw@delhi.cs.berkeley.edu,David A Wagner,2.0,494.0,0,0,0,1.0,0,0,0,6.0,7.0,True,False
+ravage@einstein.ssz.com,Jim Choate,871.0,166399.0,0,0,0,2.0,1.0,1.0,0,2.0,6.0,True,False
+hughes@soda.berkeley.edu,Eric Hughes,335.0,71991.0,0,0,0,0,4.0,0,0,2.0,6.0,True,False
+jf_avon@citenet.net,Jean-Francois Avon,253.0,69783.0,0,0,0,5.0,0,1.0,0,0,6.0,True,False
+perry@imsi.com,Perry E. Metzger,558.0,47848.0,0,0,0,1.0,0,0,0,5.0,6.0,True,False
+klbarrus@owlnet.rice.edu,Karl Lui Barrus,149.0,38769.0,0,0,0,0,0,0,0,6.0,6.0,True,False
+banisar@epic.org,Dave Banisar,57.0,38576.0,0,0,0,0,0,0,0,6.0,6.0,True,False
+catalyst-remailer@netcom.com,,57.0,30828.0,0,0,0,0,0,0,0,6.0,6.0,True,False
+pierre@shell.portal.com,Pierre Uszynski,45.0,15038.0,0,0,0,0,6.0,0,0,0,6.0,True,False
+asgaard@sos.sll.se,Mats Bergstrom,72.0,9103.0,0,0,0,0,1.0,0,0,5.0,6.0,True,False
+s1018954@aix2.uottawa.ca,,49.0,8277.0,0,0,0,2.0,0,0,0,4.0,6.0,True,False
+ben.goren@asu.edu,,38.0,7509.0,0,0,0,2.0,4.0,0,0,0,6.0,True,False
+kalliste@delphi.com,,5.0,4048.0,0,0,0,6.0,0,0,0,0,6.0,True,False
+anonymous,Anonymous,27.0,3534.0,0,0,0,6.0,0,0,0,0,6.0,True,False
+an407769@anon.penet.fi,jerry the golden retriever,6.0,3167.0,0,0,0,3.0,0,0,0,3.0,6.0,True,False
+cripto@ecn.org,Anonymous,4.0,2721.0,6.0,0,0,0,0,0,0,0,6.0,False,True
+ulf@replay.com,,1.0,1890.0,0,0,0,0,6.0,0,0,0,6.0,True,False
+dklur@dttus.com,David Klur,7.0,1326.0,0,0,0,4.0,0,0,0,2.0,6.0,True,False
+brookfld@netcom.com,Brookfield Economics Institute U.S.A. Limited,3.0,743.0,0,0,0,6.0,0,0,0,0,6.0,True,False
+daw27@newton.cam.ac.uk,D.A. Wagner,3.0,401.0,0,0,0,0,0,0,0,6.0,6.0,True,False
+delesley.spambox@gmail.com,DeLesley Hutchins,1.0,319.0,6.0,0,0,0,0,0,0,0,6.0,False,True
+jesper@krogh.cc,Jesper Krogh,2.0,300.0,6.0,0,0,0,0,0,0,0,6.0,False,True
+jas@extundo.com,Simon Josefsson,3.0,297.0,6.0,0,0,0,0,0,0,0,6.0,False,True
+rdesantos@afana.com,Rob de Santos,1.0,154.0,6.0,0,0,0,0,0,0,0,6.0,False,True
+llurch@networking.stanford.edu,Rich Graves,427.0,82142.0,0,0,0,2.0,0,0,0,3.0,5.0,True,False
+gnu (john gilmore),gnu John Gilmore,109.0,62928.0,0,0,0,0,2.0,0,0,3.0,5.0,True,False
+alan@ctrl-alt-del.com,Alan Olsen,167.0,32054.0,0,0,0,2.0,1.0,0,0,2.0,5.0,True,False
+nobody@neva.org,Neva Remailer,72.0,29923.0,2.0,0,0,3.0,0,0,0,0,5.0,True,False
+anonymous@extropia.wimsey.com,,67.0,27953.0,0,0,0,0,0,0,0,5.0,5.0,True,False
+ddt@lsd.com,Dave Del Torto,85.0,26229.0,0,0,0,3.0,0,0,0,2.0,5.0,True,False
+junger@pdj2-ra.f-remote.cwru.edu,Peter D. Junger,75.0,25985.0,0,0,0,4.0,0,0,0,1.0,5.0,True,False
+ravage@bga.com,Jim choate,158.0,25617.0,0,0,0,0,4.0,0,0,1.0,5.0,True,False
+norm@netcom.com,Norman Hardy,159.0,21920.0,0,0,0,1.0,0,0,0,4.0,5.0,True,False
+rdl@mit.edu,Ryan Lackey,53.0,20419.0,0,0,0,2.0,0,0,0,3.0,5.0,True,False
+mccoy@communities.com,Jim McCoy,75.0,16000.0,0,0,0,4.0,0,0,0,1.0,5.0,True,False
+gary@systemics.com,Gary Howland,102.0,10038.0,0,0,0,2.0,0,0,0,3.0,5.0,True,False
+peb@procase.com,Paul Baclace,72.0,7941.0,0,0,0,0,5.0,0,0,0,5.0,True,False
+kdaguio@aba.com,Kawika Daguio,7.0,7162.0,0,0,0,4.0,0,0,0,1.0,5.0,True,False
+cdodhner@indirect.com,Christian D. Odhner,64.0,7049.0,0,0,0,0,0,0,0,5.0,5.0,True,False
+dat@ebt.com,David Taffs,23.0,6545.0,0,0,0,3.0,0,0,0,2.0,5.0,True,False
+turner@telecheck.com,Joe Turner,31.0,6362.0,0,0,0,3.0,0,0,0,2.0,5.0,True,False
+ant@notatla.demon.co.uk,Antonomasia,43.0,6066.0,3.0,0,0,1.0,1.0,0,0,0,5.0,True,False
+mark@lochard.com.au,Mark,36.0,3786.0,0,0,0,5.0,0,0,0,0,5.0,True,False
+alex@proust.suba.com,Alex Strasheim,11.0,3479.0,0,0,0,5.0,0,0,0,0,5.0,True,False
+dfloyd@runner.utsa.edu,Douglas R. Floyd,14.0,2470.0,0,0,0,0,4.0,0,0,1.0,5.0,True,False
+jk@digit.ee,Jyri Kaljundi,20.0,2064.0,0,0,0,5.0,0,0,0,0,5.0,True,False
+molnard1@nevada.edu,DAVID A MOLNAR,7.0,1928.0,0,0,0,5.0,0,0,0,0,5.0,True,False
+penny@tyrell.net,Alan Penny,7.0,1765.0,0,0,0,5.0,0,0,0,0,5.0,True,False
+trustbuckfella@nowhere.com,TrustBuckFella,3.0,1611.0,0,0,0,0,0,0,0,5.0,5.0,True,False
+tjunker@phoenix.phoenix.net,Thomas Junker,2.0,1533.0,0,0,0,4.0,1.0,0,0,0,5.0,True,False
+jeremey@bluemoney.com,Jeremey Barrett,10.0,1517.0,0,0,0,3.0,0,0,0,2.0,5.0,True,False
+mcarpent@mailhost.tcs.tulane.edu,Matthew Carpenter,3.0,745.0,0,0,0,3.0,0,0,0,2.0,5.0,True,False
+pstemari@fsp.fsp.com,Paul Ste. Marie,8.0,416.0,0,0,0,5.0,0,0,0,0,5.0,True,False
+mlp@thesmartpolitenerd.com,Meredith L. Patterson,2.0,326.0,5.0,0,0,0,0,0,0,0,5.0,False,True
+bernhard@bksys.at,Bernhard Kuemel,1.0,220.0,4.0,0,0,1.0,0,0,0,0,5.0,False,True
+nowhere@bsu-cs.bsu.edu,Anonymous,170.0,82078.0,0,0,0,3.0,1.0,0,0,0,4.0,True,False
+anon-remailer@utopia.hacktic.nl,Anonymous,92.0,59795.0,0,0,0,2.0,0,0,0,2.0,4.0,True,False
+gtoal@an-teallach.com,Graham Toal,217.0,45446.0,0,0,0,4.0,0,0,0,0,4.0,True,False
+snow@smoke.suba.com,snow,437.0,44876.0,0,0,0,4.0,0,0,0,0,4.0,True,False
+lucifer@dhp.com,lucifer Anonymous Remailer,197.0,40320.0,0,0,0,4.0,0,0,0,0,4.0,True,False
+pmetzger@lehman.com,Perry E. Metzger,356.0,39295.0,0,0,0,0,0,0,0,4.0,4.0,True,False
+futplex@pseudonym.com,Futplex,188.0,26974.0,0,0,0,3.0,0,0,0,1.0,4.0,True,False
+cp@proust.suba.com,Alex Strasheim,90.0,23398.0,0,0,0,3.0,0,0,0,1.0,4.0,True,False
+m5@vail.tivoli.com,Mike McNally,241.0,22293.0,0,0,0,0,0,0,0,4.0,4.0,True,False
+schneier@chinet.chinet.com,Bruce Schneier,21.0,19647.0,0,0,0,0,4.0,0,0,0,4.0,True,False
+jdd@aiki.demon.co.uk,Jim Dixon,86.0,17687.0,0,0,0,4.0,0,0,0,0,4.0,True,False
+nobody@rosebud.ee.uh.edu,,41.0,13432.0,0,0,0,0,0,0,0,4.0,4.0,True,False
+don@cs.byu.edu,,59.0,12886.0,0,0,0,3.0,0,0,0,1.0,4.0,True,False
+vaccinia@uncvx1.oit.unc.edu,,40.0,12825.0,0,0,0,0,2.0,0,0,2.0,4.0,True,False
+nobody@bureau42.ml.org,bureau42 Anonymous Remailer,72.0,12521.0,1.0,0,0,3.0,0,0,0,0,4.0,True,False
+jlasser@rwd.goucher.edu,Jon Lasser,80.0,11402.0,0,0,0,4.0,0,0,0,0,4.0,True,False
+roy@sendai.scytale.com,Roy M. Silvernail,61.0,9730.0,0,0,0,4.0,0,0,0,0,4.0,True,False
+roy@sendai.cybrspc.mn.org,Roy M. Silvernail,54.0,9653.0,0,0,0,3.0,0,0,0,1.0,4.0,True,False
+lharrison@mhv.net,Lynne L. Harrison,56.0,8951.0,0,0,0,4.0,0,0,0,0,4.0,True,False
+sameer@c2.net,sameer,54.0,8102.0,0,0,0,3.0,0,0,0,1.0,4.0,True,False
+schneier@winternet.com,Bruce Schneier,12.0,7870.0,0,0,0,0,4.0,0,0,0,4.0,True,False
+bplib@wat.hookup.net,Tim Philp,36.0,7194.0,0,0,0,4.0,0,0,0,0,4.0,True,False
+omega@bigeasy.com,Omegaman,35.0,6985.0,0,0,0,0,0,0,0,4.0,4.0,True,False
+daw@cs.berkeley.edu,David Wagner,41.0,6934.0,0,0,0,4.0,0,0,0,0,4.0,True,False
+whitaker@dpair.csd.sgi.com,Russell Whitaker,36.0,5505.0,0,0,0,0,1.0,0,0,3.0,4.0,True,False
+ebrandt@jarthur.cs.hmc.edu,Eli Brandt,64.0,5133.0,0,0,0,0,0,0,0,4.0,4.0,True,False
+mfroomki@umiami.ir.miami.edu,Michael Froomkin,32.0,4709.0,0,0,0,2.0,2.0,0,0,0,4.0,True,False
+ptrei@acm.org,Peter Trei,11.0,3456.0,0,0,0,0,4.0,0,0,0,4.0,True,False
+lyle_seaman@transarc.com,,20.0,2413.0,0,0,0,0,0,0,0,4.0,4.0,True,False
+dneal@usis.com,David Neal,13.0,2392.0,0,0,0,4.0,0,0,0,0,4.0,True,False
+olmur@dwarf.bb.bawue.de,Olmur,11.0,2335.0,0,0,0,3.0,0,0,0,1.0,4.0,True,False
+t-vinodv@microsoft.com,Vinod Valloppillil,7.0,1449.0,0,0,0,0,0,0,0,4.0,4.0,True,False
+petro@smoke.suba.com,Petro,1.0,1408.0,0,0,0,3.0,1.0,0,0,0,4.0,True,False
+tony.gurnick@nzdairy.co.nz,DNA,18.0,1403.0,0,0,0,0,4.0,0,0,0,4.0,True,False
+feanor@nym.alias.net,Feanor,14.0,1128.0,0,0,0,2.0,1.0,0,0,1.0,4.0,True,False
+ryan@arianrhod.systemics.ai,Ryan Lackey,1.0,1018.0,0,0,0,0,0,0,0,4.0,4.0,True,False
+hugh@ecotone.xanadu.com,Hugh Daniel,4.0,910.0,0,0,0,4.0,0,0,0,0,4.0,True,False
+hugh@toad.com,Hugh Daniel,3.0,785.0,0,0,0,1.0,0,0,0,3.0,4.0,True,False
+delesley.spambox@googlemail.com,DeLesley SpamBox,1.0,643.0,4.0,0,0,0,0,0,0,0,4.0,False,True
+jason@mastaler.com,Jason R. Mastaler,3.0,219.0,4.0,0,0,0,0,0,0,0,4.0,False,True
+bmcarpenter@trevecca.edu,Myers W. Carpenter,3.0,197.0,0,0,0,4.0,0,0,0,0,4.0,True,False
+g.blab@cpmoh.u-bordeaux1.fr,Gerhard A. Blab,2.0,176.0,4.0,0,0,0,0,0,0,0,4.0,False,True
+bubba@dev.null,Bubba Rom Dos,47.0,89147.0,0,0,0,0,1.0,0,0,2.0,3.0,True,False
+sunder@brainlink.com,Ray Arachelian,347.0,85765.0,0,0,0,0,0,0,0,3.0,3.0,True,False
+hallam@ai.mit.edu,Hallam-Baker,167.0,40842.0,0,0,0,2.0,0,0,0,1.0,3.0,True,False
+mab@crypto.com,Matt Blaze,93.0,32014.0,0,0,0,0,3.0,0,0,0,3.0,True,False
+owner-cypherpunks@toad.com,,172.0,31945.0,0,0,0,3.0,0,0,0,0,3.0,True,False
+wombat@mcfeely.bsfs.org,Rabid Wombat,249.0,21575.0,0,0,0,3.0,0,0,0,0,3.0,True,False
+dformosa@st.nepean.uws.edu.au,? the Platypus {aka David Formosa},143.0,20632.0,0,0,0,3.0,0,0,0,0,3.0,True,False
+remail@tamsun.tamu.edu,,51.0,18994.0,0,0,0,0,1.0,1.0,0,1.0,3.0,True,False
+merriman@arn.net,David K. Merriman,96.0,14939.0,0,0,0,3.0,0,0,0,0,3.0,True,False
+nobody@alumni.cco.caltech.edu,,49.0,14378.0,0,0,0,0,0,0,0,3.0,3.0,True,False
+alanh@infi.net,Alan Horowitz,205.0,13600.0,0,0,0,2.0,0,0,0,1.0,3.0,True,False
+lcottrell@popmail.ucsd.edu,Lance Cottrell,52.0,12438.0,0,0,0,3.0,0,0,0,0,3.0,True,False
+jad@dsddhc.com,John Deters,37.0,12200.0,0,0,0,3.0,0,0,0,0,3.0,True,False
+joelm@eskimo.com,Joel McNamara,62.0,9057.0,0,0,0,2.0,0,0,0,1.0,3.0,True,False
+anton@hydra.unm.edu,Stanton McCandlish,43.0,8328.0,0,0,0,0,0,0,0,3.0,3.0,True,False
+grendel@netaxs.com,Michael Handler,64.0,7953.0,0,0,0,1.0,1.0,0,0,1.0,3.0,True,False
+tytso@mit.edu,Theodore Ts'o,9.0,7770.0,0,0,0,0,3.0,0,0,0,3.0,True,False
+bill@kean.ucs.mun.ca,Bill Garland,11.0,7587.0,0,0,0,1.0,2.0,0,0,0,3.0,True,False
+marc@gza.com,Marc Horowitz,42.0,7122.0,0,0,0,0,0,0,0,3.0,3.0,True,False
+b44729@achilles.ctd.anl.gov,Samuel Pigg,18.0,7087.0,0,0,0,0,3.0,0,0,0,3.0,True,False
+steve@miranova.com,Steven L Baur,38.0,6796.0,0,0,0,2.0,1.0,0,0,0,3.0,True,False
+71431.2564@compuserve.com,Bradley W. Dolan,12.0,6526.0,0,0,0,0,0,0,0,3.0,3.0,True,False
+remailer@merde.dis.org,remailer bogus account,16.0,5347.0,0,0,0,0,1.0,0,0,2.0,3.0,True,False
+agrapa@banamex.com,ARTURO GRAPA YSUNZA,13.0,3779.0,0,0,0,0,0,0,0,3.0,3.0,True,False
+chrome@jhunix.hcf.jhu.edu,Alexander Reynolds,20.0,3483.0,0,0,0,0,0,0,0,3.0,3.0,True,False
+zane@genesis.mcs.com,Sameer,26.0,3357.0,0,0,0,0,0,0,0,3.0,3.0,True,False
+cman@caffeine.io.com,Douglas Barnes,17.0,3215.0,0,0,0,0,0,0,0,3.0,3.0,True,False
+dave@bureau42.ml.org,David E. Smith,30.0,3199.0,2.0,0,0,0,0,0,0,1.0,3.0,True,False
+fstuart@vetmed.auburn.edu,Frank Stuart,27.0,2783.0,0,0,0,3.0,0,0,0,0,3.0,True,False
+manager@gte.net,,1.0,2742.0,0,0,0,0,3.0,0,0,0,3.0,True,False
+rolf.michelsen@delab.sintef.no,Rolf Michelsen,21.0,2733.0,0,0,0,0,0,0,0,3.0,3.0,True,False
+stig@hackvan.com,Stig,6.0,2535.0,0,0,0,2.0,0,0,0,1.0,3.0,True,False
+hashcash@rottingscorpion.com,Malcolm Howell,4.0,2409.0,3.0,0,0,0,0,0,0,0,3.0,False,True
+swc@uc1.ucsu.edu,Stuart W. Card,18.0,2123.0,0,0,0,0,0,0,0,3.0,3.0,True,False
+gimonca@skypoint.com,Charles Gimon,22.0,2120.0,0,0,0,1.0,0,0,0,2.0,3.0,True,False
+eric_weaver@avtc.sel.sony.com,Eric Weaver,15.0,1934.0,0,0,0,0,3.0,0,0,0,3.0,True,False
+sameer@netcom.com,Sameer Parekh,13.0,1798.0,0,0,0,0,0,0,0,3.0,3.0,True,False
+usura@vox.xs4all.nl,Alex de Joode,6.0,1332.0,0,0,0,2.0,0,0,0,1.0,3.0,True,False
+jthomas@mango.mitre.org,Joe Thomas,6.0,1161.0,0,0,0,0,3.0,0,0,0,3.0,True,False
+sadler_c@hosp.stanford.edu,Connie Sadler,11.0,1090.0,0,0,0,3.0,0,0,0,0,3.0,True,False
+crypto@midex.com,Matt Miszewski,13.0,933.0,0,0,0,1.0,0,0,0,2.0,3.0,True,False
+rdump@river.com,Richard Johnson,3.0,870.0,3.0,0,0,0,0,0,0,0,3.0,True,True
+kafka@desert.xs4all.nl,Patrick '3l33t' Oonk,4.0,808.0,0,0,0,0,0,0,0,3.0,3.0,True,False
+megacz@cs.berkeley.edu,Adam Megacz,5.0,730.0,3.0,0,0,0,0,0,0,0,3.0,False,True
+jm@jmason.org,Justin Mason,10.0,653.0,3.0,0,0,0,0,0,0,0,3.0,False,True
+rod@wired.com,Roderick Simpson,5.0,636.0,0,0,0,3.0,0,0,0,0,3.0,True,False
+eristic@gryzmak.lodz.pdi.net,Marek Jedlinski,2.0,635.0,0,0,0,3.0,0,0,0,0,3.0,True,False
+chromi@chromatix.uklinux.net,Jonathan Morton,3.0,612.0,3.0,0,0,0,0,0,0,0,3.0,False,True
+wilcoxb@nagtje.cs.colorado.edu,Bryce,2.0,457.0,0,0,0,3.0,0,0,0,0,3.0,True,False
+gregmi@galileo.mis.net,Greg Miller,6.0,389.0,0,0,0,3.0,0,0,0,0,3.0,True,False
+lyalc@mail.mpx.com.au,lyal collins,3.0,237.0,0,0,0,3.0,0,0,0,0,3.0,True,False
+sappenin@gmail.com,David Fuelling,1.0,165.0,3.0,0,0,0,0,0,0,0,3.0,False,True
+paul@emailideas.com,Paul Schmidt,2.0,157.0,3.0,0,0,0,0,0,0,0,3.0,False,True
+agin@tiac.net,Warren E. Agin,3.0,148.0,0,0,0,0,0,0,0,3.0,3.0,True,False
+tatjana@polaris.mindport.net,Tatjana vonBernhardi,1.0,102.0,0,0,0,3.0,0,0,0,0,3.0,True,False
+taviso@gentoo.org,Tavis Ormandy,1.0,94.0,3.0,0,0,0,0,0,0,0,3.0,False,True
+declan@well.com,Declan McCullagh,784.0,304556.0,0,0,0,1.0,1.0,0,0,0,2.0,True,False
+tm@dev.null,TruthMonger,259.0,107529.0,0,0,0,0,1.0,0,0,1.0,2.0,True,False
+mpj@netcom.com,Michael Paul Johnson,31.0,58705.0,0,0,0,0,2.0,0,0,0,2.0,True,False
+declan+@cmu.edu,Declan B. McCullagh,193.0,51145.0,0,0,0,1.0,0,0,0,1.0,2.0,True,False
+blancw@microsoft.com,Blanc Weber,248.0,44909.0,0,0,0,0,1.0,0,0,1.0,2.0,True,False
+74076.1041@compuserve.com,Hal,98.0,39878.0,0,0,0,0,0,0,0,2.0,2.0,True,False
+mnemonic@eff.org,Mike Godwin,192.0,38141.0,0,0,0,1.0,1.0,0,0,0,2.0,True,False
+die@pig.die.com,Dave Emery,85.0,37600.0,0,0,0,0,2.0,0,0,0,2.0,True,False
+vin@shore.net,Vin McLellan,71.0,36919.0,0,0,0,1.0,1.0,0,0,0,2.0,True,False
+frogfarm@yakko.cs.wmich.edu,Damaged Justice,98.0,34609.0,0,0,0,1.0,0,0,0,1.0,2.0,True,False
+jonwienk@ix.netcom.com,Jonathan Wienke,106.0,34286.0,0,0,0,2.0,0,0,0,0,2.0,True,False
+fc@all.net,Dr. Frederick B. Cohen,140.0,33082.0,0,0,0,1.0,1.0,0,0,0,2.0,True,False
+pfarrell@netcom.com,Pat Farrell,122.0,32346.0,0,0,0,1.0,0,0,0,1.0,2.0,True,False
+rsalz@osf.org,Rich Salz,196.0,29686.0,0,0,0,1.0,1.0,0,0,0,2.0,True,False
+lmccarth@ducie.cs.umass.edu,L. McCarthy,117.0,27858.0,0,0,0,1.0,1.0,0,0,0,2.0,True,False
+liberty@gate.net,Jim Ray,105.0,26254.0,0,0,0,2.0,0,0,0,0,2.0,True,False
+nobody@soda.berkeley.edu,,93.0,25286.0,0,0,0,0,0,0,0,2.0,2.0,True,False
+declan@eff.org,Declan McCullagh,121.0,22818.0,0,0,0,1.0,0,0,0,1.0,2.0,True,False
+nobody@c2.org,Anonymous User,64.0,21399.0,0,0,0,0,0,0,0,2.0,2.0,True,False
+minow@apple.com,Martin Minow,113.0,19059.0,0,0,0,0,0,0,0,2.0,2.0,True,False
+petro@playboy.com,Petro,116.0,18151.0,0,0,0,0,0,0,0,2.0,2.0,True,False
+nobody@cypherpunks.ca,John Anonymous MacDonald,104.0,16623.0,0,0,0,0,2.0,0,0,0,2.0,True,False
+lmccarth@cs.umass.edu,,95.0,15441.0,0,0,0,1.0,1.0,0,0,0,2.0,True,False
+sameer@soda.berkeley.edu,Sameer,68.0,13046.0,0,0,0,0,0,0,0,2.0,2.0,True,False
+amehta@giasdl01.vsnl.net.in,Arun Mehta,57.0,12709.0,0,0,0,1.0,0,0,0,1.0,2.0,True,False
+werewolf@io.org,Mark Terka,55.0,11333.0,0,0,0,1.0,0,0,0,1.0,2.0,True,False
+unicorn@polaris.mindport.net,Black Unicorn,57.0,10956.0,0,0,0,1.0,0,0,0,1.0,2.0,True,False
+vincent.cate@furmint.nectar.cs.cmu.edu,,25.0,10811.0,0,0,0,0,1.0,0,0,1.0,2.0,True,False
+tzeruch@ceddec.com,,37.0,9957.0,0,0,0,2.0,0,0,0,0,2.0,True,False
+ebrandt@jarthur.claremont.edu,Eli Brandt,88.0,9807.0,0,0,0,0,0,0,0,2.0,2.0,True,False
+pmetzger@shearson.com,Perry E. Metzger,81.0,9656.0,0,0,0,0,2.0,0,0,0,2.0,True,False
+kelsey@plnet.net,John Kelsey,23.0,9632.0,0,0,0,2.0,0,0,0,0,2.0,True,False
+loki@infonex.com,Lance Cottrell,63.0,9280.0,0,0,0,1.0,0,0,0,1.0,2.0,True,False
+kentborg@world.std.com,Kent Borg,52.0,9164.0,0,0,0,0,0,1.0,0,1.0,2.0,True,False
+alan.pugh@internetmci.com,amp,20.0,8882.0,0,0,0,1.0,1.0,0,0,0,2.0,True,False
+reagle@mit.edu,Joseph M. Reagle Jr.,45.0,8789.0,0,0,0,2.0,0,0,0,0,2.0,True,False
+gnu@cygnus.com,,23.0,8259.0,0,0,0,0,0,0,0,2.0,2.0,True,False
+janzen@idacom.hp.com,Martin Janzen,34.0,7540.0,0,0,0,1.0,0,1.0,0,0,2.0,True,False
+jazz@hal.com,Jason Zions,36.0,7494.0,0,0,0,0,2.0,0,0,0,2.0,True,False
+zooko@xs4all.nl,Zooko Journeyman,38.0,7385.0,0,0,0,2.0,0,0,0,0,2.0,True,False
+sunder@escape.com,Ray Arachelian,28.0,6926.0,0,0,0,1.0,1.0,0,0,0,2.0,True,False
+e.j.koops@kub.nl,Bert-Jaap Koops,29.0,6920.0,0,0,0,0,2.0,0,0,0,2.0,True,False
+asgaard@cor.sos.sll.se,Asgaard,47.0,6815.0,0,0,0,0,0,0,0,2.0,2.0,True,False
+sdw@lig.net,Stephen D. Williams,71.0,6719.0,0,0,0,1.0,1.0,0,0,0,2.0,True,False
+kinney@bogart.colorado.edu,W. Kinney,42.0,6346.0,0,0,0,1.0,0,0,0,1.0,2.0,True,False
+cjl@welchlink.welch.jhu.edu,cjl,35.0,6339.0,0,0,0,0,0,0,0,2.0,2.0,True,False
+dl@hplyot.obspm.fr,Laurent Demailly,56.0,5777.0,0,0,0,1.0,0,0,0,1.0,2.0,True,False
+matsb@sos.sll.se,Mats Bergstrom,33.0,5542.0,0,0,0,0,1.0,0,0,1.0,2.0,True,False
+dsmith@midwest.net,David E. Smith,36.0,5410.0,0,0,0,0,0,0,0,2.0,2.0,True,False
+hal@uunet.uu.net,ghsvax! Hal Finney,15.0,5338.0,0,0,0,1.0,0,0,0,1.0,2.0,True,False
+fletch@ain.bls.com,Mike Fletcher,35.0,5216.0,0,0,0,2.0,0,0,0,0,2.0,True,False
+kelli@zeus.towson.edu,K. M. Ellis,18.0,5149.0,0,0,0,2.0,0,0,0,0,2.0,True,False
+tien@well.com,Lee Tien,28.0,4640.0,0,0,0,2.0,0,0,0,0,2.0,True,False
+eallensmith@mbcl.rutgers.edu,E. ALLEN SMITH,26.0,4515.0,0,0,0,2.0,0,0,0,0,2.0,True,False
+farber@central.cis.upenn.edu,Dave Farber,16.0,4390.0,0,0,0,0,0,0,0,2.0,2.0,True,False
+rotenberg@epic.org,Marc Rotenberg,16.0,3719.0,0,0,0,1.0,0,0,0,1.0,2.0,True,False
+raph@netcom.com,Raph Levien,12.0,3677.0,0,0,0,0,0,0,0,2.0,2.0,True,False
+pstemari@erinet.com,Paul J. Ste. Marie,36.0,3583.0,0,0,0,0,2.0,0,0,0,2.0,True,False
+sasha1@netcom.com,Alexander 'Sasha' Chislenko,12.0,3509.0,0,0,0,1.0,0,0,0,1.0,2.0,True,False
+tjunker@mail.phoenix.net,Thomas Junker,5.0,3391.0,0,0,0,0,2.0,0,0,0,2.0,True,False
+jleonard@divcom.umop-ap.com,Jon Leonard,18.0,3380.0,0,0,0,1.0,1.0,0,0,0,2.0,True,False
+winsock@rigel.cyberpass.net,WinSock Remailer,35.0,3103.0,0,0,0,2.0,0,0,0,0,2.0,True,False
+otoole@lcs.mit.edu,James O'Toole,3.0,2861.0,0,0,0,1.0,0,0,0,1.0,2.0,True,False
+gandalf@waverly.net,Ric V. Carvalho,3.0,2845.0,0,0,0,1.0,0,0,0,1.0,2.0,True,False
+nobody@flame.alias.net,Anonymous,18.0,2720.0,0,0,0,1.0,0,0,0,1.0,2.0,True,False
+null@myemail.net,,9.0,2595.0,2.0,0,0,0,0,0,0,0,2.0,True,False
+pmonta@qualcomm.com,Peter Monta,25.0,2498.0,0,0,0,2.0,0,0,0,0,2.0,True,False
+fnorky@geocities.com,Douglas L. Peterson,29.0,2103.0,0,0,0,2.0,0,0,0,0,2.0,True,False
+msattler@netcom.com,Michael Sattler,18.0,2004.0,0,0,0,0,0,0,0,2.0,2.0,True,False
+russell@eternity.demon.co.uk,Russell Earl Whitaker,4.0,1966.0,0,0,0,0,0,0,0,2.0,2.0,True,False
+dave_banisar.office@epic.org,,1.0,1957.0,0,0,0,0,0,0,0,2.0,2.0,True,False
+markm@omni.voicenet.com,Mark M.,12.0,1897.0,0,0,0,2.0,0,0,0,0,2.0,True,False
+jeff@blackmagic.com,Jeff,2.0,1890.0,0,0,0,2.0,0,0,0,0,2.0,True,False
+root@rmsdell.ftl.fl.us,Yanek Martinson,11.0,1828.0,0,0,0,0,2.0,0,0,0,2.0,True,False
+sbryan@maroon.tc.umn.edu,Steve Bryan Steve Bryan,12.0,1758.0,0,0,0,0,0,0,0,2.0,2.0,True,False
+"""peter trei"" <trei>",Peter Trei trei,14.0,1743.0,0,0,0,2.0,0,0,0,0,2.0,True,False
+1@eternity.demon.co.uk,Russell Earl Whitaker,3.0,1682.0,0,0,0,0,0,0,0,2.0,2.0,True,False
+daw@quito.cs.berkeley.edu,David A Wagner,9.0,1594.0,0,0,0,2.0,0,0,0,0,2.0,True,False
+bigdaddy@ccnet.com,,5.0,1560.0,0,0,0,2.0,0,0,0,0,2.0,True,False
+droelke@spirit.aud.alcatel.com,Daniel R. Oelke,10.0,1441.0,0,0,0,0,2.0,0,0,0,2.0,True,False
+pablo@microsoft.com,Pablo Calamera,1.0,1431.0,0,0,0,0,0,0,0,2.0,2.0,True,False
+aie-rd@pobox.oleane.com,Thomas Hennes,2.0,1309.0,0,0,0,2.0,0,0,0,0,2.0,True,False
+cts@deltanet.com,Kevin Stephenson,6.0,1257.0,0,0,0,0,0,0,0,2.0,2.0,True,False
+matthew@itconsult.co.uk,Matthew Richardson,7.0,1155.0,0,0,0,0,2.0,0,0,0,2.0,True,False
+usura@xs4all.nl,Alex de Joode,8.0,998.0,0,0,0,1.0,0,0,0,1.0,2.0,True,False
+ghio@temp0119.myriad.ml.org,Matthew Ghio,3.0,968.0,0,0,0,1.0,0,0,0,1.0,2.0,True,False
+iansmith@weasel.cc.gatech.edu,Ian Smith,1.0,948.0,0,0,0,0,0,0,0,2.0,2.0,True,False
+rah@tiac.net,"Robert Hettinga, Shipwright Development Corp.",4.0,938.0,0,0,0,0,0,1.0,0,1.0,2.0,True,False
+tim@dierks.org,Tim Dierks,6.0,872.0,0,0,0,1.0,0,0,0,1.0,2.0,True,False
+daveb-lists@mail.hyperion.co.uk,Dave Birch,3.0,842.0,0,0,0,0,0,0,0,2.0,2.0,True,False
+analyst@onramp.net,Benjamin McLemore,7.0,803.0,0,0,0,2.0,0,0,0,0,2.0,True,False
+harda@gnuisance.net,Dave Harding,3.0,786.0,2.0,0,0,0,0,0,0,0,2.0,False,True
+gebis@ecn.purdue.edu,Michael J Gebis,5.0,779.0,0,0,0,0,0,0,0,2.0,2.0,True,False
+ljo@ausys.se,Johansson Lars,6.0,633.0,0,0,0,1.0,0,0,0,1.0,2.0,True,False
+jiri@baum.com.au,Jiri Baum,1.0,627.0,0,0,0,0,2.0,0,0,0,2.0,True,False
+kdaguio.abasp1.abaof40@aba.com,Kawika Daguio,1.0,595.0,0,0,0,0,0,0,0,2.0,2.0,True,False
+jthomas@pawpaw.mitre.org,Joe Thomas,5.0,475.0,0,0,0,0,0,0,0,2.0,2.0,True,False
+74774.3663@compuserve.com,Jon Matonis,1.0,438.0,0,0,0,0,0,0,0,2.0,2.0,True,False
+scottb@aca.ca,,5.0,434.0,0,0,0,2.0,0,0,0,0,2.0,True,False
+em@who.net,Enzo Michelangeli,4.0,322.0,0,0,0,0,0,0,0,2.0,2.0,True,False
+atom@smasher.org,Atom Smasher,3.0,314.0,2.0,0,0,0,0,0,0,0,2.0,False,True
+linus@nordberg.se,Linus Nordberg,3.0,271.0,2.0,0,0,0,0,0,0,0,2.0,False,True
+r3506010@cml11.csie.ntu.edu.tw,Chein-hsinLiu,2.0,243.0,0,0,0,2.0,0,0,0,0,2.0,True,False
+nobody@mockingbird.alias.net,Anonymous,5.0,240.0,0,0,0,2.0,0,0,0,0,2.0,True,False
+jam@wirerimmed.com,James Moore,1.0,221.0,2.0,0,0,0,0,0,0,0,2.0,False,True
+adam@hashcash.org,Adam Back,1.0,219.0,2.0,0,0,0,0,0,0,0,2.0,False,True
+daw@bamako.cs.berkeley.edu,David A Wagner,1.0,152.0,0,0,0,1.0,0,0,0,1.0,2.0,True,False
+weaver@avtc.sel.sony.com,Eric Weaver,2.0,91.0,0,0,0,2.0,0,0,0,0,2.0,True,False
+phrosty@gmail.com,Cory Nelson,2.0,73.0,2.0,0,0,0,0,0,0,0,2.0,False,True
+rtfm@ctrl-alt-del.com,RTFM,1.0,68.0,0,0,0,2.0,0,0,0,0,2.0,True,False
+pays@faugeres.inria.fr,,1.0,66.0,0,0,0,2.0,0,0,0,0,2.0,True,False
+mpd@ix.netcom.com,Mike Duvos,1.0,57.0,0,0,0,0,0,0,0,2.0,2.0,True,False
+raph@cs.berkeley.edu,Raph Levien,218.0,145372.0,0,0,0,0,0,0,0,1.0,1.0,True,False
+attila@primenet.com,attila,317.0,120166.0,0,0,0,1.0,0,0,0,0,1.0,True,False
+dthorn@gte.net,Dale Thorn,736.0,94285.0,0,0,0,1.0,0,0,0,0,1.0,True,False
+sandfort@crl.com,Sandy Sandfort,532.0,71355.0,0,0,0,0,0,0,0,1.0,1.0,True,False
+banisar@washofc.cpsr.org,Dave Banisar,55.0,46293.0,0,0,0,0,0,0,0,1.0,1.0,True,False
+mab@research.att.com,Matt Blaze,76.0,44122.0,0,0,0,0,0,0,0,1.0,1.0,True,False
+hayden@krypton.mankato.msus.edu,Robert A. Hayden,172.0,39527.0,0,0,0,0,0,0,0,1.0,1.0,True,False
+harka@nycmetro.com,,115.0,38999.0,0,0,0,0,0,0,0,1.0,1.0,True,False
+trei@process.com,Peter Trei,194.0,38912.0,0,0,0,0,1.0,0,0,0,1.0,True,False
+rarachel@prism.poly.edu,Arsen Ray Arachelian,137.0,33164.0,0,0,0,0,0,0,0,1.0,1.0,True,False
+pcw@access.digex.net,Peter Wayner,161.0,28699.0,0,0,0,0,0,0,0,1.0,1.0,True,False
+guy@panix.com,Information Security,101.0,28441.0,0,0,0,0,1.0,0,0,0,1.0,True,False
+jdwilson@gold.chem.hawaii.edu,NetSurfer,123.0,22354.0,0,0,0,0,1.0,0,0,0,1.0,True,False
+0x7cf5048d@nowhere,0x7CF5048D@nowhere,10.0,21729.0,0,0,0,0,1.0,0,0,0,1.0,True,False
+merriman@metronet.com,David K. Merriman,109.0,20755.0,0,0,0,0,0,0,0,1.0,1.0,True,False
+fnerd@smds.com,FutureNerd Steve Witham,115.0,20489.0,0,0,0,0,0,0,0,1.0,1.0,True,False
+rjc@clark.net,Ray Cromwell,106.0,20401.0,0,0,0,0,1.0,0,0,0,1.0,True,False
+hkhenson@cup.portal.com,,43.0,20013.0,0,0,0,0,1.0,0,0,0,1.0,True,False
+bdolan@use.usit.net,Brad Dolan,80.0,19954.0,0,0,0,0,0,0,0,1.0,1.0,True,False
+tallpaul@pipeline.com,tallpaul,83.0,18725.0,0,0,0,1.0,0,0,0,0,1.0,True,False
+mccoy@ccwf.cc.utexas.edu,Jim McCoy,84.0,18562.0,0,0,0,0,0,0,0,1.0,1.0,True,False
+tcmay@sensemedia.net,Timothy C. May,59.0,17843.0,0,0,0,0,1.0,0,0,0,1.0,True,False
+nelson@crynwr.com,Russell Nelson,117.0,17301.0,0,0,0,0,0,0,0,1.0,1.0,True,False
+stevenw@best.com,Steven Weller,50.0,16747.0,0,0,0,0,1.0,0,0,0,1.0,True,False
+honig@otc.net,David Honig,98.0,16556.0,0,0,0,0,1.0,0,0,0,1.0,True,False
+blancw@accessone.com,blanc,72.0,15392.0,0,0,0,1.0,0,0,0,0,1.0,True,False
+72114.1712@compuserve.com,Sandy,66.0,14902.0,0,0,0,0,0,0,0,1.0,1.0,True,False
+padgett@hobbes.orl.mmc.com,A. Padgett Peterson P.E. Information Security,68.0,13799.0,0,0,0,0,0,0,0,1.0,1.0,True,False
+amp@pobox.com,,57.0,13300.0,0,0,0,1.0,0,0,0,0,1.0,True,False
+eagle@deeptht.armory.com,Jeff Davis,57.0,12918.0,0,0,0,0,0,0,0,1.0,1.0,True,False
+shipley@merde.dis.org,Peter shipley,50.0,12681.0,0,0,0,0,1.0,0,0,0,1.0,True,False
+honey@citi.umich.edu,peter honeyman,105.0,12274.0,0,0,0,0,0,0,0,1.0,1.0,True,False
+camcc@abraxis.com,Alec,96.0,12234.0,0,0,0,1.0,0,0,0,0,1.0,True,False
+mix@anon.lcs.mit.edu,lcs Mixmaster Remailer,64.0,12070.0,0,0,0,1.0,0,0,0,0,1.0,True,False
+remailer@bureau42.ml.org,bureau42 Anonymous Remailer,54.0,11640.0,0,0,0,0,1.0,0,0,0,1.0,True,False
+nate@vis.colostate.edu,CVL staff member Nate Sammons,81.0,11364.0,0,0,0,0,0,0,0,1.0,1.0,True,False
+mjmiski@execpc.com,Matthew J. Miszewski,42.0,11217.0,0,0,0,1.0,0,0,0,0,1.0,True,False
+patrick@verity.com,Patrick Horgan,70.0,11069.0,0,0,0,0,1.0,0,0,0,1.0,True,False
+jon@pgp.com,Jon Callas,17.0,10350.0,0,0,0,1.0,0,0,0,0,1.0,True,False
+cme@ellisun.sw.stratus.com,Carl Ellison,82.0,10202.0,0,0,0,0,0,1.0,0,0,1.0,True,False
+jpp@markv.com,,53.0,9373.0,0,0,0,0,0,0,0,1.0,1.0,True,False
+jkwilli2@unity.ncsu.edu,Ken Williams,39.0,9331.0,0,0,0,1.0,0,0,0,0,1.0,True,False
+peter.allan@aeat.co.uk,Peter M Allan,29.0,8696.0,0,0,0,1.0,0,0,0,0,1.0,True,False
+consensus@netcom.com,Christopher Allen,19.0,8675.0,0,0,0,0,0,1.0,0,0,1.0,True,False
+sommerfeld@orchard.medford.ma.us,Bill Sommerfeld,69.0,8668.0,0,0,0,0,1.0,0,0,0,1.0,True,False
+mjmiski@macc.wisc.edu,Matthew J Miszewski,44.0,8549.0,0,0,0,0,0,0,0,1.0,1.0,True,False
+i6t4@jupiter.sun.csd.unb.ca,Nickey MacDonald,36.0,8462.0,0,0,0,0,0,1.0,0,0,1.0,True,False
+cpsr@access.digex.net,Dave Banisar,9.0,8449.0,0,0,0,0,1.0,0,0,0,1.0,True,False
+pdn@dwroll.dw.att.com,Philippe Nave,38.0,8274.0,0,0,0,0,0,0,0,1.0,1.0,True,False
+jeffb@sware.com,Jeff Barber,49.0,8220.0,0,0,0,0,1.0,0,0,0,1.0,True,False
+rrothenb@libws4.ic.sunysb.edu,Robert Rothenberg,8.0,7915.0,0,0,0,0,1.0,0,0,0,1.0,True,False
+eb@comsec.com,Eric Blossom,52.0,7428.0,0,0,0,0,1.0,0,0,0,1.0,True,False
+jims@central.keywest.mpgn.com,Jim Sewell,47.0,7354.0,0,0,0,0,0,0,0,1.0,1.0,True,False
+vinnie@webstuff.apple.com,Vinnie Moscaritolo,28.0,7344.0,0,0,0,1.0,0,0,0,0,1.0,True,False
+bart@netcom.com,Harry Bartholomew,95.0,7216.0,0,0,0,0,0,1.0,0,0,1.0,True,False
+ecarp@netcom.com,Ed Carp,67.0,7166.0,0,0,0,0,0,0,0,1.0,1.0,True,False
+ogren@cris.com,David F. Ogren,22.0,7065.0,0,0,0,1.0,0,0,0,0,1.0,True,False
+marc.ringuette@gs80.sp.cs.cmu.edu,,35.0,6829.0,0,0,0,0,1.0,0,0,0,1.0,True,False
+gtoal@gtoal.com,,10.0,6824.0,0,0,0,1.0,0,0,0,0,1.0,True,False
+rcgraves@ix.netcom.com,Rich Graves,47.0,6791.0,0,0,0,0,1.0,0,0,0,1.0,True,False
+jcaldwel@iquest.net,James Caldwell,25.0,6727.0,0,0,0,1.0,0,0,0,0,1.0,True,False
+wfgodot@iquest.com,Michael Pierson,11.0,6536.0,0,0,0,0,0,0,0,1.0,1.0,True,False
+jim@rand.org,Jim Gillogly,39.0,6492.0,0,0,0,0,1.0,0,0,0,1.0,True,False
+janke@unixg.ubc.ca,,27.0,6273.0,0,0,0,1.0,0,0,0,0,1.0,True,False
+honig@alum.mit.edu,David Honig,17.0,5582.0,0,0,0,0,1.0,0,0,0,1.0,True,False
+hua@xenon.chromatic.com,Ernest Hua,26.0,5446.0,0,0,0,0,1.0,0,0,0,1.0,True,False
+uni@acs.bu.edu,Shaen Bernhardt,18.0,5429.0,0,0,0,0,0,0,0,1.0,1.0,True,False
+aleph1@dfw.net,Aleph One,46.0,5341.0,0,0,0,1.0,0,0,0,0,1.0,True,False
+ianf@sydney.sgi.com,Ian Farquhar,37.0,5253.0,0,0,0,0,1.0,0,0,0,1.0,True,False
+jonwienke@aol.com,,49.0,5217.0,0,0,0,1.0,0,0,0,0,1.0,True,False
+trebor@foretune.co.jp,Robert J. Woodhead,35.0,5183.0,0,0,0,0,1.0,0,0,0,1.0,True,False
+fen@genmagic.com,Fen Labalme,13.0,5088.0,0,0,0,0,1.0,0,0,0,1.0,True,False
+eb@sr.hp.com,Eric Blossom,10.0,5048.0,0,0,0,0,1.0,0,0,0,1.0,True,False
+tcmay@localhost.netcom.com,Timothy C. May,5.0,4810.0,0,0,0,0,1.0,0,0,0,1.0,True,False
+mimir@illuminati.io.com,Al Billings,16.0,4707.0,0,0,0,0,0,1.0,0,0,1.0,True,False
+nzook@math.utexas.edu,,22.0,4697.0,0,0,0,0,0,0,0,1.0,1.0,True,False
+jcorgan@aeinet.com,Johnathan Corgan,24.0,4596.0,0,0,0,1.0,0,0,0,0,1.0,True,False
+tedwards@glue.umd.edu,Thomas Grant Edwards,36.0,4566.0,0,0,0,1.0,0,0,0,0,1.0,True,False
+mrm@netcom.com,Marianne Mueller,25.0,4549.0,0,0,0,1.0,0,0,0,0,1.0,True,False
+hoz@univel.telescan.com,rick hoselton,28.0,4507.0,0,0,0,0,1.0,0,0,0,1.0,True,False
+remailer@2005.bart.nl,Senator Exon,8.0,4482.0,0,0,0,1.0,0,0,0,0,1.0,True,False
+3umoelle@informatik.uni-hamburg.de,Ulf =?ISO-8859-1?Q?M=F6ller?=,31.0,4456.0,0,0,0,1.0,0,0,0,0,1.0,True,False
+iang@systemics.com,Ian Grigg,12.0,4432.0,0,0,0,1.0,0,0,0,0,1.0,True,False
+eric@parallax.com,Eric Messick,10.0,4417.0,0,0,0,0,0,0,0,1.0,1.0,True,False
+corbet@stout.atd.ucar.edu,Jonathan Corbet,19.0,4386.0,0,0,0,0,0,0,0,1.0,1.0,True,False
+abacard@well.sf.ca.us,Andre Bacard,2.0,4356.0,0,0,0,0,0,0,0,1.0,1.0,True,False
+honig@sprynet.com,David Honig,37.0,4338.0,0,0,0,1.0,0,0,0,0,1.0,True,False
+perry@panix.com,Perry E. Metzger,39.0,4107.0,0,0,0,0,0,0,0,1.0,1.0,True,False
+ianf@simple.sydney.sgi.com,Ian Farquhar,18.0,4047.0,0,0,0,0,1.0,0,0,0,1.0,True,False
+m.gream@uts.edu.au,Matthew Gream,13.0,4026.0,0,0,0,1.0,0,0,0,0,1.0,True,False
+to1sittler@apsicc.aps.edu,Kragen Sittler,24.0,4017.0,0,0,0,0,1.0,0,0,0,1.0,True,False
+awakentome@aol.com,,48.0,3961.0,0,0,0,0,1.0,0,0,0,1.0,True,False
+tedwards@src.umd.edu,Thomas Grant Edwards,44.0,3827.0,0,0,0,0,0,0,0,1.0,1.0,True,False
+s5cromw@watson.ibm.com,Ray Cromwell,3.0,3813.0,0,0,0,0,1.0,0,0,0,1.0,True,False
+nobody@zifi.genetics.utah.edu,Anonymous,64.0,3740.0,0,0,0,0,0,0,0,1.0,1.0,True,False
+kkirksey@world.std.com,Ken B Kirksey,19.0,3652.0,0,0,0,1.0,0,0,0,0,1.0,True,False
+eichin@paycheck.cygnus.com,Mark W. Eichin,17.0,3617.0,0,0,0,1.0,0,0,0,0,1.0,True,False
+rchilder@us.oracle.com,Richard Childers,18.0,3533.0,0,0,0,0,0,0,0,1.0,1.0,True,False
+marc@athena.mit.edu,Marc Horowitz,22.0,3468.0,0,0,0,0,0,0,0,1.0,1.0,True,False
+shipley@tfs.com,Peter Shipley,38.0,3404.0,0,0,0,0,1.0,0,0,0,1.0,True,False
+mullen.patrick@mail.ndhm.gtegsc.com,Mullen Patrick,30.0,3369.0,0,0,0,1.0,0,0,0,0,1.0,True,False
+ponder@wane-leon-mail.scri.fsu.edu,P.J. Ponder,22.0,3160.0,0,0,0,1.0,0,0,0,0,1.0,True,False
+das@razor.engr.sgi.com,Anil Das,21.0,3027.0,1.0,0,0,0,0,0,0,0,1.0,True,False
+tc@phantom.com,Dave Banisar,11.0,3021.0,0,0,0,0,0,0,0,1.0,1.0,True,False
+edge@got.net,Jay Campbell,20.0,3013.0,0,0,0,1.0,0,0,0,0,1.0,True,False
+dcl@panix.com,David C. Lambert,7.0,2905.0,0,0,0,1.0,0,0,0,0,1.0,True,False
+chaos@aql.gatech.edu,Paul Goggin,22.0,2842.0,0,0,0,0,0,1.0,0,0,1.0,True,False
+a-kurtb@microsoft.com,Kurt Buff Volt Comp,12.0,2704.0,0,0,0,1.0,0,0,0,0,1.0,True,False
+hedges@sirius.infonex.com,Mark Hedges,11.0,2693.0,0,0,0,1.0,0,0,0,0,1.0,True,False
+ryan@systemics.ai,Ryan Lackey,6.0,2610.0,0,0,0,0,0,0,0,1.0,1.0,True,False
+damien.doligez@inria.fr,Damien Doligez,13.0,2442.0,0,0,0,0,1.0,0,0,0,1.0,True,False
+robl@on-ramp.ior.com,Rob Lowry,20.0,2182.0,0,0,0,1.0,0,0,0,0,1.0,True,False
+daleh@ix.netcom.com,Dale Harrison AEGIS,15.0,2092.0,0,0,0,1.0,0,0,0,0,1.0,True,False
+christophera@consensus.com,Christopher Allen,7.0,2012.0,0,0,0,0,0,0,0,1.0,1.0,True,False
+tomw@orac.engr.sgi.com,Tom Weinstein,26.0,1990.0,0,0,0,1.0,0,0,0,0,1.0,True,False
+hnash@mason1.gmu.edu,,6.0,1989.0,0,0,0,0,1.0,0,0,0,1.0,True,False
+jpb@gate.net,Joseph Block,18.0,1914.0,0,0,0,1.0,0,0,0,0,1.0,True,False
+rcromw1@gl.umbc.edu,Ray Cromwell,6.0,1887.0,0,0,0,0,0,0,0,1.0,1.0,True,False
+mctaylor@privacy.nb.ca,M Taylor,4.0,1876.0,0,0,0,0,1.0,0,0,0,1.0,True,False
+joabj@delphi.com,SECRET AGENT 66,2.0,1714.0,0,0,0,0,0,0,0,1.0,1.0,True,False
+winkjr@teleport.com,Wink Junior,7.0,1696.0,0,0,0,1.0,0,0,0,0,1.0,True,False
+sasha@cs.umb.edu,Alexander Chislenko,8.0,1601.0,0,0,0,0,0,0,0,1.0,1.0,True,False
+mattt@microsoft.com,Matt Thomlinson,14.0,1569.0,0,0,0,0,0,0,0,1.0,1.0,True,False
+mjr@tis.com,,6.0,1472.0,0,0,0,0,1.0,0,0,0,1.0,True,False
+allan@elvis.tamu.edu,Allan Bailey,17.0,1436.0,0,0,0,0,0,0,0,1.0,1.0,True,False
+pjm@gasco.com,Patrick J. May,11.0,1433.0,0,0,0,1.0,0,0,0,0,1.0,True,False
+owner-lambda-en@freenix.fr,,1.0,1416.0,0,0,0,0,1.0,0,0,0,1.0,True,False
+schryver@radiks.net,Scott Schryvers,17.0,1393.0,0,0,0,1.0,0,0,0,0,1.0,True,False
+brad@his.com,Brad Knowles,2.0,1365.0,0,0,0,0,1.0,0,0,0,1.0,True,False
+stef@nma.com,Einar Stefferud,2.0,1305.0,0,0,0,1.0,0,0,0,0,1.0,True,False
+ccat@netcom.com,Chris Beaumont,9.0,1279.0,0,0,0,0,1.0,0,0,0,1.0,True,False
+nso@delphi.com,Network Security Observations,3.0,1227.0,0,0,0,0,1.0,0,0,0,1.0,True,False
+pdn@msmail.dr.att.com,Philippe Nave,8.0,1205.0,0,0,0,1.0,0,0,0,0,1.0,True,False
+ben@algroup.co.uk,Ben Laurie,22.0,1202.0,1.0,0,0,0,0,0,0,0,1.0,True,True
+steven@echonyc.com,Steven Levy,15.0,1184.0,0,0,0,0,0,0,0,1.0,1.0,True,False
+0003701548@mcimail.com,Alan Pugh,4.0,1121.0,0,0,0,0,1.0,0,0,0,1.0,True,False
+littlitt@mit.edu,Jonathan Litt,3.0,1088.0,0,0,0,0,1.0,0,0,0,1.0,True,False
+alanh@mailhost.infi.net,Alan Horowitz,19.0,1074.0,0,0,0,1.0,0,0,0,0,1.0,True,False
+dat@spock.ebt.com,David Taffs,3.0,925.0,0,0,0,0,0,0,0,1.0,1.0,True,False
+dewayne@netcom.com,Dewayne Hendricks,1.0,848.0,0,0,0,0,0,1.0,0,0,1.0,True,False
+johnl@iecc.com,John R Levine,3.0,848.0,0,0,0,1.0,0,0,0,0,1.0,True,False
+usura@sabotage.org,Alex de Joode,6.0,821.0,0,0,0,1.0,0,0,0,0,1.0,True,False
+lvhove@vnet3.vub.ac.be,Leo Van Hove,3.0,805.0,0,0,0,1.0,0,0,0,0,1.0,True,False
+julian@panix.com,Julian Dibbell,2.0,787.0,0,0,0,1.0,0,0,0,0,1.0,True,False
+gturk@concentric.net,,4.0,763.0,1.0,0,0,0,0,0,0,0,1.0,True,False
+vvallopp@eniac.seas.upenn.edu,Vinod Valloppillil,6.0,756.0,0,0,0,1.0,0,0,0,0,1.0,True,False
+mdbomber@nebula.acs.uci.edu,lear35! Matt Bartley,4.0,724.0,0,0,0,0,1.0,0,0,0,1.0,True,False
+jsled@skipjack.cs.berkeley.edu,Josh Sled,1.0,724.0,0,0,0,1.0,0,0,0,0,1.0,True,False
+maverick@interconnect.net,Sean Sutherland,2.0,706.0,0,0,0,1.0,0,0,0,0,1.0,True,False
+tboyle@rosehill.net,Todd Boyle,1.0,619.0,0,0,0,0,0,1.0,0,0,1.0,True,False
+jbyrd@tiac.net,Jim Byrd,1.0,617.0,0,0,0,0,1.0,0,0,0,1.0,True,False
+morpheus@entropy.linet.org,morpheus,4.0,615.0,0,0,0,0,1.0,0,0,0,1.0,True,False
+mario.holbe@tu-ilmenau.de,Mario 'BitKoenig' Holbe,1.0,602.0,1.0,0,0,0,0,0,0,0,1.0,False,True
+james@sparta.lcs.mit.edu,James W. O'Toole Jr.,1.0,569.0,0,0,0,0,1.0,0,0,0,1.0,True,False
+jwest@eskimo.com,John H West,4.0,567.0,0,0,0,0,1.0,0,0,0,1.0,True,False
+mark@altenberg.com,Mark Altenberg,2.0,528.0,0,0,0,0,0,1.0,0,0,1.0,True,False
+clewton@netcom.com,Charles Lewton,9.0,505.0,0,0,0,1.0,0,0,0,0,1.0,True,False
+sfuze@tiac.net,,8.0,487.0,0,0,0,1.0,0,0,0,0,1.0,True,False
+cryptech@mcs.net,Mike Rosing,2.0,485.0,0,0,0,1.0,0,0,0,0,1.0,True,False
+dinkelacker@cypherpunks.org,Sam Will - aka rjc - aka Tim - Hal,1.0,470.0,0,0,0,0,0,0,0,1.0,1.0,True,False
+norm@xanadu.com,Norm Hardy,5.0,438.0,0,0,0,0,1.0,0,0,0,1.0,True,False
+rubin@citi.umich.edu,Aviel David Rubin,9.0,436.0,0,0,0,0,1.0,0,0,0,1.0,True,False
+rperkins-remailer@nyx.cs.du.edu,,3.0,425.0,0,0,0,0,1.0,0,0,0,1.0,True,False
+crypto@shaq.midex.com,Crypto Defender,2.0,418.0,0,0,0,1.0,0,0,0,0,1.0,True,False
+pep@simpelthen.net,Martin Hans,2.0,413.0,1.0,0,0,0,0,0,0,0,1.0,False,True
+dave_taffs@rainbow.mentorg.com,Dave Taffs,4.0,403.0,0,0,0,0,0,0,0,1.0,1.0,True,False
+phv@bim.be,Philippe VIJGHEN,1.0,361.0,0,0,0,0,1.0,0,0,0,1.0,True,False
+schunter@informatik.uni-hildesheim.de,Matthias Schunter,2.0,358.0,0,0,0,1.0,0,0,0,0,1.0,True,False
+msoos@virusbuster.hu,=?ISO-8859-2?Q?M=E1t=E9_So=F3s?=,1.0,347.0,1.0,0,0,0,0,0,0,0,1.0,False,True
+djp@pobox.asc.upenn.edu,David J. Phillips,2.0,339.0,0,0,0,1.0,0,0,0,0,1.0,True,False
+matt@wdi.disney.com,Matthew Fuchs,1.0,317.0,0,0,0,0,0,1.0,0,0,1.0,True,False
+fb@cyberg.win.net,Francis Barrett,2.0,312.0,0,0,0,0,1.0,0,0,0,1.0,True,False
+cfpinfo@well.com,Bruce Koball,1.0,283.0,0,0,0,1.0,0,0,0,0,1.0,True,False
+dl@dev.null,Dead Lucky,2.0,276.0,0,0,0,1.0,0,0,0,0,1.0,True,False
+jmwillis@yooper.switch.rockwell.com,John Willis,2.0,269.0,0,0,0,1.0,0,0,0,0,1.0,True,False
+jacob.levy@eng.sun.com,Jacob Levy,5.0,260.0,0,0,0,1.0,0,0,0,0,1.0,True,False
+postmaster@balken.it,Systemadministrator,1.0,245.0,1.0,0,0,0,0,0,0,0,1.0,False,True
+howard@cs.ualberta.ca,Howard Cheng,1.0,241.0,0,0,0,1.0,0,0,0,0,1.0,True,False
+mji@pgp.com,Michael J. Iannamico,1.0,226.0,0,0,0,0,0,0,0,1.0,1.0,True,False
+jbotz@orixa.mtholyoke.edu,Jurgen Botz,3.0,221.0,0,0,0,0,0,0,0,1.0,1.0,True,False
+lutz@belenus.iks-jena.de,Lutz Donnerhacke,5.0,214.0,0,0,0,0,1.0,0,0,0,1.0,True,False
+ryan@pobox.com,Ryan Lackey,1.0,204.0,0,0,0,1.0,0,0,0,0,1.0,True,False
+geoffrey@crl.com,Geoffrey Faivre-Malloy,4.0,187.0,0,0,0,0,0,0,0,1.0,1.0,True,False
+ph93szh@brunel.ac.uk,S Zaid Hassan,2.0,177.0,0,0,0,1.0,0,0,0,0,1.0,True,False
+vicente@certisign.com.br,Vicente Silveira,3.0,171.0,0,0,0,0,1.0,0,0,0,1.0,True,False
+stuart@surety.com,Stuart Haber,1.0,167.0,0,0,0,0,1.0,0,0,0,1.0,True,False
+admin@panta-rhei.dyndns.org,panta-admin,2.0,164.0,1.0,0,0,0,0,0,0,0,1.0,False,True
+holger.reif@prakinf.tu-ilmenau.de,Holger Reif,3.0,160.0,0,0,0,1.0,0,0,0,0,1.0,True,False
+trask@goodnet.com,Christian Odhner,1.0,158.0,0,0,0,1.0,0,0,0,0,1.0,True,False
+an104090@anon.penet.fi,,1.0,152.0,0,0,0,0,1.0,0,0,0,1.0,True,False
+tweetpunk@aol.com,,1.0,135.0,0,0,0,0,1.0,0,0,0,1.0,True,False
+eric.forste@f33.n125.z1.fidonet.org,Eric Forste,1.0,130.0,0,0,0,0,0,0,0,1.0,1.0,True,False
+paul.foley@vuw.ac.nz,Paul Foley,2.0,99.0,0,0,0,0,0,0,0,1.0,1.0,True,False
+kyle@longshot.toehold.com,Kyle Hasselbacher,1.0,92.0,1.0,0,0,0,0,0,0,0,1.0,False,True
+marius@digicash.nl,Marius Schilder,1.0,67.0,0,0,0,0,0,0,0,1.0,1.0,True,False
+andrew.loewenstern@wdr.com,Andrew Loewenstern,3.0,52.0,0,0,0,0,0,0,0,1.0,1.0,True,False
+smithm@nicco.sscnet.ucla.edu,Marc Smith,1.0,43.0,0,0,0,0,0,0,0,1.0,1.0,True,False
+s.schear@comcast.net,Steve Schear,1.0,36.0,1.0,0,0,0,0,0,0,0,1.0,False,True
+scott_hashcash@scott.tranzoa.net,Scott Robinson,1.0,34.0,1.0,0,0,0,0,0,0,0,1.0,False,True
+trance@techno.magna.com.au,Juzzy,1.0,30.0,0,0,0,1.0,0,0,0,0,1.0,True,False
+broadley@turing.ucdavis.edu,Bill Broadley,1.0,29.0,0,0,0,0,1.0,0,0,0,1.0,True,False
+max@vortex.physik.uni-konstanz.de,,1.0,28.0,1.0,0,0,0,0,0,0,0,1.0,False,True

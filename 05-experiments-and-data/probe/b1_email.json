@@ -1,0 +1,22 @@
+[
+ {"label":"lists.gnu.org archive root","url":"https://lists.gnu.org/archive/html/"},
+ {"label":"lists.gnu.org pipermail example (bug-guile)","url":"https://lists.gnu.org/archive/html/bug-guile/"},
+ {"label":"lists.gnu.org search","url":"https://lists.gnu.org/archive/cgi-bin/namazu.cgi?query=hashcash&max=20&result=normal&sort=score"},
+ {"label":"mail.python.org pipermail","url":"https://mail.python.org/pipermail/"},
+ {"label":"lists.debian.org","url":"https://lists.debian.org/"},
+ {"label":"metzdowd cryptography list index","url":"https://www.metzdowd.com/pipermail/cryptography/"},
+ {"label":"metzdowd cryptography 2008-Nov thread","url":"https://www.metzdowd.com/pipermail/cryptography/2008-November/thread.html"},
+ {"label":"metzdowd cryptography 1997 dir?","url":"https://www.metzdowd.com/pipermail/cryptography/1997-January/"},
+ {"label":"marc.info root","url":"https://marc.info/"},
+ {"label":"marc.info search (hashcash)","url":"https://marc.info/?l=linux-kernel&w=2&r=1&s=hashcash&q=b"},
+ {"label":"mail-archive.com root","url":"https://www.mail-archive.com/"},
+ {"label":"gmane.org","url":"https://gmane.org/"},
+ {"label":"gmane.io","url":"https://gmane.io/"},
+ {"label":"news.gmane.io","url":"https://news.gmane.io/"},
+ {"label":"ezmlm.org","url":"https://ezmlm.org/"},
+ {"label":"majordomo.org","url":"https://www.majordomo.org/"},
+ {"label":"greatcircle majordomo","url":"http://www.greatcircle.com/majordomo/"},
+ {"label":"sourceforge mailman archive example","url":"https://sourceforge.net/p/sevenzip/discussion/mailman/"},
+ {"label":"lists.riseup.net p2presearch info","url":"https://lists.riseup.net/www/info/p2presearch"},
+ {"label":"hashcash.org","url":"http://www.hashcash.org/"}
+]

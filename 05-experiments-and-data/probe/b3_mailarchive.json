@@ -1,0 +1,14 @@
+[
+ {"label":"mail-archive root cryptography@metzdowd","url":"https://www.mail-archive.com/cryptography@metzdowd.com/"},
+ {"label":"mail-archive search hashcash all","url":"https://www.mail-archive.com/search?l=all&q=hashcash&submit=Search"},
+ {"label":"mail-archive list index","url":"https://www.mail-archive.com/search?l=all&q=cypherpunks"},
+ {"label":"lists.cpunks.org mailman listinfo","url":"https://lists.cpunks.org/mailman/listinfo"},
+ {"label":"lists.cpunks.org 2002 msg (from search hit)","url":"https://lists.cpunks.org/pipermail/testlist/2002-August/125919.html"},
+ {"label":"HyperKitty API p2p-foundation threads","url":"https://lists.ourproject.org/mailman3/hyperkitty/api/list/p2p-foundation@lists.ourproject.org/threads?limit=5"},
+ {"label":"HyperKitty p2p-foundation 2008 month","url":"https://lists.ourproject.org/mailman3/hyperkitty/list/p2p-foundation@lists.ourproject.org/?month=2008-November"},
+ {"label":"p2pfoundation.net root","url":"http://p2pfoundation.net/"},
+ {"label":"wiki.p2pfoundation.net root","url":"http://wiki.p2pfoundation.net/"},
+ {"label":"p2pfoundation wiki api.php","url":"http://wiki.p2pfoundation.net/api.php?action=query&meta=siteinfo&format=json"},
+ {"label":"p2pfoundation.ning.com","url":"http://p2pfoundation.ning.com/"},
+ {"label":"groups.google.com p2p-research","url":"https://groups.google.com/g/p2p-research"}
+]

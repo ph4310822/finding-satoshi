@@ -1,0 +1,18 @@
+HTTP/2 200 
+date: Tue, 22 Dec 2026 11:54:03 GMT
+content-type: application/gzip
+server: cloudflare
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+content-disposition: attachment; filename="p2p-foundation@lists.ourproject.org-2008.mbox.gz"
+x-content-type-options: nosniff
+referrer-policy: same-origin
+cross-origin-opener-policy: same-origin
+x-frame-options: DENY
+vary: Accept-Language, Cookie
+content-language: en
+last-modified: Tue, 22 Dec 2026 11:54:03 GMT
+cache-control: max-age=432000
+cf-cache-status: MISS
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=v8vBMnPgeaJcxIA4wUZwp%2BEyZhaTrQDF0quUtZFnMds%2Bkdkkq8odVu5Awu1%2FotDuiBZzu3nvm2kqrz21giKUK2Z38j%2FmBnJURfGqE8Li%2FiiWHqQJ16E6OQIUCFQnXWtaa4%2FccVKC"}]}
+cf-ray: a6deedf9fe84a61c-HKG
+

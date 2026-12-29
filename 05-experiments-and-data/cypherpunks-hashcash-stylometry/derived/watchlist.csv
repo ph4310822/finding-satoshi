@@ -1,0 +1,120 @@
+watch,matched,addr,best_name,messages,words,double_space_rate,em_dash,email_hyphen_share,avg_sent_len,I_share,abbrev_per_1000,proximity,kw_hashcash,kw_bmoney,kw_bitgold,kw_ecash,kw_timestamp,kw_p2p,kw_bitcoin
+Adam Back,1,aba@dcs.ex.ac.uk,Adam Back,732.0,267783.0,0.8828,0.0,0.0019,21.83,0.7692,10.97,0.762,181.0,15.0,0.0,67.0,32.0,0.0,0.0
+Adam Back,1,adam@cypherspace.org,Adam Back,232.0,46478.0,0.9137,0.0,0.0526,25.54,0.8208,5.66,0.7059,599.0,2.0,0.0,1.0,15.0,5.0,2.0
+Adam Back,1,adam@hashcash.org,Adam Back,1.0,219.0,1.0,0.0,,19.91,1.0,0.0,0.8,2.0,0.0,0.0,0.0,0.0,0.0,0.0
+Wei Dai,1,weidai@eskimo.com,Wei Dai,132.0,32795.0,0.7833,0.0,0.7895,27.86,0.7318,6.98,0.7857,1.0,23.0,0.0,24.0,43.0,0.0,0.0
+Hal Finney,1,hfinney@shell.portal.com,Hal,635.0,229613.0,0.9182,0.0,0.0122,22.42,0.7345,6.26,0.7471,0.0,0.0,0.0,122.0,5.0,1.0,0.0
+Hal Finney,1,hal@rain.org,Hal Finney,64.0,19824.0,0.8782,0.0,0.0,20.82,0.6491,7.52,0.7439,0.0,0.0,0.0,15.0,0.0,0.0,0.0
+Hal Finney,1,hal@uunet.uu.net,ghsvax! Hal Finney,15.0,5338.0,0.9305,0.0,0.0,20.61,0.7241,10.12,0.7898,0.0,0.0,0.0,1.0,0.0,0.0,0.0
+Hal Finney,1,hal@finney.org,Hal Finney,18.0,3846.0,0.8724,0.0,0.0,19.62,0.9531,9.36,0.7266,43.0,0.0,0.0,0.0,0.0,0.0,0.0
+Hal Finney,1,hal@alumni.cco.caltech.edu,Hal Finney,8.0,2431.0,0.9328,0.0,0.0,18.14,0.8222,11.52,0.7766,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Nick Szabo,1,szabo@netcom.com,Nick Szabo,66.0,20742.0,0.823,0.0,1.0,25.14,0.4133,7.81,0.7961,0.0,0.0,0.0,8.0,0.0,0.0,0.0
+Nick Szabo,1,szabo@techbook.com,Nick Szabo,14.0,6360.0,0.6844,0.0,0.6364,26.07,0.4386,7.23,0.6935,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Timothy C. May,1,tcmay@got.net,Timothy C. May,2957.0,914111.0,0.3307,0.0,0.9612,23.76,0.6219,12.78,0.7253,1.0,0.0,0.0,25.0,6.0,0.0,0.0
+Timothy C. May,1,tcmay@netcom.com,Timothy C. May,1092.0,390321.0,0.401,0.0,0.8503,22.11,0.6807,11.84,0.7493,0.0,0.0,0.0,3.0,26.0,0.0,0.0
+Timothy C. May,1,tcmay@sensemedia.net,Timothy C. May,59.0,17843.0,0.3834,0.0,1.0,23.92,0.7723,9.75,0.7339,0.0,0.0,0.0,0.0,1.0,0.0,0.0
+Timothy C. May,1,tcmay@localhost.netcom.com,Timothy C. May,5.0,4810.0,0.2535,0.0,1.0,22.58,0.6418,9.36,0.6988,0.0,0.0,0.0,0.0,1.0,0.0,0.0
+Timothy C. May,1,tcmay (timothy c. may),tcmay Timothy C. May,2.0,1996.0,0.3762,0.0,1.0,19.76,0.6176,8.52,0.7477,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Timothy C. May,1,denning@guvax.acc.georgetown.edu,uunet!netcom.com!tcmay Timothy C. May,1.0,33.0,0.5,0.0,,16.5,0.0,0.0,0.5062,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Eric Hughes,1,hughes@ah.com,Eric Hughes,463.0,84825.0,0.9173,0.0,0.125,16.02,0.7276,14.82,0.8152,0.0,0.0,0.0,15.0,1.0,0.0,0.0
+Eric Hughes,1,hughes@soda.berkeley.edu,Eric Hughes,335.0,71991.0,0.907,0.0,0.375,15.39,0.6359,10.88,0.8059,0.0,0.0,0.0,0.0,4.0,0.0,0.0
+Eric Hughes,1,eric@remailer.net,Eric Hughes,208.0,44325.0,0.9036,0.0,0.1,16.37,0.7642,18.61,0.789,0.0,0.0,0.0,5.0,28.0,1.0,0.0
+Eric Hughes,1,hughes (eric hughes),hughes Eric Hughes,12.0,1626.0,0.9077,0.0,0.4,12.51,0.6667,11.69,0.7994,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Eric Hughes,1,hughes@toad.com,Eric Hughes,2.0,849.0,0.7759,0.0,,14.64,1.0,14.13,0.801,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Eric Hughes,1,eric@sac.net,Eric Hughes,4.0,424.0,0.9565,0.0,0.0,18.43,0.6,18.87,0.7908,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+John Gilmore,1,gnu@toad.com,John Gilmore,173.0,94563.0,0.6925,0.0,0.434,21.39,0.4218,6.25,0.6918,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+John Gilmore,1,gnu (john gilmore),gnu John Gilmore,109.0,62928.0,0.7429,0.0,0.2647,21.98,0.5096,4.91,0.6872,0.0,0.0,0.0,0.0,2.0,0.0,0.0
+John Gilmore,1,gnu@eff.org,John Gilmore,1.0,842.0,0.65,0.0,1.0,14.03,0.0,3.56,0.6301,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+John Gilmore,1,gnu@om.toad.com,John Gilmore,1.0,126.0,0.8571,0.0,,18.0,0.0,7.94,0.7084,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Perry Metzger,1,perry@piermont.com,Perry E. Metzger,815.0,78510.0,0.4666,0.0,0.5455,18.51,0.7372,16.24,0.7589,0.0,0.0,0.0,6.0,1.0,0.0,0.0
+Perry Metzger,1,perry@imsi.com,Perry E. Metzger,558.0,47848.0,0.4103,0.0,0.0667,19.46,0.7677,16.8,0.6671,0.0,0.0,0.0,1.0,0.0,0.0,0.0
+Perry Metzger,1,pmetzger@lehman.com,Perry E. Metzger,356.0,39295.0,0.3689,0.0,0.0,18.05,0.6952,13.13,0.6317,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Perry Metzger,1,perry@alpha.jpunix.com,John A. Perry,62.0,12949.0,0.5528,0.0,0.9016,35.97,0.9529,3.48,0.6006,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Perry Metzger,1,pmetzger@shearson.com,Perry E. Metzger,81.0,9656.0,0.398,0.0,0.0,19.71,0.6369,15.12,0.651,0.0,0.0,0.0,0.0,2.0,0.0,0.0
+Perry Metzger,1,perry@snark.imsi.com,Perry E. Metzger,88.0,7058.0,0.4734,0.0,0.0,17.87,0.7117,15.16,0.6789,0.0,0.0,0.0,1.0,0.0,0.0,0.0
+Eric Messick,1,eric@parallax.com,Eric Messick,10.0,4417.0,0.9253,0.0,,25.39,0.7368,9.51,0.8764,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Eric Messick,1,eric@syzygy.com,Eric Messick,2.0,1112.0,0.6667,0.0,,41.19,0.0769,0.0,0.4363,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Len Sassaman,1,brerrabbit@alpha.c2.org,,1.0,178.0,1.0,0.0,,19.78,0.0,5.62,0.7375,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Zooko,1,zooko@xs4all.nl,Zooko Journeyman,38.0,7385.0,0.8929,0.0,0.8889,18.84,0.9167,10.97,0.8797,0.0,0.0,0.0,2.0,0.0,0.0,0.0
+Zooko,1,zooko@wildgoose.tandu.com,Zooko,1.0,842.0,0.8824,0.0,1.0,24.76,0.6,5.94,0.8445,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Zooko,1,zooko@wildgoose.dagny,Zooko Journeyman,1.0,101.0,1.0,0.0,,101.0,,0.0,0.6329,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Bram Cohen,1,bram@gawth.com,bram,3.0,404.0,0.4615,0.0,,31.08,1.0,51.98,0.521,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Ian Goldberg,1,iang@cs.berkeley.edu,Ian Goldberg,103.0,19699.0,0.8052,0.0,0.4444,33.96,0.7725,11.07,0.7113,0.0,0.0,0.0,37.0,1.0,0.0,0.0
+Ian Goldberg,1,iang@systemics.com,Ian Grigg,12.0,4432.0,0.9372,0.0,0.0,19.87,0.6163,6.54,0.7562,0.0,0.0,0.0,1.0,0.0,0.0,0.0
+Ian Goldberg,1,iagoldbe@csclub.uwaterloo.ca,Ian Goldberg,25.0,3244.0,0.8273,0.0,0.0,23.34,0.7581,16.03,0.7631,0.0,0.0,0.0,7.0,0.0,0.0,0.0
+Ian Goldberg,1,iagoldbe@calum.csclub.uwaterloo.ca,Ian Goldberg,22.0,2952.0,0.84,0.0,0.0,29.52,0.8718,12.87,0.6801,0.0,0.0,0.0,16.0,0.0,0.0,0.0
+Ian Goldberg,1,iang@cory.eecs.berkeley.edu,Ian Goldberg,6.0,1733.0,0.9014,0.0,,24.41,0.75,19.62,0.8899,0.0,0.0,0.0,7.0,0.0,0.0,0.0
+Ian Goldberg,1,minjiang@hotmail.com,,1.0,410.0,0.5714,0.0,,58.57,0.0,4.88,0.4195,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Bruce Schneier,1,schneier@counterpane.com,Bruce Schneier,67.0,29563.0,0.7494,0.0,0.4,18.03,0.4941,6.19,0.7219,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Bruce Schneier,1,schneier@chinet.chinet.com,Bruce Schneier,21.0,19647.0,0.8729,0.0,1.0,16.88,0.72,3.41,0.8683,0.0,0.0,0.0,0.0,4.0,0.0,0.0
+Bruce Schneier,1,schneier@chinet.com,Bruce Schneier,11.0,17215.0,0.958,0.0,,15.4,0.7333,3.31,0.8583,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Bruce Schneier,1,schneier@winternet.com,Bruce Schneier,12.0,7870.0,0.9365,0.0,0.75,20.82,0.8704,2.41,0.8226,0.0,0.0,0.0,0.0,4.0,0.0,0.0
+Bruce Schneier,1,pekelney@rspeng.com,Richard Pekelney by way of Bruce Schneier,2.0,5694.0,0.3144,0.0,,21.57,0.5714,0.0,0.5891,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Bruce Schneier,1,bs208@newton.cam.ac.uk,B. Schneier,3.0,947.0,0.7708,0.0,1.0,19.73,0.75,2.11,0.841,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Phil Zimmermann,1,prz@acm.org,Philip Zimmermann,29.0,20569.0,0.666,0.0,0.4444,19.97,0.6122,6.51,0.7378,0.0,0.0,0.0,0.0,18.0,0.0,0.0
+Phil Zimmermann,1,prz@columbine.cgd.ucar.edu,Philip Zimmermann,8.0,3506.0,0.9171,0.0,0.3077,17.1,0.6429,5.7,0.7805,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Phil Zimmermann,1,prz@pgp.com,Philip Zimmermann,6.0,1252.0,0.8387,0.0,0.0,40.39,0.6389,1.6,0.5519,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Phil Zimmermann,1,prz (philip zimmermann),prz Philip Zimmermann,1.0,463.0,0.9565,0.0,,20.13,0.7143,2.16,0.8856,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Phil Zimmermann,1,prz@sage.cgd.ucar.edu,Philip Zimmermann,1.0,2.0,,0.0,,,,0.0,0.6,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+David Chaum,0,,,,,,,,,,,,,,,,,,
+John Kelsey,1,jmkelsey@delphi.com,,27.0,13748.0,0.8998,0.0,1.0,25.04,0.6116,16.44,0.9073,0.0,0.0,0.0,0.0,21.0,0.0,0.0
+John Kelsey,1,kelsey@plnet.net,John Kelsey,23.0,9632.0,0.8561,0.0,1.0,24.32,0.7636,14.53,0.9083,0.0,0.0,0.0,2.0,0.0,0.0,0.0
+Theodore Ts'o,1,tytso@athena.mit.edu,Theodore Ts'o,49.0,13391.0,0.9053,0.0,0.0,23.05,0.6287,13.67,0.7701,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Theodore Ts'o,1,tytso@mit.edu,Theodore Ts'o,9.0,7770.0,0.8419,0.0,,36.14,0.8269,9.01,0.7231,0.0,0.0,0.0,0.0,3.0,0.0,0.0
+Matt Blaze,1,mab@research.att.com,Matt Blaze,76.0,44122.0,0.8291,0.0,0.1591,24.57,0.5604,6.71,0.7001,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Matt Blaze,1,mab@crypto.com,Matt Blaze,93.0,32014.0,0.8344,0.0,0.1,28.06,0.6957,10.25,0.717,0.0,0.0,0.0,0.0,3.0,0.0,0.0
+Matt Blaze,1,mab@vax135.att.com,,3.0,728.0,0.7407,0.0,0.0,26.96,0.6667,4.12,0.6365,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Matt Blaze,1,mab@nsa.tempo.att.com,Matt Blaze,1.0,56.0,1.0,0.0,,56.0,,0.0,0.6329,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Sameer Parekh,1,sameer@c2.org,sameer,318.0,24213.0,0.2808,0.0,0.08,24.63,0.6132,14.21,0.5784,0.0,0.0,0.0,51.0,0.0,0.0,0.0
+Sameer Parekh,1,sameer@soda.berkeley.edu,Sameer,68.0,13046.0,0.3256,0.0,0.0,27.58,0.5762,14.1,0.549,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Sameer Parekh,1,sameer@c2.net,sameer,54.0,8102.0,0.4373,0.0,1.0,22.57,0.1453,6.67,0.6339,0.0,0.0,0.0,3.0,0.0,0.0,0.0
+Sameer Parekh,1,zane@genesis.mcs.com,Sameer,26.0,3357.0,0.1651,0.0,0.0,30.8,0.8588,18.17,0.4677,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Sameer Parekh,1,sameer@uclink.berkeley.edu,Sameer,19.0,2206.0,0.4348,0.0,0.0,31.97,1.0,22.21,0.4861,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Sameer Parekh,1,sameer@netcom.com,Sameer Parekh,13.0,1798.0,0.2222,0.0,,49.94,0.7667,14.46,0.5288,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Raph Levien,1,raph@cs.berkeley.edu,Raph Levien,218.0,145372.0,0.6086,0.0,0.0161,18.69,0.9162,2.83,0.6085,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Raph Levien,1,raph@c2.org,Raph Levien,27.0,11604.0,0.3524,0.0,0.0625,17.04,0.7826,13.01,0.6172,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Raph Levien,1,raph@netcom.com,Raph Levien,12.0,3677.0,0.3088,0.0,0.0,16.94,0.9138,7.89,0.5334,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Raph Levien,1,raph@kiwi.cs.berkeley.edu,Raph Levien,9.0,2277.0,0.56,0.0,0.6667,18.22,0.9189,6.59,0.711,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Raph Levien,1,s_levien@research.att.com,Raph Levien,6.0,1601.0,0.3273,0.0,1.0,14.55,0.8,21.86,0.7048,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Raph Levien,1,raph@acm.org,Raph Levien,3.0,396.0,0.3478,0.0,,17.22,1.0,7.58,0.6206,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Lucky Green,1,shamrock@netcom.com,Lucky Green,826.0,88135.0,0.3956,0.0,0.1231,16.84,0.7879,6.65,0.5963,0.0,0.0,0.0,82.0,0.0,0.0,0.0
+Lucky Green,1,shamrock@cypherpunks.to,Lucky Green,124.0,11159.0,0.3348,0.0,0.0,12.41,0.75,5.91,0.5284,0.0,0.0,0.0,5.0,0.0,0.0,0.0
+Ray Dillinger,1,greg@ideath.goldenbear.com,Greg Broiles,131.0,34510.0,0.3693,0.0,1.0,29.3,0.764,19.36,0.7042,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Ray Dillinger,1,apache@bear.apana.org.au,Apache,29.0,5588.0,0.4863,0.0,0.0,30.54,0.661,6.98,0.548,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Ray Dillinger,1,dmandl@bear.com,David Mandl,28.0,2673.0,0.9388,0.0,0.0,18.18,0.8533,28.81,0.7149,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Ray Dillinger,1,stend+cypherpunks@sten.tivoli.com,Firebeard,9.0,2213.0,0.7349,0.0,0.0,26.66,0.8286,10.85,0.666,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Ray Dillinger,1,stend@sten.tivoli.com,Firebeard,9.0,1415.0,0.9275,0.0,,20.51,0.7419,21.91,0.9194,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Ray Dillinger,1,bear@eagle.fsl.noaa.gov,Bear Giles,7.0,1312.0,0.9091,0.0,1.0,23.85,0.5,8.38,0.8543,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+jya,1,jya@pipeline.com,John Young,1856.0,393786.0,0.5022,0.0,0.7402,24.13,0.3593,4.94,0.6368,0.0,0.0,0.0,23.0,3.0,0.0,0.0
+jya,1,jy@jya.com,John Young,3.0,576.0,0.2308,0.0,,22.15,0.6,10.42,0.639,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+jya,1,bdodds@uunet.uu.net,brian dodds jyacc!aspen!,4.0,357.0,0.25,0.0,,89.25,0.0,19.61,0.3548,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+jya,1,bdodds@jyacc.com,brian dodds,1.0,107.0,,0.0,,,0.0,9.35,0.5242,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+jya,1,jya@nyc.pipeline.com,John Young,1.0,86.0,0.3333,0.0,,28.67,,0.0,0.4743,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+jya,1,jyy@gnn.com,John Young,1.0,26.0,0.5,0.0,,13.0,,0.0,0.5763,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Duncan Frissell,1,frissell@panix.com,Duncan Frissell,991.0,180148.0,0.8818,0.0,0.3023,20.54,0.5502,10.0,0.7876,0.0,0.0,0.0,12.0,0.0,3.0,0.0
+Duncan Frissell,1,76630.3577@compuserve.com,Duncan Frissell,19.0,5486.0,0.917,0.0,0.0,20.7,0.5625,10.03,0.7546,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Duncan Frissell,1,71562.3445@compuserve.com,Duncan/Lois Frissell,3.0,766.0,0.9211,0.0,0.0,20.16,0.2857,5.22,0.6712,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Duncan Frissell,1,lroth@ios.com,by way of Duncan Frissell,1.0,345.0,0.9412,0.0,,20.29,0.6667,11.59,0.9376,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Duncan Frissell,1,derek@hagling.demon.co.uk,Derek Roth-Biester by way of Duncan Frissell,1.0,116.0,1.0,0.0,,29.0,1.0,17.24,0.8237,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Jim McCoy,1,mccoy@ccwf.cc.utexas.edu,Jim McCoy,84.0,18562.0,0.9198,0.0,0.0,33.09,0.7532,1.99,0.6326,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Jim McCoy,1,mccoy@communities.com,Jim McCoy,75.0,16000.0,0.8706,0.0,0.0,37.65,0.8309,1.06,0.5602,0.0,0.0,0.0,4.0,0.0,0.0,0.0
+Jim McCoy,1,mccoy@io.com,Jim McCoy,40.0,5851.0,0.9281,0.0,0.0,35.04,0.6481,2.91,0.6203,0.0,0.0,0.0,1.0,1.0,0.0,0.0
+Jim McCoy,1,mccoy@binky.cc.utexas.edu,,1.0,488.0,0.85,0.0,,24.4,0.0,0.0,0.6158,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Jim McCoy,1,rmccoy@mercury.interpath.com,Ron McCoy,2.0,220.0,0.2857,0.0,,15.71,1.0,22.73,0.5922,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Jim McCoy,1,mccoy@yahoo-inc.com,Jim McCoy,1.0,186.0,1.0,0.0,,26.57,0.6,5.38,0.8225,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Mike Sherwood,1,antons@jps.net,Anton Sherwood,1.0,4325.0,0.4556,0.0,0.0,25.59,0.125,0.0,0.4195,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Mike Sherwood,1,mike@egfabt.org,Mike Sherwood,12.0,2122.0,0.5909,0.0,,32.15,0.5581,18.85,0.6838,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Mike Sherwood,1,dasher@well.sf.ca.us,D Anton Sherwood,3.0,115.0,0.6,0.0,,23.0,0.5,26.09,0.7011,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Sandy Sandfort,1,sandfort@crl.com,Sandy Sandfort,532.0,71355.0,0.2506,0.0,0.8085,4.3,0.6977,12.44,0.6072,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Sandy Sandfort,1,sandfort@crl11.crl.com,Sandy Sandfort,2.0,1252.0,0.5461,0.0,1.0,8.24,0.8596,16.77,0.7434,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Sandy Sandfort,1,sandfort@crl.crl.com,Sandy Sandfort,9.0,1113.0,0.235,0.0,,3.04,0.7778,14.38,0.5576,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Sandy Sandfort,1,sandfort@crl8.crl.com,Sandy Sandfort,4.0,725.0,0.2349,0.0,,4.37,0.6875,24.83,0.5195,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Sandy Sandfort,1,sandfort@crl9.crl.com,Sandy Sandfort,3.0,523.0,0.2213,0.0,,4.29,1.0,13.38,0.5015,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Sandy Sandfort,1,ssandfort@attmail.com,,9.0,380.0,0.5714,0.0,,27.14,0.8889,5.26,0.6633,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Doug Barnes,1,db@tadpole.com,Doug Barnes,22.0,5005.0,0.3869,0.0,1.0,29.79,0.7812,11.59,0.6998,0.0,0.0,0.0,12.0,0.0,1.0,0.0
+Bill Stewart,1,stewarts@ix.netcom.com,Bill Stewart,1328.0,291834.0,0.6717,0.0,0.0252,34.18,0.6148,21.63,0.5884,3.0,0.0,0.0,12.0,14.0,2.0,0.0
+Bill Stewart,1,bill.stewart@pobox.com,Bill Stewart,280.0,60552.0,0.6876,0.0,0.4521,29.93,0.6094,19.93,0.6997,9.0,0.0,0.0,0.0,0.0,0.0,0.0
+Bill Stewart,1,billstewart@att.com,"Stewart, William C Bill, BNSVC",6.0,2420.0,0.3069,0.0,1.0,23.96,0.8095,4.55,0.6691,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Bill Stewart,1,billstewart@mail.att.net,Bill Stewart,3.0,2131.0,0.2651,0.0,,25.67,0.0,0.47,0.3966,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Bill Stewart,1,lstewart@prisminc.com,lstewart,1.0,466.0,0.8857,0.0,,13.31,0.0,10.73,0.6973,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Bill Stewart,1,stewab@us0750tb.oakland.ncr.com,Bill Stewart,2.0,304.0,0.8,0.0,,60.8,1.0,23.03,0.6337,0.0,0.0,0.0,0.0,0.0,0.0,0.0
