@@ -1,14 +1,18 @@
-# 供给侧 Tier S 9 名核心候选人全景档案总索引（#01 – #09）
+# 供给侧核心候选人全景档案总索引（#01 – #13，全部建档完毕）
 
 > **语言 / Language**：中文 | [English](../../en/07-supply-side-screening/profiles/README.md)  
-> **完成日期**：2026-12-29  
-> **统一建档标准**：全部 9 份档案均严格遵循 6 大板块（核心身份与同名消歧、全网社媒 OSINT、2007–2011 精确时间线、发表/专利全集、一手文档/代码/文风实测、平衡评估），附带独立 SHA-256 溯源清单，严格限定公开合规信息、**绝不作任何中本聪身份指认**。
+> **更新日期**：2026-12-29  
+> **统一建档标准**：全部 **13 份**双语全景档案均严格遵循 6 大板块（核心身份与同名消歧、全网社媒 OSINT、2007–2011 精确时间线、发表/专利全集、一手文档/代码/文风实测、平衡评估），附带独立 SHA-256 溯源清单，严格限定公开合规信息、**绝不作任何中本聪身份指认**。
 
-| 编号 | 候选人 | 出生年（2008 岁数） | 2008–2011 常驻时区 | 社媒曝光度 | 一手核心取证亮点 | 深审分层 | 档案链接 |
+| 编号 | 候选人 | 出生年（2008 岁数） | 2008–2011 常驻时区 | 社媒曝光度 | 一手核心取证亮点 | 终审分层 | 档案链接 |
 |---:|---|---|---|---|---|---|---|
-| **#01** | **Dr. Michael Gregory Szydlo** | ~1968–1971（~37–40） | 美东 **UTC-5**（波士顿） | 极低（仅静态页 + LinkedIn） | Windows XP `PCTeX` 路径实证、C/C++ + NTL 量化金融/零知识风险证明、Merkle 树与哈希碰撞、2007 离开 RSA Labs 转入 Akamai | **Group 1（核心保留）** | [01-michael-szydlo-profile.md](01-michael-szydlo-profile.md) |
-| **#02** | **Dr. Bennet S. Yee（余仕斌）** | ~1962–1963（~45–46） | 美西 **UTC-8**（硅谷） | 中低（GitHub / Mathstodon / 博客） | **微软「不可追踪电子现金」专利 `US 5,768,385`**、1997 引证 Haber & Stornetta、**94%–100% 双空格**；**新增 393 条 NaCl 提交实证 `10:00–14:59 UTC = 0/393`（较中本聪睡眠窗偏移 4–5h）+ 212 条 2009–2011 全职负荷** | **Group 1B / 2 边界（作息偏移下调）** | [02-bennet-yee-profile.md](02-bennet-yee-profile.md) |
-| **#03** | **Todd C. Parnell** | **1977**（31 岁） | 美东/美中 **UTC-5/6** | 极低（2006 后全网蒸发） | MIT 非 PhD 硕本、Apache `tparnell@vecna.com` 负二项分布补丁；**新增 61 页 MIT 论文原件精读证实其自述“唯一一次原创密码研究”、1999–2006 一贯 Java/K&R 栈与高频美式拼写笔误** | **Group 2（论文核明后下调）** | [03-todd-parnell-profile.md](03-todd-parnell-profile.md) |
+| **#01** | **Dr. Michael Gregory Szydlo** | ~1968–1971（~37–40） | 美东 **UTC-5**（波士顿） | 极低（仅静态页 + LinkedIn） | Windows XP `PCTeX` 路径实证、C/C++ + NTL 量化金融/零知识风险证明、Merkle 树与哈希碰撞、2007 离开 RSA Labs 转入 Akamai | **Group 1A（唯一核心保留 #1）** | [01-michael-szydlo-profile.md](01-michael-szydlo-profile.md) |
+| **#11** | **Michael J. Wiener** | ~1963–1964（~44–45） | 加拿大 **UTC-5**（渥太华） | 中（化名理财博客 `Michael James`） | 滑铁卢非博士工业界密码架构师（Entrust PKI + Irdeto C/C++ 白盒）+ 哈希碰撞/ECC 密码分析；**98 篇 2009–2010 博文实测 85.9%–97.6% 双空格 + 天然加拿大英美混拼**（缺 P2P/电子现金实证 + 高频发文负荷） | **Group 1B（高契合工业界保留）** | [11-michael-wiener-profile.md](11-michael-wiener-profile.md) |
+| **#12** | **Michael Harkavy** | ~1972–1976（~32–36） | 美东 **UTC-5** → 美西 **UTC-8**（1998-09 迁伯克利） | 极低（1999 后彻底蒸发 27 年） | 14 页 USENIX EC '98 原件实证 **`bif@cs.cmu.edu`** 与迁入 UC Berkeley；1996 与余仕斌合著 *Anonymous Atomic Transactions*，**同时融合 Vickrey 经济学 + `3t < m` 容错 MPC + 匿名数字现金保证金 + 概率误差界**（缺 1999 后 C++ 实证） | **Group 1B（Phase 3 最高优先级保留）** | [12-michael-harkavy-profile.md](12-michael-harkavy-profile.md) |
+| **#10** | **Jeffrey Robert Burstein** | **1975**（33 岁） | 美东 **UTC-5** / 美西 **UTC-8** | 极低（1998 后学术归零） | MIT 1998 Ron Rivest 门下非博士硕士，**46 页原件实证“Windows NT 首选”、`NPMM32.DLL` + Windows 注册表 + 本地硬盘钱包 + 前缀位哈希铸币机 `CoinMint` + 提及 `distributed.net` 与中介监管风险**（100% 美式拼写，缺 P2P/概率推导实证） | **Group 1B / 2 临界（工程原型消失节点）** | [10-jeffrey-burstein-profile.md](10-jeffrey-burstein-profile.md) |
+| **#02** | **Dr. Bennet S. Yee（余仕斌）** | ~1962–1963（~45–46） | 美西 **UTC-8**（硅谷） | 中低（GitHub / Mathstodon / 博客） | **微软「不可追踪电子现金」专利 `US 5,768,385`**、1997 引证 Haber & Stornetta、**94%–100% 双空格**；**393 条 NaCl 提交实证 `10:00–14:59 UTC = 0/393`（较中本聪睡眠窗晚 4–5h）+ 212 条 2009–2011 全职负荷** | **Group 1B / 2 临界（作息偏移下调）** | [02-bennet-yee-profile.md](02-bennet-yee-profile.md) |
+| **#13** | **Dr. Markus A. Stadler** | ~1968–1971（~37–40） | 瑞士 **UTC+1**（楚格 Crypto AG） | 极低（1997 后学术蒸发 20 年） | ETH Zurich Ueli Maurer 博士（1,362 引：公平盲签名、电子现金、PVSS）→ **UBS UBILAB** → **Crypto AG 研发总监（从零设计加密芯片）** → CyOne CTO；受限于瑞士 UTC+1 时区错位（6–7h）与硬件管理层角色 | **Group 2（欧洲消失节点标杆）** | [13-markus-stadler-profile.md](13-markus-stadler-profile.md) |
+| **#03** | **Todd C. Parnell** | **1977**（31 岁） | 美东/美中 **UTC-5/6** | 极低（2006 后全网蒸发） | MIT 非 PhD 硕本、Apache `tparnell@vecna.com` 负二项分布补丁；**61 页 MIT 论文原件精读证实其自述“唯一一次原创密码研究”、1999–2006 一贯 Java/K&R 栈与高频美式拼写笔误** | **Group 2（论文核明后下调）** | [03-todd-parnell-profile.md](03-todd-parnell-profile.md) |
 | **#04** | **Dr. Moses D. Liskov** | **1975**（33 岁） | 美东 **UTC-5**（VA → MA） | 极低（仅学术与联邦会议） | Harvard/MIT 密码博士、*Amortized E-Cash* 与 BFT 存储重构、理想哈希构造；但属纯理论/形式化方法且 2009 入职 MITRE 服务 NSA/DHS/DoD | **Group 2（次级观察）** | [04-moses-liskov-profile.md](04-moses-liskov-profile.md) |
 | **#05** | **Dr. Daniel R. L. Brown** | ~1971–1973（~35–37） | 加拿大 **UTC-5**（安大略） | 低（仅标准组织与 ePrint） | **SECG `secp256k1` 主编**、滑铁卢 Putnam 团体冠军、早期分析 `Dual_EC_DRBG`；但 2008–2010 留有 **39 次 IETF RFC 修订**且缺电子现金/C++ 工程实证 | **Group 2（次级观察）** | [05-daniel-brown-profile.md](05-daniel-brown-profile.md) |
 | **#06** | **Dr. Andrei Alekseevich Serjantov** | **1979-02**（29 岁） | 英国 **UTC+0**（伦敦） | 高（投行高管/播客/YouTube） | 剑桥匿名/P2P 抗审查博士 + **2008 伦敦 BNP Paribas 信贷量化** + **自然英式混美式拼写** + 2022 Nym CFO；但高曝光高管人格且缺 C++/Win32 实证 | **Group 2（次级观察）** | [06-andrei-serjantov-profile.md](06-andrei-serjantov-profile.md) |

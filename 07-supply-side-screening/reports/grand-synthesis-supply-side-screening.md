@@ -1,0 +1,44 @@
+# 供给侧跨学科筛选总复盘报告（Stage 1–4 + Phase 2–4 全周期 · 5,669 人 × 13 校 × 13 份深度全景档案）
+
+> **语言 / Language**：中文 | [English](../../en/07-supply-side-screening/reports/grand-synthesis-supply-side-screening.md)  
+> **结项日期**：2026-12-29  
+> **方法论与证据纪律**：本报告汇总全部四轮供给侧上游扩张与一手深度取证结果。所有原始采集均通过公开合规接口/官方归档获取并附 SHA-256 存证清单，未绕过任何反爬/认证门、不含私人隐私信息，**绝不作任何中本聪身份归因**。
+
+---
+
+## 1. 全周期供给侧漏斗规模总览（4,864 → 5,669 人）
+
+| 阶段 | 覆盖上游通道 | 解析作品 / 记录 | 累计独立人物（直接隶属 / 全量） | 核心筛选产出 |
+|---|---|---:|---:|---|
+| **Stage 1–4** | 引用种子网络 + IACR/密码顶会 + MIT 非博士硕本论文库 + Putnam 数学竞赛 + arXiv | 4,738 | **4,864 / 4,864** | 444 名核心优先池 → **4 名 Tier S + 3 名 Tier A** |
+| **Phase 2 盲区扩容** | 剑桥 `UCAM-CL-TR`（591 份）+ 伯克利 1990–2008（2,695 份）+ Putnam 1989–1993 缺失波峰 + 工业界 ECC/电子现金专利池 | +172（精准） | **4,960 / 4,960** | 新增 **5 名 Tier S + 7 名 Tier A** |
+| **Phase 3 四校扩容** | **Stanford + CMU + ETH Zurich + Cornell**（1990–2008 双主题 16 份快照，15.88 MB） | +173（精准） | **5,123 / 5,227** | 新增 **4 名 Phase 3 Tier S + 5 名 Tier A** |
+| **Phase 4 六校收官** | **Oxford + UCL + Princeton + Toronto + NYU + UIUC**（1990–2008 双主题 12 份快照，9.31 MB） | +312（精准） | **5,423 / 5,669** | 新增 **2 名 Phase 4 Tier S（Group 2）+ 3 名 Tier A**，呈现明显边际收益收敛 |
+| **一手深度取证合计** | **36 名**跨阶段高信号候选人完成一手 PDF / 源码 / Git / 博文 / 专利 / OSINT 核验，**13 名**建成完整 6 章节双语全景档案（`#01`–`#13`） | — | **5,669 名总库 / 13 份完整档案** | 最终沉淀 **1 名 Group 1A + 4 名 Group 1B/临界 + 8 名 Group 2/3 对照样本** |
+
+---
+
+## 2. 最终跨阶段总榜单（经全部一手代码/论文/时间戳取证校准）
+
+| 终审梯队 | 排名与候选人 | 档案 | 核心硬匹配优势 | 核心一手制约 / 校准依据 |
+|---|---|---|---|---|
+| **Group 1A（唯一核心保留）** | **1. Dr. Michael Gregory Szydlo** | [`#01`](../profiles/01-michael-szydlo-profile.md) | 约 1968–1971 生、美东 UTC-5、Windows XP `PCTeX` 实证、C/C++ + NTL 量化金融/零知识风险证明、Merkle 树与哈希碰撞、2007 离 RSA Labs 入 Akamai 闭源工程、极低社媒曝光 | 缺 2008–2011 一手公开源码与双空格实测（属信息缺失而非反证） |
+| **Group 1B（高契合强保留）** | **2. Michael J. Wiener** | [`#11`](../profiles/11-michael-wiener-profile.md) | 滑铁卢非博士工业界密码架构师（Entrust PKI + Irdeto C/C++ 白盒）、渥太华 **UTC-5**、哈希碰撞/ECC 密码分析 + **98 篇 2009–2010 博文实测 85.9%–97.6% 双空格 + 天然加拿大英美混拼** + 金融货币写作 | 缺 P2P/BFT/电子现金直接实证；出生约 1963–1964 偏年长临界；2008–2010 兼具 Irdeto 研发与年均约 200 篇博文双重负荷 |
+| **Group 1B（高契合强保留）** | **3. Michael Harkavy** | [`#12`](../profiles/12-michael-harkavy-profile.md) | 约 1972–1976 生、CMU → **1998-09 迁入 UC Berkeley（UTC-8）**；1996 与余仕斌合著 *Anonymous Atomic Transactions*，1998 原件同时融合 **Vickrey 经济学 + `3t < m` 容错 MPC + 匿名数字现金保证金 + 概率误差界**；**1999 后彻底蒸发 27 年** | 缺 1999 年后 C/C++/Windows 系统工程与职业去向实证 |
+| **Group 1B / 2 临界** | **4. Jeffrey Robert Burstein** | [`#10`](../profiles/10-jeffrey-burstein-profile.md) | **1975 年生**、MIT 1998 Ron Rivest 非博士硕士；46 页论文原件实证 **Windows NT 首选、`NPMM32.DLL` + 注册表 + 本地硬盘钱包 + 前缀位哈希铸币机 `CoinMint` + `distributed.net` 联想 + 中介监管风险警告**；1998 后学术归零 | 100% 美式拼写；缺 P2P/BFT 与概率论深度推导实证；与 VeriSign VIP 产品经理 Jeff Burstein 是否同人待核 |
+| **Group 1B / 2 临界** | **5. Dr. Bennet S. Yee（余仕斌）** | [`#02`](../profiles/02-bennet-yee-profile.md) | **微软不可追踪电子现金专利 `US 5,768,385`**、1997 引证 Haber & Stornetta、**94%–100% 双空格** | **393 条 Google NaCl 提交实测 `10:00–14:59 UTC = 0/393`（睡眠谷底较中本聪晚 4–5 小时）** + 2009–2011 212 条全职提交负荷 + 约 1962–1963 出生偏年长 |
+| **Group 2（次级观察与标杆对照）** | **Dr. Markus A. Stadler (`#13`)**、**Todd C. Parnell (`#03`)**、**Dr. Moses D. Liskov (`#04`)**、**Dr. Daniel R. L. Brown (`#05`)**、**Dr. Andrei Serjantov (`#06`)**、**Stefano D'Amiano**、**Dr. Prashant Puniya**、**Dr. Chris Hall**、**Kai Wei**、**Stuart G. Stubblebine**、**Robert Gallant / Lambert** | [`#03`–`#06`, `#13`](../profiles/README.md) | 各自具备强单域/双域能力与行业背景（瑞士电子现金消失节点、MIT 负二项分布、`secp256k1` 主编、伦敦投行量化、SHA 漏洞博士→德银量化等） | 分别在时区（UTC+1）、工程栈（纯 Java / 纯理论）、2008–2010 高频公开负荷（39 次 IETF RFC）、高管角色或缺失关键能力域上存在明确一手制约 |
+| **Group 3（已实证降权）** | **Dr. Sean Rhea (`#07`)**、**Niels Ferguson (`#08`)**、**Dr. Jonathan Herzog (`#09`)**、**Dr. Ben Lynn**、**Tim Deegan**、**Joe Leslie-Hurd**、**Garth Goodson / Jay Wylie**、**Philippe Golle**、**Michael Hamburg**、**Ildar Khamitov**、**Douglas Stebila** 等 | [`#07`–`#09`](../profiles/README.md) | 早期筛选看似高度匹配（如 DigiCash、OpenDHT、PBC C 库、Xen、BFT 存储） | 一手 Git 提交/源码/时间线取证揭示硬性或四维联合背离（如 Rhea 300 条 Qt 提交、Ferguson `2008-10-31` 同日 Skein 提交、Herzog 独缺 C++、Ben Lynn 100% K&R/2空格/Linux/Haskell、Goodson/Wylie 纯磁盘存储、Khamitov 圣彼得堡 UTC+3、Stebila 澳洲 UTC+10） |
+
+---
+
+## 3. 全周期四大方法论实证教训
+
+1. **「一手原件精读」比「二手索引打分」决定性高出一个数量级**：
+   - 仅读 Todd Parnell 的 61 页论文致谢页，就发现其亲口声明 FC '99 是“唯一一次原创密码尝试”；
+   - 仅拉取 Bennet Yee 的 393 条 NaCl 提交时间戳，就量化出 `10:00–14:59 UTC = 0/393` 的 4–5 小时硬昼夜相位偏移；
+   - 仅读 Jeffrey Burstein 的 46 页论文与 Michael Harkavy 的 14 页论文，才发掘出 `NPMM32.DLL` / Windows 注册表 / `distributed.net` 以及 `bif@cs.cmu.edu` 迁往 UC Berkeley 的关键一手事实；
+   - 仅测 Ben Lynn 的 1,120 行 PBC 源码与 Michael Wiener 的 98 篇 2009–2010 博文，就立刻区分了“100% Linux/K&R/2空格/单空格”与“86%–98% 双空格 + 加拿大英美混拼”。
+2. **「学术消失节点」并非假说，而是真实存在且高密度产出的群体**：本库在 MIT、CMU、ETH Zurich、Cornell、NYU、Oxford 均实证捕获了大量在 1995–2007 年写下电子现金、盲签名、哈希碰撞或 P2P 奠基作品后**彻底退出公开学术/开源索引 20–28 年**的工程师（如 Burstein、Harkavy、Stadler、D'Amiano、Puniya、Leslie）。
+3. **公开学术与专利上游渠道已出现边际收益收敛**：经过 4 轮覆盖全球 **13 所顶级高校 × 5,669 名独立人物**后，Phase 4 虽再添 442 名净增作者，但已未再出现新的 Group 1A/1B 样本。
+4. **结构性剩余盲区透明声明**：本供给侧体系天然受限于“至少留下过一条 1990–2008 公开学术论文、硕士论文、竞赛获奖或专利记录”的门槛——若真实作者系**从未发表过任何论文、硕论或专利的纯自学/闭源工业界或游戏/金融底层程序员**，则仍位于本 5,669 人学术-专利供给侧池之外。这一边界必须与全库结论一并诚实呈现。
