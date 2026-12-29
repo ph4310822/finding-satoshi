@@ -1,0 +1,50 @@
+[
+  {
+    "file": "profiles/jonathan_herzog/herzog_cv.pdf",
+    "url": "https://jonathanherzog.com/pdf/HerzogCV.pdf",
+    "status": 200,
+    "bytes": 152275,
+    "sha256": "cd8917b9cfa379d4b59fa1482c42d5480e7e275dd4d3dc381b41eb1f3f9faa35",
+    "fetched_utc": "2026-12-29T12:17:14.658680+00:00"
+  },
+  {
+    "file": "profiles/jonathan_herzog/blog_2010_12_pricing_stocks.html",
+    "url": "https://jonathanherzog.com/blog/2010/12/pricing-stocks/",
+    "status": 200,
+    "bytes": 17220,
+    "sha256": "6d0bcc3a400b75e85048e962543c1111ef8671f669db0777f531d2bafb6c7040",
+    "fetched_utc": "2026-12-29T12:17:17.485945+00:00"
+  },
+  {
+    "file": "profiles/jonathan_herzog/blog_2011_07_consulting.html",
+    "url": "https://jonathanherzog.com/blog/2011/07/consulting/",
+    "status": 200,
+    "bytes": 16283,
+    "sha256": "8c54a66ffbd68c2fc291d73249a94e9217c46917db4c1513ed2189b83bdcfc50",
+    "fetched_utc": "2026-12-29T12:17:19.408219+00:00"
+  },
+  {
+    "file": "profiles/jonathan_herzog/blog_2011_06_rfc6278.html",
+    "url": "https://jonathanherzog.com/blog/2011/06/publications-update-rfc6278/",
+    "status": 200,
+    "bytes": 8601,
+    "sha256": "796c40d598bb9d798565af9db17fb87634899e92419929a3308dde05fa13ae6b",
+    "fetched_utc": "2026-12-29T12:17:21.797222+00:00"
+  },
+  {
+    "file": "profiles/jonathan_herzog/rfc6278.txt",
+    "url": "https://www.rfc-editor.org/rfc/rfc6278.txt",
+    "status": 200,
+    "bytes": 36593,
+    "sha256": "ea0d78703bcf127e177b2557e626ae27d863f5083217961a04bb0f8d2d880eb5",
+    "fetched_utc": "2026-12-29T12:17:23.708213+00:00"
+  },
+  {
+    "file": "profiles/jonathan_herzog/wikidata_herzog.json",
+    "url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Jonathan+Herzog&language=en&format=json",
+    "status": 200,
+    "bytes": 561,
+    "sha256": "88345a45178f722240ccd0f7a15f5fcac42577bb3eaa5972e75490e22eb40ab6",
+    "fetched_utc": "2026-12-29T12:17:25.992143+00:00"
+  }
+]
