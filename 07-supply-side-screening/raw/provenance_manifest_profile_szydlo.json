@@ -1,0 +1,58 @@
+[
+  {
+    "file": "profiles/michael_szydlo/logspacetime03.pdf",
+    "url": "http://www.szydlo.com/logspacetime03.pdf",
+    "status": 200,
+    "bytes": 146018,
+    "sha256": "fe397557b7d8d738e24a07242fcce68d09e0a54b5ba180c7ae9891b06d4b8593",
+    "fetched_utc": "2026-12-29T10:15:09.987888+00:00"
+  },
+  {
+    "file": "profiles/michael_szydlo/szydlo05risk.pdf",
+    "url": "http://www.szydlo.com/szydlo05risk.pdf",
+    "status": 200,
+    "bytes": 151536,
+    "sha256": "141bbc61ec25c824ae8b27d323eac6aa94f2a5fe7ab4cdbf83ae3a6fb73b1e8a",
+    "fetched_utc": "2026-12-29T10:15:11.348928+00:00"
+  },
+  {
+    "file": "profiles/michael_szydlo/sha1fix.pdf",
+    "url": "http://www.szydlo.com/sha1fix.pdf",
+    "status": 200,
+    "bytes": 226602,
+    "sha256": "6280ba9c59558b2127436d6c93f477fb4107f03688a5425ba97e0592baa7913b",
+    "fetched_utc": "2026-12-29T10:15:13.383563+00:00"
+  },
+  {
+    "file": "profiles/michael_szydlo/szydlo2partypass.pdf",
+    "url": "http://www.szydlo.com/szydlo2partypass.pdf",
+    "status": 200,
+    "bytes": 200640,
+    "sha256": "97dd4e3fa775d1ff19993a9352f14e056b3c9e5096b0af5fbfa2a5531cb4b01a",
+    "fetched_utc": "2026-12-29T10:15:14.268005+00:00"
+  },
+  {
+    "file": "profiles/michael_szydlo/wayback_cdx_szydlo.json",
+    "url": "https://web.archive.org/cdx/search/cdx?url=szydlo.com/*&output=json&fl=timestamp,original,statuscode,mimetype&collapse=timestamp:6&limit=200",
+    "status": "ERROR: HTTP Error 503: Service Unavailable",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T10:15:15.024326+00:00"
+  },
+  {
+    "file": "profiles/michael_szydlo/wikidata_szydlo.json",
+    "url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Michael+Gregory+Szydlo&language=en&format=json",
+    "status": 200,
+    "bytes": 551,
+    "sha256": "f2de26e97b7dce240d18ff72acbdae595c00275a3961ff31fc70437fb6cb4487",
+    "fetched_utc": "2026-12-29T10:15:21.117392+00:00"
+  },
+  {
+    "file": "profiles/michael_szydlo/crossref_szydlo.json",
+    "url": "https://api.crossref.org/works?query.author=Michael+Szydlo&rows=40",
+    "status": 200,
+    "bytes": 155189,
+    "sha256": "be63db2f2c69b839791eef48358d1787168dd0b84e087adfa4a181b095ed09f2",
+    "fetched_utc": "2026-12-29T10:15:22.533695+00:00"
+  }
+]

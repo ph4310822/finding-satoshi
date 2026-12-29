@@ -42,11 +42,13 @@ __pycache__/
 !07-supply-side-screening/raw/provenance_manifest.json
 !07-supply-side-screening/raw/provenance_manifest_phase2.json
 !07-supply-side-screening/raw/provenance_manifest_tier_s.json
+!07-supply-side-screening/raw/provenance_manifest_profile_szydlo.json
 !07-supply-side-screening/raw/phase2/
 07-supply-side-screening/raw/phase2/*
 !07-supply-side-screening/raw/phase2/putnam_1989_1993.json
 !07-supply-side-screening/raw/phase2/industrial_patents_1995_2008.json
 07-supply-side-screening/raw/tier_s/
+07-supply-side-screening/raw/profiles/
 07-supply-side-screening/data/stage1_pool.json
 07-supply-side-screening/data/stage1_works.json
 07-supply-side-screening/data/stage1_raw_records.json
