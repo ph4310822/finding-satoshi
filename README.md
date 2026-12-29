@@ -1,6 +1,6 @@
 # Satoshi 研究工作区目录导航
 
-本目录按研究脉络与资料类型整理为五大模块，所有原始文件均已无损归类，未删除任何历史记录。
+本目录按研究脉络与资料类型整理为六大模块，所有原始文件均已无损归类，未删除任何历史记录。
 
 ## 目录总览
 
@@ -11,7 +11,8 @@ satoshi/
 ├── 02-p2p-candidates/                 # 2008 年前 P2P 项目与开发者逐项复核
 ├── 03-phd-directory-audits/           # 1990–2008 欧美高校博士论文库审计与原始快照
 ├── 04-pre2008-oss-and-stylometry/     # 2008 年前开源协作假设、代码盲筛与文体指纹报告
-└── 05-experiments-and-data/           # 实验脚本、原始邮件语料与开源源码样本
+├── 05-experiments-and-data/           # 实验脚本、原始邮件语料与开源源码样本
+└── 06-external-references/            # 外部文章与一手参考资料全文归档
 ```
 
 ---
@@ -82,3 +83,14 @@ satoshi/
 - `wx-source-candidates/` — wxWidgets 候选项目抓取脚本与原始页面
 - `wx-three-audit/` — BitWise / Shinkuro / Difro 源码可得性核查 Wayback 原始数据
 - `github-api/` — GitHub API 原始响应快照
+
+---
+
+## 6. `06-external-references/` — 外部文章与一手参考资料归档
+
+收录中本聪匿名性、反侦查（OpSec）及早期链上/邮件取证相关外部文章及其参考资料全文：
+
+- `README.md` — 外部文章与参考资料总索引
+- `karenz-crypto-stories-04-satoshi-opsec.md` — 《加密故事会④｜中本聪，互联网反侦查大师？》（KarenZ / Foresight News, X Article）
+- `karenz-crypto-stories-03-satoshi-wallet-mystery.md` — 《加密故事会③｜中本聪的钱包之谜：百万枚比特币，真是他的？》
+- `references/` — 《加密故事会④》引用的参考资料归档（Conor Grogan PDF ID 破解、Bitslog 2014、BitcoinTalk WHOIS 与最后发帖、AnonymousSpeech 2008 存档、Business Insider 2014、The Chain Bulletin 2020、Bitcoin Institute 2026 IP 分析、Martti Malmi 邮件关键摘录、Guvnir / Gavin Andresen `alert key` 邮件等）
