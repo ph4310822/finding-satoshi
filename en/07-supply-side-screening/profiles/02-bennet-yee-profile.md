@@ -3,7 +3,7 @@
 > **Language / 语言**: [中文](../../../07-supply-side-screening/profiles/02-bennet-yee-profile.md) | English  
 > **Profile Date**: 2026-12-29  
 > **Screening Tier**: Supply-Side Stage 1–4 + Tier S Deep Audit — **Group 1, Rank #2 (Core Retained Sample)**  
-> **Primary Provenance & Fetch Scripts**: [`provenance_manifest_profile_yee.json`](../../../07-supply-side-screening/raw/provenance_manifest_profile_yee.json) · [`provenance_manifest_tier_s.json`](../../../07-supply-side-screening/raw/provenance_manifest_tier_s.json) · [`profile_yee_fetch.py`](../../../07-supply-side-screening/scripts/profile_yee_fetch.py)  
+> **Primary Provenance & Fetch Scripts**: [`provenance_manifest_profile_yee.json`](../../../07-supply-side-screening/raw/provenance_manifest_profile_yee.json) · [`provenance_manifest_yee_nacl.json`](../../../07-supply-side-screening/raw/provenance_manifest_yee_nacl.json) · [`provenance_manifest_tier_s.json`](../../../07-supply-side-screening/raw/provenance_manifest_tier_s.json) · [`profile_yee_fetch.py`](../../../07-supply-side-screening/scripts/profile_yee_fetch.py) · [`audit_yee_nacl_commits.py`](../../../07-supply-side-screening/scripts/audit_yee_nacl_commits.py)  
 > **Evidentiary Disclaimer**: Built strictly from **publicly accessible, verifiable open-web records**, academic and patent archives, primary CV/PDFs, open-source repositories, and server metadata (zero non-public personal PII, home addresses, or phone numbers). Strictly separates verified primary facts, open gaps, and soft constraints; **never makes or implies any Satoshi Nakamoto identity attribution**.
 
 ---
@@ -127,28 +127,42 @@ Automated measurements across `bennet_yee_home.html`, `bennet_yee_ucsd.html`, `t
 | **UK vs. US Spelling** | **Pure American English**: `color`, `rationalize`, `center`, `minimization`, `anonymizing` (the lone `faeces` on his blog is a verbatim copy-pasted Imperial College London press headline) | Hybrid UK-leaning (`colour`, `favour`, `analyse`, `bloody`) | **Soft tension** (surface trait—low weight under anti-camouflage discipline, never a hard veto) |
 | **Notable Lexical Quirks** | `sanctuary.pdf` splits `cannot` into two words **`can not`** at least 7 times; retains LaTeX-style `` ``...'' `` quotes in HTML; occasional all-lowercase blog notes | Predominantly `cannot` (occasional `can not`); measured formal tone | Logged as baseline context only |
 
+### 5.4 Follow-Up Forensic Audit: 393 Primary Google Native Client Commits (`bsy@google.com`, 2009–2014)
+
+Querying Chromium's official Gitiles API ([`chromium.googlesource.com/native_client/src/native_client`](https://chromium.googlesource.com/native_client/src/native_client); provenance logged in [`provenance_manifest_yee_nacl.json`](../../../07-supply-side-screening/raw/provenance_manifest_yee_nacl.json)) retrieved **all 393 primary open-source commits authored by `bsy@google.com`** (`2009-07-20 23:28:47 UTC` through `2014-01-21 18:08:53 UTC`, including **212 commits during Bitcoin's active `2009-07`–`2011-05` window**), yielding three decisive quantitative findings:
+
+1. **Rigid Silicon Valley UTC-8 Sleep Trough (4–5 Hour Circadian Phase Offset vs. Satoshi!)**:
+   - **`2009-07` to `2011-05` (212 commits)**: **`09:00 – 15:59 UTC` = `0 / 212` (0.0% across 7 consecutive hours!)**;
+   - **Full 5-year span (393 commits)**: **`10:00 – 14:59 UTC` = `0 / 393` (0.00% across 5 full years!)**, with only 1 commit at 09:00 UTC and 3 at 15:00 UTC (`09:00–15:59 UTC` = `4 / 393 = 1.0%`);
+   - **Core Mountain View workday (`17:00 – 01:59 UTC` = 9 AM – 6 PM Pacific)**: **`344 / 393` (87.5%)**, overwhelmingly Mon–Fri (only 14/212 on weekends in 2009–2011);
+   - **Direct Circadian Divergence vs. Satoshi**: Satoshi's canonical sleep trough sits at **`05:00 – 10:59 UTC`**, followed by heavy activity beginning **`12:00 – 15:59 UTC`**. Conversely, Bennet Yee was **still committing code during `05:00 – 08:59 UTC` (`18 / 393`, including 9 commits at 06:00 UTC and 4 at 07:00 UTC — 10 PM–midnight Pacific)** while posting **`0 / 393` during `10:00 – 14:59 UTC`** when Satoshi was actively waking and posting!
+2. **Sustained Full-Time Monthly Commit Cadence (`2009-07` – `2011-05`, 212 commits)**:
+   - `2009-07` (11), `08` (12), `09` (13), `10` (10), `11` (6), `12` (2), `2010-01` (2), `02` (16), `03` (11), `04` (11), `05` (4), `06` (3), `07` (3), `08` (4), `09` (7), `10` (12), `11` (10), `12` (4, including `2010-12-14 19:04 UTC`), `2011-01` (10), `02` (7), `03` (10), `04` (28), `05` (16) — documenting continuous hands-on Google engineering throughout 2009–2011.
+3. **Commit-Message Stylometry Confirms 95.3% Double-Space + 100% US Spelling**:
+   - **Double-space after period across 393 commit messages: `183 / 192` (95.3%!)** — consistent with his homepage (100%) and blog (93.8%);
+   - **Pure American spelling**: `behavior` (5), `initialize` (2), `program` (2), `favor` (2), `defense`, `honor`, `synchronize`; **0 UK spellings**.
+
 ---
 
 ## 6. Balanced Assessment vs. Satoshi Profile (Zero Identity Attribution)
 
 ### 6.1 Hard Conflict Check
-- **Birth-Year Edge Offset (Mild Boundary)**: Primary `cv.pdf` anchors his **1981 National Merit Scholarship** and **June 1986 OSU B.S.**, placing his birth around **1962–1963** (age ~45–46 in 2008)—2–3 years earlier than our 1965–1978 peak window, though well inside the broader plausible 1955–1978 band (**no hard veto**).
-- **Geography & Time Zone**: Continuously based on the **US West Coast (UTC-8)** since 1994, within the valid UTC-8 to UTC+0 Western band.
-- **2008–2011 Public Timeline**: No daily external OSS commit stream audited yet; zero 2008–2011 IACR ePrint submissions; personal blog silent for nearly 10 years after `2008-12-15`.
+- **Birth-Year Edge Offset (Mild Boundary)**: Primary `cv.pdf` anchors his **1981 National Merit Scholarship** and **June 1986 OSU B.S.**, placing his birth around **1962–1963** (age ~45–46 in 2008)—2–3 years earlier than our 1965–1978 peak window, though inside the broader 1955–1978 band (**no hard veto**).
+- **Geography & Primary Circadian Phase Shift (Strong Objective Down-Weighting Signal!)**: While US West UTC-8 lies inside the broad Western band, our new **393-commit `bsy@google.com` NaCl audit** empirically locks his sleep trough to **`09:00 – 15:59 UTC` (`0 / 393` in `10:00–14:59 UTC`)**, shifted **4–5 hours later** than Satoshi's **`05:00 – 10:59 UTC`** trough and `12:00–15:59 UTC` active ramp.
 
 ### 6.2 Major Convergences
-1. **End-to-End E-Cash + Payments + Timestamping + Distributed Systems Pedigree**: Very few individuals combine a **Microsoft *"Untraceable electronic cash"* patent (US 5,768,385)**, USPS cryptographic postage (IBIP), *Anonymous Atomic Transactions* (1996), `EmailFund` payment consulting, a 1997 critique of **Haber & Stornetta (1991)** centralized timestamping, **Google Native Client C/C++ x86 systems engineering**, and **Oasis Labs blockchain finality research**.
+1. **End-to-End E-Cash + Payments + Timestamping + Distributed Systems Pedigree**: Combines a **Microsoft *"Untraceable electronic cash"* patent (US 5,768,385)**, USPS cryptographic postage (IBIP), *Anonymous Atomic Transactions* (1996), `EmailFund` consulting, a 1997 critique of **Haber & Stornetta (1991)** centralized timestamping, **Google Native Client C/C++ x86 engineering**, and **Oasis Labs blockchain finality research**.
 2. **Interdisciplinary Math, Probability & Security Economics**: Dual OSU Math B.S., Erdős number 3 (analytic number theory), probability/Monty Hall security metrology, and *Economics of Identity Theft* / Vickrey auction game theory.
-3. **30-Year Double-Space Habit + Cypherpunk Privacy Ethos**: 93.8%–100% double-space rate sustained into 2026 on Mastodon, CDT anti-key-escrow badge on homepage, and self-described *"Retired Professional Paranoid"*.
+3. **30-Year Double-Space Habit + Cypherpunk Privacy Ethos**: Blog (93.8%), homepage (100%), 393 NaCl commit messages (**95.3%**), and 2026 Mathstodon bio all maintain double spaces after periods; CDT anti-key-escrow badge on homepage.
 4. **Decade-Long Blog Silence Beginning December 2008**: `tamecard.blogspot.com` stopped abruptly after `2008-12-15` for nearly ten years.
 
-### 6.3 Concrete Soft Tensions & Counter-Evidence
-1. **Intense 2008–2010 Google Native Client (NaCl) Full-Time Delivery Window**: Yee was a lead architect of NaCl (**publicly launched December 2008**), **first author of the IEEE S&P May 2009 paper**, and co-author of the **USENIX Security August 2010** follow-up. Shipping a flagship Google x86 browser sandbox and leading top-tier conference publications during the exact 2008 Q4 – 2010 Q3 window while simultaneously solo-engineering Bitcoin 0.1–0.3 in Windows C++ and answering forum threads daily represents a **very heavy concurrent workload tension** (alongside standard Big Tech IP assignment constraints).
-2. **Public Post-2018 Career Pivot into Blockchain (Oasis Labs)**: Whereas Satoshi vanished completely after 2011, Bennet Yee publicly joined Oasis Labs in ~2018 to publish on blockchain bridges and Layer 2 finality under his real name (ambiguous psychologically—consistent with lifelong interest, yet contrasting with Satoshi's total withdrawal from public crypto life).
-3. **Personal Unix/Linux Environment + Pure US English Spelling**: Primary metadata consistently confirms SunOS/GNU Linux workstations and American spelling, diverging on the surface from Satoshi's early MSVC/Windows build artifacts and UK-leaning spelling (treated as soft weights under anti-camouflage discipline).
+### 6.3 Concrete Soft Tensions & Counter-Evidence (Substantially Strengthened by NaCl Audit)
+1. **212 Full-Time Google NaCl Commits (2009–2011) + 4–5 Hour Circadian Phase Offset (Primary New Counter-Evidence)**: Primary Gitiles history confirms both continuous full-time hands-on coding at Google across 2009–2011 (on top of IEEE S&P 2009 first authorship & USENIX Security 2010) AND a rigid Mountain View UTC-8 circadian profile (`10:00–14:59 UTC = 0/393`; `05:00–08:59 UTC = 18/393`) out of phase with Satoshi's `05:00–11:00 UTC` trough;
+2. **Public Post-2018 Career Pivot into Blockchain (Oasis Labs)**: Contrasts with Satoshi's total withdrawal from public crypto life after 2011;
+3. **Personal Unix/Linux Environment + 100% American Spelling**: Confirmed across homepage, blog, PDFs, and all 393 commit messages (0 UK spellings).
 
 ### 6.4 Open Gaps
-- Granular commit-timestamp audit of `bsy@google.com` in the public Chromium / Native Client SVN/Git mirror (2008–2011) to test UTC activity overlap directly against Satoshi's posting/commit windows (analogous to our Profile #07 GoldenCheetah audit).
-- Exact birth date and filing dates of 2003–2016 Google security patents/internal reports.
+- Pre-open-source internal NaCl commits (`2008-01` to `2009-06`; public Gitiles history begins `2009-07-20`);
+- Exact birth date.
 
-> **Overall Standing**: Dr. Bennet S. Yee possesses arguably the **broadest direct technical-stack convergence in our entire 4,960-person supply-side pool** (untraceable e-cash patent + Haber & Stornetta timestamping critique + distributed transactions + cross-platform C/C++ x86 + analytic number theory/probability) combined with a striking 94%–100% double-space habit—offset by concrete workload and boundary tensions (**2008–2010 Google NaCl first-author launch sprint** and **~1962–1963 birth-year edge**). Retained in **Group 1** as a high-value analytical dossier with **zero identity attribution**.
+> **Overall Standing (Updated Post-NaCl 393-Commit Audit)**: Dr. Bennet S. Yee retains the **broadest capability-stack match in our entire 4,960-person pool** (untraceable e-cash patent + Haber & Stornetta critique + C/C++ x86 + 95% double-space habit), but our new **393-commit `bsy@google.com` Gitiles audit** establishes **212 full-time 2009–2011 Google commits** plus a **4–5 hour circadian phase offset (`10:00–14:59 UTC = 0/393`)** vs. Satoshi. Accordingly, he is objectively adjusted from Group 1 Rank #2 to **Group 1B / Group 2 Borderline** (clearly below **Profile #01 Dr. Michael Szydlo**), with **zero identity attribution**.

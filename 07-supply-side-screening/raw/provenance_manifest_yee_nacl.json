@@ -1,0 +1,18 @@
+[
+  {
+    "file": "profiles/bennet_yee/nacl_gitiles_google_p1.json",
+    "url": "https://chromium.googlesource.com/native_client/src/native_client/+log/HEAD?format=JSON&n=500&author=bsy%40google.com",
+    "status": 200,
+    "bytes": 452366,
+    "sha256": "9a1b6ee3a9c409e8109df90939b9b83af235410d2887f40d7cbe55ac9aecf62c",
+    "fetched_utc": "2026-12-29T12:59:08.219282+00:00"
+  },
+  {
+    "file": "profiles/bennet_yee/nacl_gitiles_chromium_p1.json",
+    "url": "https://chromium.googlesource.com/native_client/src/native_client/+log/HEAD?format=JSON&n=500&author=bsy%40chromium.org",
+    "status": 200,
+    "bytes": 21,
+    "sha256": "ace1f9a0bd1882a8e135dc8608780b84c55c2125eba163974fe9ba6a94184c3d",
+    "fetched_utc": "2026-12-29T12:59:11.231168+00:00"
+  }
+]
