@@ -37,10 +37,16 @@ __pycache__/
 05-experiments-and-data/wx-three-audit/raw/
 
 # Re-downloadable raw API/HTML snapshots & large derived JSON blobs in 07-supply-side-screening
-# (provenance_manifest.json, scripts, summary JSONs, CSVs, and all reports remain tracked)
+# (provenance_manifest*.json, curated Phase 2 JSON seeds, scripts, summary JSONs, CSVs, and all reports remain tracked)
 07-supply-side-screening/raw/*
 !07-supply-side-screening/raw/provenance_manifest.json
+!07-supply-side-screening/raw/provenance_manifest_phase2.json
+!07-supply-side-screening/raw/phase2/
+07-supply-side-screening/raw/phase2/*
+!07-supply-side-screening/raw/phase2/putnam_1989_1993.json
+!07-supply-side-screening/raw/phase2/industrial_patents_1995_2008.json
 07-supply-side-screening/data/stage1_pool.json
 07-supply-side-screening/data/stage1_works.json
 07-supply-side-screening/data/stage1_raw_records.json
 07-supply-side-screening/data/stage2_filtered.json
+07-supply-side-screening/data/phase2_expansion_pool.json

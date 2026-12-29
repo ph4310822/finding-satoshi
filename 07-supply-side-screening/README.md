@@ -22,6 +22,8 @@
 | [reports/stage2-hard-filter-and-vanishing-nodes.md](reports/stage2-hard-filter-and-vanishing-nodes.md) | **Stage 2 报告**：Putnam 交集校准、硬字段分层漏斗与 MIT 工程硕士盲区发现 |
 | [reports/stage3-cross-tagging-and-shortlist.md](reports/stage3-cross-tagging-and-shortlist.md) | **Stage 3 报告**：硬排除/同名撞人清洗与 Top 10 净新增短名单 |
 | [reports/stage4-dossier-verification.md](reports/stage4-dossier-verification.md) | **Stage 4 最终核验报告**：Top 10 一手档案、Tier S/A 分级与后续扩容方向 |
+| [reports/phase2-blind-spot-expansion-report.md](reports/phase2-blind-spot-expansion-report.md) | **Phase 2 盲区扩容报告**：Cambridge `UCAM-CL-TR`（591 份）、UC Berkeley `1990–2008`（2,695 份）、Putnam `1989–1993` 缺失波峰与工业界 ECC/电子现金专利池（合并总池 **4,960 人**，新增 **5 名 Tier S + 7 名 Tier A** 净新增档案） |
+| [data/phase2_expansion_pool.csv](data/phase2_expansion_pool.csv) / [phase2_shortlist.csv](data/phase2_shortlist.csv) | Phase 2 扩容数据池与 15 名一手核验短名单 |
 
 ## 执行进度
 
@@ -30,3 +32,4 @@
 - [x] Stage 2：硬字段过滤与「学术消失节点」分层（444 名核心优先池 / 398 净新增）
 - [x] Stage 3：能力交叉打标、同名/硬排除清洗与短名单输出（34 人核验 → Top 10）
 - [x] Stage 4：Top 10 一手档案核验与最终报告（4 名 Tier S + 3 名 Tier A 净新增高契合样本）
+- [x] Phase 2 盲区扩容：剑桥/伯克利技术报告 + Putnam 1989–1993 + 工业界专利集群（总池扩至 **4,960 人**；新增 5 名 Tier S + 7 名 Tier A 净新增样本）

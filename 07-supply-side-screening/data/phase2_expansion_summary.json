@@ -1,0 +1,29 @@
+{
+  "cambridge_tr_1988_2008_scanned": 591,
+  "cambridge_tr_topic_matched": 59,
+  "berkeley_tr_1990_2008_scanned": 2695,
+  "berkeley_tr_topic_matched": 33,
+  "mit_p2_topic_matched": 0,
+  "putnam_89_93_entries": 73,
+  "industrial_patent_clusters": 7,
+  "total_phase2_works": 172,
+  "total_phase2_unique_persons": 182,
+  "net_new_vs_stage1": 96,
+  "net_new_vs_existing_repo": 140,
+  "stage1_x_phase2_overlaps": 86,
+  "combined_stage1_plus_phase2_unique_persons": 4960,
+  "tier_counts": {
+    "P2_TIER1_CROSS_CHANNEL_OR_PATENT": 81,
+    "P2_TIER2_BLINDSPOT_HIGH_SIGNAL": 7,
+    "P2_TIER3_RESERVE": 72,
+    "P2_NEEDS_INITIAL_DISAMBIG": 5,
+    "P2_CONTROL_KNOWN_OR_PROLIFIC": 16,
+    "P2_EXCLUDED_AGE": 1
+  },
+  "persons_by_p2_channel": {
+    "E1_BERKELEY_TR": 56,
+    "E2_PUTNAM_89_93": 46,
+    "E3_IND_PATENTS": 20,
+    "E1_CAMBRIDGE_TR": 62
+  }
+}

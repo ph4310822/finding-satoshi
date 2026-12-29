@@ -1,0 +1,786 @@
+[
+  {
+    "file": "phase2/uw_ecash.json",
+    "url": "https://uwspace.uwaterloo.ca/server/api/discover/search/objects?query=electronic+cash+OR+digital+cash+OR+micropayment+OR+blind+signature+OR+payment&size=100&dsoType=ITEM",
+    "status": 200,
+    "bytes": 7654,
+    "sha256": "4cef5ccc18ab4a4028c0e9ab75b5ff471d3065d01fd4be428c515d7fada2a1ef",
+    "fetched_utc": "2026-12-29T09:19:06.946988+00:00"
+  },
+  {
+    "file": "phase2/uw_ecc_crypto.json",
+    "url": "https://uwspace.uwaterloo.ca/server/api/discover/search/objects?query=elliptic+curve+OR+timestamping+OR+hash+function+OR+digital+signature+OR+merkle&size=100&dsoType=ITEM",
+    "status": 200,
+    "bytes": 7655,
+    "sha256": "88aa331c4755d40949666cacfa4f0169d72a87b947314a5276b441ecacc9435d",
+    "fetched_utc": "2026-12-29T09:19:09.241650+00:00"
+  },
+  {
+    "file": "phase2/uw_p2p_byz.json",
+    "url": "https://uwspace.uwaterloo.ca/server/api/discover/search/objects?query=peer-to-peer+OR+distributed+hash+OR+byzantine+OR+anonymity+OR+mixnet+OR+onion+routing&size=100&dsoType=ITEM",
+    "status": 200,
+    "bytes": 7655,
+    "sha256": "aeb9b167d7113602e65476947fc28b1415f1d001325aa8d420f4df9761eaa0e1",
+    "fetched_utc": "2026-12-29T09:19:11.306967+00:00"
+  },
+  {
+    "file": "phase2/uw_prob_game.json",
+    "url": "https://uwspace.uwaterloo.ca/server/api/discover/search/objects?query=random+walk+OR+game+theory+OR+auction+OR+mechanism+design+OR+cryptographic+protocol&size=100&dsoType=ITEM",
+    "status": 200,
+    "bytes": 7655,
+    "sha256": "1d729e376eba553f52927295821c413ef514eeafe8727c5c58dcf9c079928de8",
+    "fetched_utc": "2026-12-29T09:19:13.403595+00:00"
+  },
+  {
+    "file": "phase2/cambridge_tr_index.html",
+    "url": "https://www.cl.cam.ac.uk/techreports/",
+    "status": 200,
+    "bytes": 10301,
+    "sha256": "6317c90688f359e5fcc610c9f55533be023ebbe290e3316021a017eb152e565f",
+    "fetched_utc": "2026-12-29T09:19:15.481602+00:00"
+  },
+  {
+    "file": "phase2/berkeley_tr_1990.html",
+    "url": "https://www2.eecs.berkeley.edu/Pubs/TechRpts/1990/",
+    "status": 200,
+    "bytes": 120937,
+    "sha256": "236688c64fed0590cb6af0fcfcc89842f18c72d75c06af5a4dd451aec72f8d31",
+    "fetched_utc": "2026-12-29T09:19:17.101417+00:00"
+  },
+  {
+    "file": "phase2/berkeley_tr_1991.html",
+    "url": "https://www2.eecs.berkeley.edu/Pubs/TechRpts/1991/",
+    "status": 200,
+    "bytes": 120205,
+    "sha256": "75e235b8d70da527b4b070a1ee287c086610075fcc5b0e83c25180d1e5db5cdf",
+    "fetched_utc": "2026-12-29T09:19:18.953386+00:00"
+  },
+  {
+    "file": "phase2/berkeley_tr_1992.html",
+    "url": "https://www2.eecs.berkeley.edu/Pubs/TechRpts/1992/",
+    "status": 200,
+    "bytes": 126707,
+    "sha256": "37dfd72e95f1a38f718049675b1c202c7e70f83eff2b5b575f834e855584f3fc",
+    "fetched_utc": "2026-12-29T09:19:20.089122+00:00"
+  },
+  {
+    "file": "phase2/berkeley_tr_1993.html",
+    "url": "https://www2.eecs.berkeley.edu/Pubs/TechRpts/1993/",
+    "status": 200,
+    "bytes": 118818,
+    "sha256": "cdf91d01747ab03fad7d9e0ac18d9420ce50f8a7e520c94066c9a80f42cda6aa",
+    "fetched_utc": "2026-12-29T09:19:21.023357+00:00"
+  },
+  {
+    "file": "phase2/berkeley_tr_1994.html",
+    "url": "https://www2.eecs.berkeley.edu/Pubs/TechRpts/1994/",
+    "status": 200,
+    "bytes": 121593,
+    "sha256": "da78feba3716195bb00adb0e2d3c541d387dec4302bbab7570e37ae36817cc91",
+    "fetched_utc": "2026-12-29T09:19:21.960187+00:00"
+  },
+  {
+    "file": "phase2/berkeley_tr_1995.html",
+    "url": "https://www2.eecs.berkeley.edu/Pubs/TechRpts/1995/",
+    "status": 200,
+    "bytes": 116883,
+    "sha256": "125c6a930632f03de74c2399513aa070d85150f077533527ef1c129ebe68497b",
+    "fetched_utc": "2026-12-29T09:19:22.942708+00:00"
+  },
+  {
+    "file": "phase2/berkeley_tr_1996.html",
+    "url": "https://www2.eecs.berkeley.edu/Pubs/TechRpts/1996/",
+    "status": 200,
+    "bytes": 114384,
+    "sha256": "5f8c8a0c0fe36aa763898577988db6b4da4f8b1b14c2ce3c49efcd817cb38d1a",
+    "fetched_utc": "2026-12-29T09:19:23.882812+00:00"
+  },
+  {
+    "file": "phase2/berkeley_tr_1997.html",
+    "url": "https://www2.eecs.berkeley.edu/Pubs/TechRpts/1997/",
+    "status": 200,
+    "bytes": 116001,
+    "sha256": "8137a07d5814fc2c8a200c603e87402104d4e237ac8f8f93de7f4887c675423f",
+    "fetched_utc": "2026-12-29T09:19:24.914415+00:00"
+  },
+  {
+    "file": "phase2/berkeley_tr_1998.html",
+    "url": "https://www2.eecs.berkeley.edu/Pubs/TechRpts/1998/",
+    "status": 200,
+    "bytes": 114719,
+    "sha256": "41c06d9049045702c4c5383f5c25763a0ee349d7939ba247716d57520340c11e",
+    "fetched_utc": "2026-12-29T09:19:25.966323+00:00"
+  },
+  {
+    "file": "phase2/berkeley_tr_1999.html",
+    "url": "https://www2.eecs.berkeley.edu/Pubs/TechRpts/1999/",
+    "status": 200,
+    "bytes": 115163,
+    "sha256": "e2514ed012b6f1f2ca55d0756662476dee9850d456ec7460518823bfebebeab8",
+    "fetched_utc": "2026-12-29T09:19:27.009325+00:00"
+  },
+  {
+    "file": "phase2/berkeley_tr_2000.html",
+    "url": "https://www2.eecs.berkeley.edu/Pubs/TechRpts/2000/",
+    "status": 200,
+    "bytes": 109143,
+    "sha256": "113e87a2cc92e87db034f4a1b76641e7327583118692f917aa1068f2e3fabe07",
+    "fetched_utc": "2026-12-29T09:19:28.091253+00:00"
+  },
+  {
+    "file": "phase2/berkeley_tr_2001.html",
+    "url": "https://www2.eecs.berkeley.edu/Pubs/TechRpts/2001/",
+    "status": 200,
+    "bytes": 105915,
+    "sha256": "708c250fc62b6ab9ecef2bb2ff2f22e2fd628201a74f3f7d2ddc835a7a1aede2",
+    "fetched_utc": "2026-12-29T09:19:29.133751+00:00"
+  },
+  {
+    "file": "phase2/berkeley_tr_2002.html",
+    "url": "https://www2.eecs.berkeley.edu/Pubs/TechRpts/2002/",
+    "status": 200,
+    "bytes": 107948,
+    "sha256": "9ab308d46169771922213f2f88a881a3fe419955f27be526f670496d83b153bd",
+    "fetched_utc": "2026-12-29T09:19:30.156826+00:00"
+  },
+  {
+    "file": "phase2/berkeley_tr_2003.html",
+    "url": "https://www2.eecs.berkeley.edu/Pubs/TechRpts/2003/",
+    "status": 200,
+    "bytes": 115629,
+    "sha256": "2e11f70876854e792dd92929e05db0ef78932319efc2d80d405d4071fc2473f2",
+    "fetched_utc": "2026-12-29T09:19:31.211269+00:00"
+  },
+  {
+    "file": "phase2/berkeley_tr_2004.html",
+    "url": "https://www2.eecs.berkeley.edu/Pubs/TechRpts/2004/",
+    "status": 200,
+    "bytes": 112491,
+    "sha256": "eb5afde06ab96f28b35528fb79fb52692b262a6a95453686bfc98d56a0302dd5",
+    "fetched_utc": "2026-12-29T09:19:32.411309+00:00"
+  },
+  {
+    "file": "phase2/berkeley_tr_2005.html",
+    "url": "https://www2.eecs.berkeley.edu/Pubs/TechRpts/2005/",
+    "status": 200,
+    "bytes": 108960,
+    "sha256": "e1e5c481805467687e7aff1863c8f99b9eff202fa30def458cdb99688d72a176",
+    "fetched_utc": "2026-12-29T09:19:33.355195+00:00"
+  },
+  {
+    "file": "phase2/berkeley_tr_2006.html",
+    "url": "https://www2.eecs.berkeley.edu/Pubs/TechRpts/2006/",
+    "status": 200,
+    "bytes": 126622,
+    "sha256": "d91e02584c9c3ee5e5065badf84526719fb6507a3318ce832c1eee48370a8a7a",
+    "fetched_utc": "2026-12-29T09:19:34.348630+00:00"
+  },
+  {
+    "file": "phase2/berkeley_tr_2007.html",
+    "url": "https://www2.eecs.berkeley.edu/Pubs/TechRpts/2007/",
+    "status": 200,
+    "bytes": 123147,
+    "sha256": "9f69e92b03e391caad51ac5f459bd451a980f17dcf7777709d55a34da059a7aa",
+    "fetched_utc": "2026-12-29T09:19:35.393677+00:00"
+  },
+  {
+    "file": "phase2/berkeley_tr_2008.html",
+    "url": "https://www2.eecs.berkeley.edu/Pubs/TechRpts/2008/",
+    "status": 200,
+    "bytes": 124321,
+    "sha256": "b3f44bd1707813d0db2efda3459b51521dc476a87c9ebc867bf8688fa87ac558",
+    "fetched_utc": "2026-12-29T09:19:36.446649+00:00"
+  },
+  {
+    "file": "phase2/cmu_tr_1990.html",
+    "url": "https://reports-archive.adm.cs.cmu.edu/cs1990.html",
+    "status": "ERROR: <urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T09:19:37.496406+00:00"
+  },
+  {
+    "file": "phase2/cmu_tr_1991.html",
+    "url": "https://reports-archive.adm.cs.cmu.edu/cs1991.html",
+    "status": "ERROR: <urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T09:19:41.645456+00:00"
+  },
+  {
+    "file": "phase2/cmu_tr_1992.html",
+    "url": "https://reports-archive.adm.cs.cmu.edu/cs1992.html",
+    "status": "ERROR: <urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T09:19:44.904941+00:00"
+  },
+  {
+    "file": "phase2/cmu_tr_1993.html",
+    "url": "https://reports-archive.adm.cs.cmu.edu/cs1993.html",
+    "status": "ERROR: <urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T09:19:48.160083+00:00"
+  },
+  {
+    "file": "phase2/cmu_tr_1994.html",
+    "url": "https://reports-archive.adm.cs.cmu.edu/cs1994.html",
+    "status": "ERROR: <urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T09:19:58.921591+00:00"
+  },
+  {
+    "file": "phase2/cmu_tr_1995.html",
+    "url": "https://reports-archive.adm.cs.cmu.edu/cs1995.html",
+    "status": "ERROR: <urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T09:20:02.189088+00:00"
+  },
+  {
+    "file": "phase2/cmu_tr_1996.html",
+    "url": "https://reports-archive.adm.cs.cmu.edu/cs1996.html",
+    "status": "ERROR: <urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T09:20:05.471116+00:00"
+  },
+  {
+    "file": "phase2/cmu_tr_1997.html",
+    "url": "https://reports-archive.adm.cs.cmu.edu/cs1997.html",
+    "status": "ERROR: <urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T09:20:08.866695+00:00"
+  },
+  {
+    "file": "phase2/cmu_tr_1998.html",
+    "url": "https://reports-archive.adm.cs.cmu.edu/cs1998.html",
+    "status": "ERROR: <urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T09:20:12.128795+00:00"
+  },
+  {
+    "file": "phase2/cmu_tr_1999.html",
+    "url": "https://reports-archive.adm.cs.cmu.edu/cs1999.html",
+    "status": "ERROR: <urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T09:20:15.390368+00:00"
+  },
+  {
+    "file": "phase2/cmu_tr_2000.html",
+    "url": "https://reports-archive.adm.cs.cmu.edu/cs2000.html",
+    "status": "ERROR: <urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T09:20:18.663739+00:00"
+  },
+  {
+    "file": "phase2/cmu_tr_2001.html",
+    "url": "https://reports-archive.adm.cs.cmu.edu/cs2001.html",
+    "status": "ERROR: <urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T09:20:21.947486+00:00"
+  },
+  {
+    "file": "phase2/cmu_tr_2002.html",
+    "url": "https://reports-archive.adm.cs.cmu.edu/cs2002.html",
+    "status": "ERROR: <urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T09:20:25.210915+00:00"
+  },
+  {
+    "file": "phase2/cmu_tr_2003.html",
+    "url": "https://reports-archive.adm.cs.cmu.edu/cs2003.html",
+    "status": "ERROR: <urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T09:20:36.457975+00:00"
+  },
+  {
+    "file": "phase2/cmu_tr_2004.html",
+    "url": "https://reports-archive.adm.cs.cmu.edu/cs2004.html",
+    "status": "ERROR: <urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T09:20:39.719597+00:00"
+  },
+  {
+    "file": "phase2/cmu_tr_2005.html",
+    "url": "https://reports-archive.adm.cs.cmu.edu/cs2005.html",
+    "status": "ERROR: <urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T09:20:42.984981+00:00"
+  },
+  {
+    "file": "phase2/cmu_tr_2006.html",
+    "url": "https://reports-archive.adm.cs.cmu.edu/cs2006.html",
+    "status": "ERROR: <urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T09:20:46.260683+00:00"
+  },
+  {
+    "file": "phase2/cmu_tr_2007.html",
+    "url": "https://reports-archive.adm.cs.cmu.edu/cs2007.html",
+    "status": "ERROR: <urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T09:20:49.526949+00:00"
+  },
+  {
+    "file": "phase2/cmu_tr_2008.html",
+    "url": "https://reports-archive.adm.cs.cmu.edu/cs2008.html",
+    "status": "ERROR: <urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T09:20:52.789500+00:00"
+  },
+  {
+    "file": "phase2/stanford_ilpubs_all.html",
+    "url": "http://ilpubs.stanford.edu:8090/view/year/",
+    "status": "ERROR: HTTP Error 502: Bad Gateway",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T09:20:56.050903+00:00"
+  },
+  {
+    "file": "phase2/stanford_ilpubs_1995.html",
+    "url": "http://ilpubs.stanford.edu:8090/view/year/1995.html",
+    "status": "ERROR: HTTP Error 502: Bad Gateway",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T09:20:59.636522+00:00"
+  },
+  {
+    "file": "phase2/stanford_ilpubs_1996.html",
+    "url": "http://ilpubs.stanford.edu:8090/view/year/1996.html",
+    "status": "ERROR: HTTP Error 502: Bad Gateway",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T09:21:02.851706+00:00"
+  },
+  {
+    "file": "phase2/stanford_ilpubs_1997.html",
+    "url": "http://ilpubs.stanford.edu:8090/view/year/1997.html",
+    "status": "ERROR: HTTP Error 502: Bad Gateway",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T09:21:06.062303+00:00"
+  },
+  {
+    "file": "phase2/stanford_ilpubs_1998.html",
+    "url": "http://ilpubs.stanford.edu:8090/view/year/1998.html",
+    "status": "ERROR: HTTP Error 502: Bad Gateway",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T09:21:09.272170+00:00"
+  },
+  {
+    "file": "phase2/stanford_ilpubs_1999.html",
+    "url": "http://ilpubs.stanford.edu:8090/view/year/1999.html",
+    "status": "ERROR: HTTP Error 502: Bad Gateway",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T09:21:12.483711+00:00"
+  },
+  {
+    "file": "phase2/stanford_ilpubs_2000.html",
+    "url": "http://ilpubs.stanford.edu:8090/view/year/2000.html",
+    "status": "ERROR: HTTP Error 502: Bad Gateway",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T09:21:15.695310+00:00"
+  },
+  {
+    "file": "phase2/stanford_ilpubs_2001.html",
+    "url": "http://ilpubs.stanford.edu:8090/view/year/2001.html",
+    "status": "ERROR: HTTP Error 502: Bad Gateway",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T09:21:18.916339+00:00"
+  },
+  {
+    "file": "phase2/stanford_ilpubs_2002.html",
+    "url": "http://ilpubs.stanford.edu:8090/view/year/2002.html",
+    "status": "ERROR: HTTP Error 502: Bad Gateway",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T09:21:22.151658+00:00"
+  },
+  {
+    "file": "phase2/stanford_ilpubs_2003.html",
+    "url": "http://ilpubs.stanford.edu:8090/view/year/2003.html",
+    "status": "ERROR: HTTP Error 502: Bad Gateway",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T09:21:25.376931+00:00"
+  },
+  {
+    "file": "phase2/stanford_ilpubs_2004.html",
+    "url": "http://ilpubs.stanford.edu:8090/view/year/2004.html",
+    "status": "ERROR: HTTP Error 502: Bad Gateway",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T09:21:28.597024+00:00"
+  },
+  {
+    "file": "phase2/stanford_ilpubs_2005.html",
+    "url": "http://ilpubs.stanford.edu:8090/view/year/2005.html",
+    "status": "ERROR: HTTP Error 502: Bad Gateway",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T09:21:31.810218+00:00"
+  },
+  {
+    "file": "phase2/stanford_ilpubs_2006.html",
+    "url": "http://ilpubs.stanford.edu:8090/view/year/2006.html",
+    "status": "ERROR: HTTP Error 502: Bad Gateway",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T09:21:42.572623+00:00"
+  },
+  {
+    "file": "phase2/stanford_ilpubs_2007.html",
+    "url": "http://ilpubs.stanford.edu:8090/view/year/2007.html",
+    "status": "ERROR: HTTP Error 502: Bad Gateway",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T09:21:45.795860+00:00"
+  },
+  {
+    "file": "phase2/stanford_ilpubs_2008.html",
+    "url": "http://ilpubs.stanford.edu:8090/view/year/2008.html",
+    "status": "ERROR: HTTP Error 502: Bad Gateway",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T09:21:49.006888+00:00"
+  },
+  {
+    "file": "phase2/cambridge_UCAM_CL_TR.bib",
+    "url": "https://www.cl.cam.ac.uk/techreports/UCAM-CL-TR.bib",
+    "status": 200,
+    "bytes": 2324089,
+    "sha256": "bd4701813843ed76b1b6df98152d566dfa6430bbc7ffcbd9da1198b43caecf42",
+    "fetched_utc": "2026-12-29T09:22:32.333124+00:00"
+  },
+  {
+    "file": "phase2/waterloo_cacr_index.html",
+    "url": "https://cacr.uwaterloo.ca/techreports/",
+    "status": "ERROR: HTTP Error 403: Forbidden",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T09:22:36.677686+00:00"
+  },
+  {
+    "file": "phase2/waterloo_cacr_1995.html",
+    "url": "https://cacr.uwaterloo.ca/techreports/tech_reports1995.html",
+    "status": "ERROR: HTTP Error 403: Forbidden",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T09:22:38.800670+00:00"
+  },
+  {
+    "file": "phase2/waterloo_cacr_1996.html",
+    "url": "https://cacr.uwaterloo.ca/techreports/tech_reports1996.html",
+    "status": "ERROR: HTTP Error 403: Forbidden",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T09:22:40.325159+00:00"
+  },
+  {
+    "file": "phase2/waterloo_cacr_1997.html",
+    "url": "https://cacr.uwaterloo.ca/techreports/tech_reports1997.html",
+    "status": "ERROR: HTTP Error 403: Forbidden",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T09:22:41.888978+00:00"
+  },
+  {
+    "file": "phase2/waterloo_cacr_1998.html",
+    "url": "https://cacr.uwaterloo.ca/techreports/tech_reports1998.html",
+    "status": "ERROR: HTTP Error 403: Forbidden",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T09:22:43.456750+00:00"
+  },
+  {
+    "file": "phase2/waterloo_cacr_1999.html",
+    "url": "https://cacr.uwaterloo.ca/techreports/tech_reports1999.html",
+    "status": "ERROR: HTTP Error 403: Forbidden",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T09:22:45.409040+00:00"
+  },
+  {
+    "file": "phase2/waterloo_cacr_2000.html",
+    "url": "https://cacr.uwaterloo.ca/techreports/tech_reports2000.html",
+    "status": "ERROR: HTTP Error 403: Forbidden",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T09:22:47.132015+00:00"
+  },
+  {
+    "file": "phase2/waterloo_cacr_2001.html",
+    "url": "https://cacr.uwaterloo.ca/techreports/tech_reports2001.html",
+    "status": "ERROR: HTTP Error 403: Forbidden",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T09:22:48.700439+00:00"
+  },
+  {
+    "file": "phase2/waterloo_cacr_2002.html",
+    "url": "https://cacr.uwaterloo.ca/techreports/tech_reports2002.html",
+    "status": "ERROR: HTTP Error 403: Forbidden",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T09:22:50.272853+00:00"
+  },
+  {
+    "file": "phase2/waterloo_cacr_2003.html",
+    "url": "https://cacr.uwaterloo.ca/techreports/tech_reports2003.html",
+    "status": "ERROR: HTTP Error 403: Forbidden",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T09:22:51.878400+00:00"
+  },
+  {
+    "file": "phase2/waterloo_cacr_2004.html",
+    "url": "https://cacr.uwaterloo.ca/techreports/tech_reports2004.html",
+    "status": "ERROR: HTTP Error 403: Forbidden",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T09:22:53.010842+00:00"
+  },
+  {
+    "file": "phase2/waterloo_cacr_2005.html",
+    "url": "https://cacr.uwaterloo.ca/techreports/tech_reports2005.html",
+    "status": "ERROR: HTTP Error 403: Forbidden",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T09:22:54.059063+00:00"
+  },
+  {
+    "file": "phase2/waterloo_cacr_2006.html",
+    "url": "https://cacr.uwaterloo.ca/techreports/tech_reports2006.html",
+    "status": "ERROR: HTTP Error 403: Forbidden",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T09:22:55.106640+00:00"
+  },
+  {
+    "file": "phase2/waterloo_cacr_2007.html",
+    "url": "https://cacr.uwaterloo.ca/techreports/tech_reports2007.html",
+    "status": "ERROR: HTTP Error 403: Forbidden",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T09:22:56.183784+00:00"
+  },
+  {
+    "file": "phase2/waterloo_cacr_2008.html",
+    "url": "https://cacr.uwaterloo.ca/techreports/tech_reports2008.html",
+    "status": "ERROR: HTTP Error 403: Forbidden",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T09:22:57.432971+00:00"
+  },
+  {
+    "file": "phase2/cmu_http_tr_1990.html",
+    "url": "http://reports-archive.adm.cs.cmu.edu/cs1990.html",
+    "status": "ERROR: HTTP Error 502: Bad Gateway",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T09:22:58.499883+00:00"
+  },
+  {
+    "file": "phase2/cmu_http_tr_1991.html",
+    "url": "http://reports-archive.adm.cs.cmu.edu/cs1991.html",
+    "status": "ERROR: HTTP Error 502: Bad Gateway",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T09:23:01.706996+00:00"
+  },
+  {
+    "file": "phase2/cmu_http_tr_1992.html",
+    "url": "http://reports-archive.adm.cs.cmu.edu/cs1992.html",
+    "status": "ERROR: HTTP Error 502: Bad Gateway",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T09:23:04.918463+00:00"
+  },
+  {
+    "file": "phase2/cmu_http_tr_1993.html",
+    "url": "http://reports-archive.adm.cs.cmu.edu/cs1993.html",
+    "status": "ERROR: HTTP Error 502: Bad Gateway",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T09:23:08.126997+00:00"
+  },
+  {
+    "file": "phase2/cmu_http_tr_1994.html",
+    "url": "http://reports-archive.adm.cs.cmu.edu/cs1994.html",
+    "status": "ERROR: HTTP Error 502: Bad Gateway",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T09:23:11.971916+00:00"
+  },
+  {
+    "file": "phase2/cmu_http_tr_1995.html",
+    "url": "http://reports-archive.adm.cs.cmu.edu/cs1995.html",
+    "status": "ERROR: HTTP Error 502: Bad Gateway",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T09:23:15.892504+00:00"
+  },
+  {
+    "file": "phase2/cmu_http_tr_1996.html",
+    "url": "http://reports-archive.adm.cs.cmu.edu/cs1996.html",
+    "status": "ERROR: HTTP Error 502: Bad Gateway",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T09:23:19.115374+00:00"
+  },
+  {
+    "file": "phase2/cmu_http_tr_1997.html",
+    "url": "http://reports-archive.adm.cs.cmu.edu/cs1997.html",
+    "status": "ERROR: HTTP Error 502: Bad Gateway",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T09:23:22.330811+00:00"
+  },
+  {
+    "file": "phase2/cmu_http_tr_1998.html",
+    "url": "http://reports-archive.adm.cs.cmu.edu/cs1998.html",
+    "status": "ERROR: HTTP Error 502: Bad Gateway",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T09:23:32.928347+00:00"
+  },
+  {
+    "file": "phase2/cmu_http_tr_1999.html",
+    "url": "http://reports-archive.adm.cs.cmu.edu/cs1999.html",
+    "status": "ERROR: HTTP Error 502: Bad Gateway",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T09:23:36.154652+00:00"
+  },
+  {
+    "file": "phase2/cmu_http_tr_2000.html",
+    "url": "http://reports-archive.adm.cs.cmu.edu/cs2000.html",
+    "status": "ERROR: HTTP Error 502: Bad Gateway",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T09:23:39.416648+00:00"
+  },
+  {
+    "file": "phase2/cmu_http_tr_2001.html",
+    "url": "http://reports-archive.adm.cs.cmu.edu/cs2001.html",
+    "status": "ERROR: HTTP Error 502: Bad Gateway",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T09:23:42.637914+00:00"
+  },
+  {
+    "file": "phase2/cmu_http_tr_2002.html",
+    "url": "http://reports-archive.adm.cs.cmu.edu/cs2002.html",
+    "status": "ERROR: HTTP Error 502: Bad Gateway",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T09:23:45.852294+00:00"
+  },
+  {
+    "file": "phase2/cmu_http_tr_2003.html",
+    "url": "http://reports-archive.adm.cs.cmu.edu/cs2003.html",
+    "status": "ERROR: HTTP Error 502: Bad Gateway",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T09:23:49.522690+00:00"
+  },
+  {
+    "file": "phase2/cmu_http_tr_2004.html",
+    "url": "http://reports-archive.adm.cs.cmu.edu/cs2004.html",
+    "status": "ERROR: HTTP Error 502: Bad Gateway",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T09:23:52.771214+00:00"
+  },
+  {
+    "file": "phase2/cmu_http_tr_2005.html",
+    "url": "http://reports-archive.adm.cs.cmu.edu/cs2005.html",
+    "status": "ERROR: HTTP Error 502: Bad Gateway",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T09:23:55.977777+00:00"
+  },
+  {
+    "file": "phase2/cmu_http_tr_2006.html",
+    "url": "http://reports-archive.adm.cs.cmu.edu/cs2006.html",
+    "status": "ERROR: HTTP Error 502: Bad Gateway",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T09:23:59.207051+00:00"
+  },
+  {
+    "file": "phase2/cmu_http_tr_2007.html",
+    "url": "http://reports-archive.adm.cs.cmu.edu/cs2007.html",
+    "status": "ERROR: HTTP Error 502: Bad Gateway",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T09:24:10.142936+00:00"
+  },
+  {
+    "file": "phase2/cmu_http_tr_2008.html",
+    "url": "http://reports-archive.adm.cs.cmu.edu/cs2008.html",
+    "status": "ERROR: HTTP Error 502: Bad Gateway",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T09:24:13.556006+00:00"
+  },
+  {
+    "file": "phase2/mit_p2_ecc.json",
+    "url": "https://dspace.mit.edu/server/api/discover/search/objects?query=%22elliptic+curve%22+OR+ECDSA+OR+%22digital+signature%22+cryptography&size=100&dsoType=ITEM",
+    "status": "ERROR: HTTP Error 429: Too Many Requests",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T09:24:59.328440+00:00"
+  },
+  {
+    "file": "phase2/mit_p2_pow_merkle.json",
+    "url": "https://dspace.mit.edu/server/api/discover/search/objects?query=%22proof+of+work%22+OR+hashcash+OR+%22client+puzzle%22+OR+%22merkle%22+OR+%22timestamping%22&size=100&dsoType=ITEM",
+    "status": "ERROR: HTTP Error 429: Too Many Requests",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T09:25:00.299235+00:00"
+  },
+  {
+    "file": "phase2/mit_p2_anon_blind.json",
+    "url": "https://dspace.mit.edu/server/api/discover/search/objects?query=%22blind+signature%22+OR+mixnet+OR+%22onion+routing%22+OR+%22anonymous%22+payment+OR+cash&size=100&dsoType=ITEM",
+    "status": "ERROR: HTTP Error 429: Too Many Requests",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T09:25:01.453706+00:00"
+  },
+  {
+    "file": "phase2/mit_p2_mech_econ.json",
+    "url": "https://dspace.mit.edu/server/api/discover/search/objects?query=%22mechanism+design%22+OR+%22electronic+market%22+OR+%22micropayment%22+OR+%22digital+currency%22+OR+%22electronic+commerce%22&size=100&dsoType=ITEM",
+    "status": "ERROR: HTTP Error 429: Too Many Requests",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T09:25:02.600748+00:00"
+  },
+  {
+    "file": "phase2/mit_p2_prob_crypto.json",
+    "url": "https://dspace.mit.edu/server/api/discover/search/objects?query=%22random+walk%22+OR+%22gambler%22+OR+%22poisson%22+cryptography+OR+security+OR+network&size=100&dsoType=ITEM",
+    "status": "ERROR: HTTP Error 429: Too Many Requests",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T09:25:03.672678+00:00"
+  }
+]

@@ -1,0 +1,58 @@
+[
+  {
+    "patent_id": "US-7110538 / SECG-SEC1-SEC2",
+    "year": 2001,
+    "title": "Faster Point Multiplication on Elliptic Curves with Efficient Endomorphisms (GLV Method) & Accelerated ECDSA",
+    "assignee": "Certicom Corp. (Waterloo/Mississauga, Canada, UTC-5)",
+    "inventors": ["Robert P. Gallant", "Robert J. Lambert", "Scott A. Vanstone"],
+    "domain": "ECC / secp256k1 / C-C++ industrial cryptography"
+  },
+  {
+    "patent_id": "SECG-SEC1-SEC2 / RFC-5480-5753-5915",
+    "year": 2000,
+    "title": "The Exact Security of ECDSA; SEC 1 & SEC 2 Elliptic Curve Domain Parameters (secp256k1)",
+    "assignee": "Certicom Corp. (Waterloo/Mississauga, Canada, UTC-5)",
+    "inventors": ["Daniel R. L. Brown"],
+    "domain": "ECC / ECDSA / secp256k1 / Putnam 1990-1992 Waterloo"
+  },
+  {
+    "patent_id": "Certicom-MQV-ECQV",
+    "year": 2002,
+    "title": "Certicom Elliptic Curve Key Agreement (MQV/HMQV), Implicit Certificates (ECQV) & Smart Card Verification",
+    "assignee": "Certicom Corp. (Canada/US, UTC-5)",
+    "inventors": ["Marinus Struik", "Don B. Johnson", "Robert J. Lambert", "Daniel R. L. Brown"],
+    "domain": "ECC / ECDSA / Industrial PKI"
+  },
+  {
+    "patent_id": "US-5136646 / US-5307412 / US-5487112",
+    "year": 1995,
+    "title": "Digital Document Time-Stamping with Catenate Hash Chain and Merkle Tree Aggregation (Surety AbsoluteProof)",
+    "assignee": "Bellcore / Surety Technologies (US East, UTC-5)",
+    "inventors": ["Stuart Haber", "W. Scott Stornetta", "Dave Bayer"],
+    "domain": "Timestamping / Hash Chain / Merkle Tree"
+  },
+  {
+    "patent_id": "US-5870473",
+    "year": 1999,
+    "title": "Electronic Transfer System and Method (CyberCash Internet Payment Protocols)",
+    "assignee": "CyberCash, Inc. (Reston VA, UTC-5)",
+    "inventors": ["Daniel C. Lynch", "William N. Melton", "Donald E. Eastlake"],
+    "domain": "Electronic Cash / Payment Protocols"
+  },
+  {
+    "patent_id": "Counterpane-Twofish-Fortuna",
+    "year": 1998,
+    "title": "Twofish Block Cipher, Yarrow/Fortuna PRNG & Applied Cryptography Systems",
+    "assignee": "Counterpane Systems (US, UTC-6/UTC-8)",
+    "inventors": ["Niels Ferguson", "John Kelsey", "Doug Whiting", "Chris Hall", "Jon Callas"],
+    "domain": "Applied Cryptography / C-C++ / Windows"
+  },
+  {
+    "patent_id": "ZKS-Freedom-Network",
+    "year": 1999,
+    "title": "Zero-Knowledge Systems Freedom Network Anonymous Onion Routing & Pseudonymous Payments",
+    "assignee": "Zero-Knowledge Systems (Montreal, Canada, UTC-5)",
+    "inventors": ["Austin Hill", "Ian A. Goldberg", "Adam Back"],
+    "domain": "Anonymity / P2P / Windows C++ Client"
+  }
+]

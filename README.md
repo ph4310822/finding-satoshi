@@ -105,10 +105,14 @@ satoshi/
 
 ---
 
-## 7. `07-supply-side-screening/` — 供给侧跨学科初筛与实证复核
+## 7. `07-supply-side-screening/` — 供给侧跨学科初筛与盲区扩容（Stage 1–4 + Phase 2）
 
-从“密码学 + 概率论 + 货币/支付文献跨学科能力 + 1965–1978 世代 + 欧美时区”出发，执行 Stage 1–4 供给侧建池与复核：
+从“密码学 + 概率论 + 货币/支付文献跨学科能力 + 1965–1978 世代 + 欧美时区”出发，执行 Stage 1–4 与 Phase 2 盲区扩容（合并独立人物库 **4,960 人**，累计 **9 名 Tier S** 净新增高契合样本）：
 
-- `README.md` — 模块目录与阶段进度
-- `methodology-and-plan.md` — 五大供给侧渠道与 Stage 1–4 完整方案
-- `scripts/`、`raw/`、`data/`、`reports/` — 可复现脚本、原始 API 证据、结构化名单及阶段报告
+- [`README.md`](07-supply-side-screening/README.md) & [`methodology-and-plan.md`](07-supply-side-screening/methodology-and-plan.md) — 五大供给侧渠道与 Stage 1–4 完整方案
+- [`reports/stage1-pool-construction-report.md`](07-supply-side-screening/reports/stage1-pool-construction-report.md) — Stage 1 多通道建池（4,864 人 / 4,356 净新增）
+- [`reports/stage2-hard-filter-and-vanishing-nodes.md`](07-supply-side-screening/reports/stage2-hard-filter-and-vanishing-nodes.md) — Stage 2 硬边界过滤与学术消失节点分层（444 核心优先池 / 45 MIT 非博士盲区）
+- [`reports/stage3-cross-tagging-and-shortlist.md`](07-supply-side-screening/reports/stage3-cross-tagging-and-shortlist.md) — Stage 3 交叉打标、同名/硬排除清洗与 Top 10 短名单
+- [`reports/stage4-dossier-verification.md`](07-supply-side-screening/reports/stage4-dossier-verification.md) — Stage 4 Top 10 一手档案核验（4 Tier S + 3 Tier A）
+- [`reports/phase2-blind-spot-expansion-report.md`](07-supply-side-screening/reports/phase2-blind-spot-expansion-report.md) — **Phase 2 盲区扩容**（剑桥 `UCAM-CL-TR`、伯克利 1990–2008、Putnam 1989–1993 缺失波峰、工业界 ECC/电子现金专利池；+5 Tier S / +7 Tier A）
+- `scripts/`、`raw/`、`data/` — 可复现脚本、SHA-256 溯源清单及结构化 CSV 名单
