@@ -25,6 +25,7 @@
 | [reports/phase2-blind-spot-expansion-report.md](reports/phase2-blind-spot-expansion-report.md) | **Phase 2 盲区扩容报告**：Cambridge `UCAM-CL-TR`（591 份）、UC Berkeley `1990–2008`（2,695 份）、Putnam `1989–1993` 缺失波峰与工业界 ECC/电子现金专利池（合并总池 **4,960 人**，新增 **5 名 Tier S + 7 名 Tier A** 净新增档案） |
 | [reports/tier-s-deep-forensic-audit.md](reports/tier-s-deep-forensic-audit.md) | **Tier S 9 人深度一手核验报告**：精确出生年、2008–2011 开源代码/RFC/ePrint/会议时间线重叠与硬冲突核查（审后分出 Group 1 Top 3） |
 | [profiles/01-michael-szydlo-profile.md](profiles/01-michael-szydlo-profile.md) | **候选人全景档案 #01：Dr. Michael Gregory Szydlo**（全网社媒 OSINT、同名消歧、履历/专利/发表全集、Windows XP 元数据与一手文风实测） |
+| [profiles/02-bennet-yee-profile.md](profiles/02-bennet-yee-profile.md) | **候选人全景档案 #02：Dr. Bennet S. Yee（余仕斌）**（GitHub/Mastodon/博客 10 年静默窗、微软不可追踪电子现金专利、1997 Haber & Stornetta 直连与 94%–100% 句末双空格实测） |
 | [data/phase2_expansion_pool.csv](data/phase2_expansion_pool.csv) / [phase2_shortlist.csv](data/phase2_shortlist.csv) / [tier_s_deep_audit.csv](data/tier_s_deep_audit.csv) | Phase 2 扩容数据池、15 名短名单与 9 名 Tier S 深度核验表 |
 
 ## 执行进度

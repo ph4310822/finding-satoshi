@@ -39,10 +39,7 @@ __pycache__/
 # Re-downloadable raw API/HTML snapshots & large derived JSON blobs in 07-supply-side-screening
 # (provenance_manifest*.json, curated Phase 2 JSON seeds, scripts, summary JSONs, CSVs, and all reports remain tracked)
 07-supply-side-screening/raw/*
-!07-supply-side-screening/raw/provenance_manifest.json
-!07-supply-side-screening/raw/provenance_manifest_phase2.json
-!07-supply-side-screening/raw/provenance_manifest_tier_s.json
-!07-supply-side-screening/raw/provenance_manifest_profile_szydlo.json
+!07-supply-side-screening/raw/provenance_manifest*.json
 !07-supply-side-screening/raw/phase2/
 07-supply-side-screening/raw/phase2/*
 !07-supply-side-screening/raw/phase2/putnam_1989_1993.json
