@@ -1,0 +1,156 @@
+[
+  {
+    "file": "phase3/oa_stanford_ecash_crypto_p1.json",
+    "url": "https://api.openalex.org/works?filter=authorships.institutions.id%3AI97018004%2Cpublication_year%3A1990-2008&search=%22electronic+cash%22+OR+%22micropayment%22+OR+%22digital+cash%22+OR+%22blind+signature%22+OR+%22ecdsa%22+OR+%22elliptic+curve%22+OR+%22merkle%22+OR+%22timestamp%22&per-page=200&page=1&sort=cited_by_count%3Adesc&select=id%2Ctitle%2Cpublication_year%2Ccited_by_count%2Cauthorships%2Cprimary_location%2Ctype%2Cdoi",
+    "status": 200,
+    "bytes": 1202671,
+    "sha256": "a1894ce14b7ae5281c87d51bef3f049c29d83ddeb06d3cfbf0dd1713b6c3f321",
+    "fetched_utc": "2026-12-29T13:51:04.251528+00:00",
+    "cached": true
+  },
+  {
+    "file": "phase3/oa_stanford_ecash_crypto_p2.json",
+    "url": "https://api.openalex.org/works?filter=authorships.institutions.id%3AI97018004%2Cpublication_year%3A1990-2008&search=%22electronic+cash%22+OR+%22micropayment%22+OR+%22digital+cash%22+OR+%22blind+signature%22+OR+%22ecdsa%22+OR+%22elliptic+curve%22+OR+%22merkle%22+OR+%22timestamp%22&per-page=200&page=2&sort=cited_by_count%3Adesc&select=id%2Ctitle%2Cpublication_year%2Ccited_by_count%2Cauthorships%2Cprimary_location%2Ctype%2Cdoi",
+    "status": 200,
+    "bytes": 371842,
+    "sha256": "1e458debf7ad3b2f29d1c4ed2abb6bcf8ec8b9b08720f6ba29cf6846bb029dcf",
+    "fetched_utc": "2026-12-29T13:51:04.268990+00:00",
+    "cached": true
+  },
+  {
+    "file": "phase3/oa_stanford_p2p_bft_p1.json",
+    "url": "https://api.openalex.org/works?filter=authorships.institutions.id%3AI97018004%2Cpublication_year%3A1990-2008&search=%22byzantine%22+OR+%22peer-to-peer%22+OR+%22distributed+hash+table%22+OR+%22anonymous%22+OR+%22mixnet%22+OR+%22proof+of+work%22+OR+%22quorum%22&per-page=200&page=1&sort=cited_by_count%3Adesc&select=id%2Ctitle%2Cpublication_year%2Ccited_by_count%2Cauthorships%2Cprimary_location%2Ctype%2Cdoi",
+    "status": 200,
+    "bytes": 1985544,
+    "sha256": "ec313051bd547ab08492818f63ee9d31e887cb230d5e757bc36f2dc69352b2e6",
+    "fetched_utc": "2026-12-29T13:51:04.275241+00:00",
+    "cached": true
+  },
+  {
+    "file": "phase3/oa_stanford_p2p_bft_p2.json",
+    "url": "https://api.openalex.org/works?filter=authorships.institutions.id%3AI97018004%2Cpublication_year%3A1990-2008&search=%22byzantine%22+OR+%22peer-to-peer%22+OR+%22distributed+hash+table%22+OR+%22anonymous%22+OR+%22mixnet%22+OR+%22proof+of+work%22+OR+%22quorum%22&per-page=200&page=2&sort=cited_by_count%3Adesc&select=id%2Ctitle%2Cpublication_year%2Ccited_by_count%2Cauthorships%2Cprimary_location%2Ctype%2Cdoi",
+    "status": 200,
+    "bytes": 1136846,
+    "sha256": "bff2e228f828ff584cd229809f35a68df65591bcd86707608590548cea158827",
+    "fetched_utc": "2026-12-29T13:51:04.298281+00:00",
+    "cached": true
+  },
+  {
+    "file": "phase3/oa_cmu_ecash_crypto_p1.json",
+    "url": "https://api.openalex.org/works?filter=authorships.institutions.id%3AI74973139%2Cpublication_year%3A1990-2008&search=%22electronic+cash%22+OR+%22micropayment%22+OR+%22digital+cash%22+OR+%22blind+signature%22+OR+%22ecdsa%22+OR+%22elliptic+curve%22+OR+%22merkle%22+OR+%22timestamp%22&per-page=200&page=1&sort=cited_by_count%3Adesc&select=id%2Ctitle%2Cpublication_year%2Ccited_by_count%2Cauthorships%2Cprimary_location%2Ctype%2Cdoi",
+    "status": 200,
+    "bytes": 885324,
+    "sha256": "86a3f6095c9af85a2914213d7c8c2d4f1798cfe43ec5ddf165d344a6b13c7405",
+    "fetched_utc": "2026-12-29T13:51:04.316250+00:00"
+  },
+  {
+    "file": "phase3/oa_cmu_ecash_crypto_p2.json",
+    "url": "https://api.openalex.org/works?filter=authorships.institutions.id%3AI74973139%2Cpublication_year%3A1990-2008&search=%22electronic+cash%22+OR+%22micropayment%22+OR+%22digital+cash%22+OR+%22blind+signature%22+OR+%22ecdsa%22+OR+%22elliptic+curve%22+OR+%22merkle%22+OR+%22timestamp%22&per-page=200&page=2&sort=cited_by_count%3Adesc&select=id%2Ctitle%2Cpublication_year%2Ccited_by_count%2Cauthorships%2Cprimary_location%2Ctype%2Cdoi",
+    "status": 200,
+    "bytes": 146578,
+    "sha256": "e42b57b0aebb49679c36b0dd94cfc35756308be57cf7fdd842b038613646358b",
+    "fetched_utc": "2026-12-29T13:51:13.254308+00:00"
+  },
+  {
+    "file": "phase3/oa_cmu_p2p_bft_p1.json",
+    "url": "https://api.openalex.org/works?filter=authorships.institutions.id%3AI74973139%2Cpublication_year%3A1990-2008&search=%22byzantine%22+OR+%22peer-to-peer%22+OR+%22distributed+hash+table%22+OR+%22anonymous%22+OR+%22mixnet%22+OR+%22proof+of+work%22+OR+%22quorum%22&per-page=200&page=1&sort=cited_by_count%3Adesc&select=id%2Ctitle%2Cpublication_year%2Ccited_by_count%2Cauthorships%2Cprimary_location%2Ctype%2Cdoi",
+    "status": 200,
+    "bytes": 1312895,
+    "sha256": "6b6992382b295aa7d1353e673cfa5a14fb903a51d524f3002a43fa45dec6a907",
+    "fetched_utc": "2026-12-29T13:51:18.614096+00:00",
+    "cached": true
+  },
+  {
+    "file": "phase3/oa_cmu_p2p_bft_p2.json",
+    "url": "https://api.openalex.org/works?filter=authorships.institutions.id%3AI74973139%2Cpublication_year%3A1990-2008&search=%22byzantine%22+OR+%22peer-to-peer%22+OR+%22distributed+hash+table%22+OR+%22anonymous%22+OR+%22mixnet%22+OR+%22proof+of+work%22+OR+%22quorum%22&per-page=200&page=2&sort=cited_by_count%3Adesc&select=id%2Ctitle%2Cpublication_year%2Ccited_by_count%2Cauthorships%2Cprimary_location%2Ctype%2Cdoi",
+    "status": 200,
+    "bytes": 1205724,
+    "sha256": "c3c34eea360db0c07e9faaafe139a6cb517c5a536fac84dac5f7fbf7bc056861",
+    "fetched_utc": "2026-12-29T13:51:18.635203+00:00",
+    "cached": true
+  },
+  {
+    "file": "phase3/oa_ethz_ecash_crypto_p1.json",
+    "url": "https://api.openalex.org/works?filter=authorships.institutions.id%3AI35440088%2Cpublication_year%3A1990-2008&search=%22electronic+cash%22+OR+%22micropayment%22+OR+%22digital+cash%22+OR+%22blind+signature%22+OR+%22ecdsa%22+OR+%22elliptic+curve%22+OR+%22merkle%22+OR+%22timestamp%22&per-page=200&page=1&sort=cited_by_count%3Adesc&select=id%2Ctitle%2Cpublication_year%2Ccited_by_count%2Cauthorships%2Cprimary_location%2Ctype%2Cdoi",
+    "status": 200,
+    "bytes": 926670,
+    "sha256": "1c63c682bfff10282cd8ce72506ac0c5986055037eaff1bb74b6401a3be98e47",
+    "fetched_utc": "2026-12-29T13:51:18.652493+00:00",
+    "cached": true
+  },
+  {
+    "file": "phase3/oa_ethz_p2p_bft_p1.json",
+    "url": "https://api.openalex.org/works?filter=authorships.institutions.id%3AI35440088%2Cpublication_year%3A1990-2008&search=%22byzantine%22+OR+%22peer-to-peer%22+OR+%22distributed+hash+table%22+OR+%22anonymous%22+OR+%22mixnet%22+OR+%22proof+of+work%22+OR+%22quorum%22&per-page=200&page=1&sort=cited_by_count%3Adesc&select=id%2Ctitle%2Cpublication_year%2Ccited_by_count%2Cauthorships%2Cprimary_location%2Ctype%2Cdoi",
+    "status": 200,
+    "bytes": 1667716,
+    "sha256": "8ecc0a121166bd83e7393be9f583dd17faa0226154a03a21f47331535ff48935",
+    "fetched_utc": "2026-12-29T13:51:18.664403+00:00"
+  },
+  {
+    "file": "phase3/oa_ethz_p2p_bft_p2.json",
+    "url": "https://api.openalex.org/works?filter=authorships.institutions.id%3AI35440088%2Cpublication_year%3A1990-2008&search=%22byzantine%22+OR+%22peer-to-peer%22+OR+%22distributed+hash+table%22+OR+%22anonymous%22+OR+%22mixnet%22+OR+%22proof+of+work%22+OR+%22quorum%22&per-page=200&page=2&sort=cited_by_count%3Adesc&select=id%2Ctitle%2Cpublication_year%2Ccited_by_count%2Cauthorships%2Cprimary_location%2Ctype%2Cdoi",
+    "status": 200,
+    "bytes": 1515072,
+    "sha256": "9fda29e509d65f81c025e9b9fdbde3b78656406b20b5c41784a5badf475547a2",
+    "fetched_utc": "2026-12-29T13:51:26.818614+00:00"
+  },
+  {
+    "file": "phase3/oa_cornell_ecash_crypto_p1.json",
+    "url": "https://api.openalex.org/works?filter=authorships.institutions.id%3AI205783295%2Cpublication_year%3A1990-2008&search=%22electronic+cash%22+OR+%22micropayment%22+OR+%22digital+cash%22+OR+%22blind+signature%22+OR+%22ecdsa%22+OR+%22elliptic+curve%22+OR+%22merkle%22+OR+%22timestamp%22&per-page=200&page=1&sort=cited_by_count%3Adesc&select=id%2Ctitle%2Cpublication_year%2Ccited_by_count%2Cauthorships%2Cprimary_location%2Ctype%2Cdoi",
+    "status": 200,
+    "bytes": 619113,
+    "sha256": "ec3ca8a57659b1f72b709ba458d9ce7d4a33a0729c48d7f12a82ef9abc8e0c3c",
+    "fetched_utc": "2026-12-29T13:51:55.109219+00:00"
+  },
+  {
+    "file": "phase3/oa_cornell_p2p_bft_p1.json",
+    "url": "https://api.openalex.org/works?filter=authorships.institutions.id%3AI205783295%2Cpublication_year%3A1990-2008&search=%22byzantine%22+OR+%22peer-to-peer%22+OR+%22distributed+hash+table%22+OR+%22anonymous%22+OR+%22mixnet%22+OR+%22proof+of+work%22+OR+%22quorum%22&per-page=200&page=1&sort=cited_by_count%3Adesc&select=id%2Ctitle%2Cpublication_year%2Ccited_by_count%2Cauthorships%2Cprimary_location%2Ctype%2Cdoi",
+    "status": 200,
+    "bytes": 1526385,
+    "sha256": "0a1ddf742f0c0f484554d831547b5596afd5a81f2391eddb62c5efcc49fecd13",
+    "fetched_utc": "2026-12-29T13:52:10.864907+00:00",
+    "cached": true
+  },
+  {
+    "file": "phase3/oa_cornell_p2p_bft_p2.json",
+    "url": "https://api.openalex.org/works?filter=authorships.institutions.id%3AI205783295%2Cpublication_year%3A1990-2008&search=%22byzantine%22+OR+%22peer-to-peer%22+OR+%22distributed+hash+table%22+OR+%22anonymous%22+OR+%22mixnet%22+OR+%22proof+of+work%22+OR+%22quorum%22&per-page=200&page=2&sort=cited_by_count%3Adesc&select=id%2Ctitle%2Cpublication_year%2Ccited_by_count%2Cauthorships%2Cprimary_location%2Ctype%2Cdoi",
+    "status": 200,
+    "bytes": 1336801,
+    "sha256": "e8816581f7026ac6b30de3ea12e39673664866029e5a525e1c470f3f4455b801",
+    "fetched_utc": "2026-12-29T13:52:10.884529+00:00",
+    "cached": true
+  },
+  {
+    "file": "phase3/stanford_crypto_home.html",
+    "url": "https://crypto.stanford.edu/",
+    "status": 200,
+    "bytes": 32203,
+    "sha256": "fd5683709c6f6f3f366849e2303c14defe90959123584d31c4efc7c35a9b7172",
+    "fetched_utc": "2026-12-29T13:52:10.914391+00:00"
+  },
+  {
+    "file": "phase3/stanford_boneh_students.html",
+    "url": "https://crypto.stanford.edu/~dabo/",
+    "status": 200,
+    "bytes": 13901,
+    "sha256": "d7d4cd7bcc6b75eac0aa63bd921ec01172632f1877090a127444ccda57e28060",
+    "fetched_utc": "2026-12-29T13:52:15.232237+00:00",
+    "cached": true
+  },
+  {
+    "file": "phase3/cmu_scs_tr_index.html",
+    "url": "http://reports-archive.adm.cs.cmu.edu/cs.html",
+    "status": "ERROR: HTTP Error 502: Bad Gateway",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T13:52:15.232973+00:00"
+  },
+  {
+    "file": "phase3/eth_maurer_group.html",
+    "url": "https://crypto.ethz.ch/",
+    "status": "ERROR: <urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T13:52:20.245676+00:00"
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "previous_combined_pool": 4960,
+  "phase3_relevant_works": 173,
+  "phase3_works_by_institution": {
+    "cmu": 49,
+    "ethz": 32,
+    "cornell": 34,
+    "stanford": 61
+  },
+  "phase3_unique_authors_all": 364,
+  "phase3_net_new_authors_all": 267,
+  "phase3_net_new_direct_affiliated": 163,
+  "new_combined_pool_direct_only": 5123,
+  "new_combined_pool_all": 5227,
+  "tier_breakdown": {
+    "P3_TIER2_CROSS_INTERSECTION": 24,
+    "P3_CONTROL_FACULTY_OR_KNOWN": 83,
+    "P3_TIER1_NETNEW_MULTIDOMAIN": 27,
+    "P3_TIER3_SINGLE_DOMAIN_DIRECT": 107,
+    "P3_EXTERNAL_COAUTHOR": 123
+  }
+}
