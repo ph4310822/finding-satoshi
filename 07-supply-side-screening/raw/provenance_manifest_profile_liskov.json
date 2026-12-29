@@ -1,0 +1,50 @@
+[
+  {
+    "file": "profiles/moses_liskov/dspace_liskov_sm_2001.html",
+    "url": "https://dspace.mit.edu/handle/1721.1/86589",
+    "status": 200,
+    "bytes": 555534,
+    "sha256": "f5b709f7fdd4201101ca32a7286a9aa78cbd9d3a7d93353d737d3e8ef66e2fe7",
+    "fetched_utc": "2026-12-29T11:47:21.102706+00:00"
+  },
+  {
+    "file": "profiles/moses_liskov/dspace_liskov_phd_2004.html",
+    "url": "https://dspace.mit.edu/handle/1721.1/72134",
+    "status": 200,
+    "bytes": 581017,
+    "sha256": "93634d094d919f9d59caac719c9b1aa098ec8e782508257197350f4a59ae368d",
+    "fetched_utc": "2026-12-29T11:47:25.933406+00:00"
+  },
+  {
+    "file": "profiles/moses_liskov/eprint_2017_917.pdf",
+    "url": "https://eprint.iacr.org/2017/917.pdf",
+    "status": "ERROR: HTTP Error 403: Forbidden",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T11:47:30.674432+00:00"
+  },
+  {
+    "file": "profiles/moses_liskov/crossref_liskov.json",
+    "url": "https://api.crossref.org/works?query.author=Moses+Liskov&rows=40",
+    "status": 200,
+    "bytes": 205727,
+    "sha256": "2f24b37b19a17b6072fd7752d581e8ab01571ba807173facc98582ce2369daa4",
+    "fetched_utc": "2026-12-29T11:47:31.939803+00:00"
+  },
+  {
+    "file": "profiles/moses_liskov/wikidata_liskov.json",
+    "url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Moses+Liskov&language=en&format=json",
+    "status": 200,
+    "bytes": 64,
+    "sha256": "e836f919194eaef2d4f0b8d711a62075bcb9bc44f54958a91ec11278604261da",
+    "fetched_utc": "2026-12-29T11:47:38.392579+00:00"
+  },
+  {
+    "file": "profiles/moses_liskov/dblp_liskov.json",
+    "url": "https://dblp.org/search/publ/api?q=author%3AMoses_Liskov%3A&format=json&h=60",
+    "status": 202,
+    "bytes": 7464,
+    "sha256": "6bbab6ddbb7c66497514383c23cec75e25bee775626207ea1edffa45d23ec324",
+    "fetched_utc": "2026-12-29T11:47:40.061379+00:00"
+  }
+]

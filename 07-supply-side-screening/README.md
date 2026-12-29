@@ -27,6 +27,7 @@
 | [profiles/01-michael-szydlo-profile.md](profiles/01-michael-szydlo-profile.md) | **候选人全景档案 #01：Dr. Michael Gregory Szydlo**（全网社媒 OSINT、同名消歧、履历/专利/发表全集、Windows XP 元数据与一手文风实测） |
 | [profiles/02-bennet-yee-profile.md](profiles/02-bennet-yee-profile.md) | **候选人全景档案 #02：Dr. Bennet S. Yee（余仕斌）**（GitHub/Mastodon/博客 10 年静默窗、微软不可追踪电子现金专利、1997 Haber & Stornetta 直连与 94%–100% 句末双空格实测） |
 | [profiles/03-todd-parnell-profile.md](profiles/03-todd-parnell-profile.md) | **候选人全景档案 #03：Todd C. Parnell**（1977 年生 MIT 非 PhD 工程硕本、FC '99 匿名群认证、Apache JIRA `tparnell@vecna.com` 负二项分布原始补丁与 2006 后全网蒸发核查） |
+| [profiles/04-moses-liskov-profile.md](profiles/04-moses-liskov-profile.md) | **候选人全景档案 #04：Dr. Moses D. Liskov**（1975 年生 Harvard/MIT 密码博士、*Amortized E-Cash* 与 BFT 存储重构、2009 离校入职 MITRE 联邦安全顾问与纯理论工程栈张力） |
 | [data/phase2_expansion_pool.csv](data/phase2_expansion_pool.csv) / [phase2_shortlist.csv](data/phase2_shortlist.csv) / [tier_s_deep_audit.csv](data/tier_s_deep_audit.csv) | Phase 2 扩容数据池、15 名短名单与 9 名 Tier S 深度核验表 |
 
 ## 执行进度
