@@ -1,0 +1,74 @@
+[
+  {
+    "file": "profiles/todd_parnell/dspace_parnell_thesis.html",
+    "url": "https://dspace.mit.edu/handle/1721.1/80196",
+    "status": 200,
+    "bytes": 555126,
+    "sha256": "9bfd44ec943e444540177b9a93eb19bf21df23d185ee3c017d7abe6d9b0f463d",
+    "fetched_utc": "2026-12-29T11:43:06.147665+00:00"
+  },
+  {
+    "file": "profiles/todd_parnell/patent_us6629153.html",
+    "url": "https://patents.google.com/patent/US6629153B1/en",
+    "status": "ERROR: HTTP Error 503: Service Unavailable",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T11:43:11.592640+00:00"
+  },
+  {
+    "file": "profiles/todd_parnell/crossref_parnell.json",
+    "url": "https://api.crossref.org/works?query.author=Todd+Parnell&rows=25",
+    "status": 200,
+    "bytes": 122745,
+    "sha256": "0b8a3863cc304a71d577caf9b35344f01d5f26e5620b0222fe408088a80bfe31",
+    "fetched_utc": "2026-12-29T11:43:13.669982+00:00"
+  },
+  {
+    "file": "profiles/todd_parnell/wikidata_parnell.json",
+    "url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Todd+Parnell&language=en&format=json",
+    "status": 200,
+    "bytes": 478,
+    "sha256": "e0b8db84f5fcd7b4bacea4912503ca1be509cfe27d5011bae1958f27b63b2cc7",
+    "fetched_utc": "2026-12-29T11:43:24.153230+00:00"
+  },
+  {
+    "file": "profiles/todd_parnell/apache_math120_search.json",
+    "url": "https://api.github.com/search/commits?q=repo:apache/commons-math+Parnell",
+    "status": 200,
+    "bytes": 7509,
+    "sha256": "3de478fa084a123af11d443dc9bd01edb9e6ac3f1be41a5c89791be3274d779b",
+    "fetched_utc": "2026-12-29T11:43:25.631045+00:00"
+  },
+  {
+    "file": "profiles/todd_parnell/apache_pascal_dist.java",
+    "url": "https://raw.githubusercontent.com/apache/commons-math/MATH_2_2/src/main/java/org/apache/commons/math/distribution/PascalDistributionImpl.java",
+    "status": 200,
+    "bytes": 9113,
+    "sha256": "1ee0c00c17801a66573fe2f44f509c5e506e08b001fea9e94e7feae2f170007a",
+    "fetched_utc": "2026-12-29T11:43:27.112479+00:00"
+  },
+  {
+    "file": "profiles/todd_parnell/apache_pascal_test.java",
+    "url": "https://raw.githubusercontent.com/apache/commons-math/MATH_2_2/src/test/java/org/apache/commons/math/distribution/PascalDistributionTest.java",
+    "status": 200,
+    "bytes": 5614,
+    "sha256": "ab7c088454ff609290f9710d81377fa0fb29090d2cc83d85c3bfe8a932b9f75a",
+    "fetched_utc": "2026-12-29T11:43:28.622337+00:00"
+  },
+  {
+    "file": "profiles/todd_parnell/jira_math120_pascal.diff",
+    "url": "https://issues.apache.org/jira/secure/attachment/12334042/ASF.LICENSE.NOT.GRANTED--pascal.diff",
+    "status": 200,
+    "bytes": 15809,
+    "sha256": "c42ccc3a7b3dbea2cbfeb88cbeaca328b486f217723a4a4f45d228d8ff02d642",
+    "fetched_utc": "2026-12-29T11:43:30.389730+00:00"
+  },
+  {
+    "file": "profiles/todd_parnell/eprint_search_parnell.html",
+    "url": "https://eprint.iacr.org/search?q=Todd+Parnell",
+    "status": 200,
+    "bytes": 17456,
+    "sha256": "0a986b9a6fde510d00345ed02e4426cf681fd9effb146d7849adacfe330143dd",
+    "fetched_utc": "2026-12-29T11:43:34.500841+00:00"
+  }
+]
