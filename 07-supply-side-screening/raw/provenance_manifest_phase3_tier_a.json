@@ -1,0 +1,114 @@
+[
+  {
+    "file": "phase3_tier_a/lynn_stanford_home.html",
+    "url": "https://crypto.stanford.edu/~blynn/",
+    "status": 200,
+    "bytes": 6049,
+    "sha256": "610e130c340e1e35749c8536ebd71dd2ad2b790f2f85e92add7bfd8226563334",
+    "fetched_utc": "2026-12-29T15:44:30.067080+00:00"
+  },
+  {
+    "file": "phase3_tier_a/lynn_pbc_home.html",
+    "url": "https://crypto.stanford.edu/pbc/",
+    "status": 200,
+    "bytes": 5592,
+    "sha256": "f4a469c7a74ced369e24b8965a028687729c942f233cb075d8e648ee598f922f",
+    "fetched_utc": "2026-12-29T15:44:32.146467+00:00"
+  },
+  {
+    "file": "phase3_tier_a/lynn_pbc_readme.txt",
+    "url": "https://raw.githubusercontent.com/blynn/pbc/master/README",
+    "status": 200,
+    "bytes": 907,
+    "sha256": "d35f095a772883fae6f79e231cd78b7955aa5a1b6d992c6bcccf3d46099aa01f",
+    "fetched_utc": "2026-12-29T15:44:38.281448+00:00"
+  },
+  {
+    "file": "phase3_tier_a/lynn_pbc_bls_c.c",
+    "url": "https://raw.githubusercontent.com/blynn/pbc/master/example/bls.c",
+    "status": 200,
+    "bytes": 3437,
+    "sha256": "fbd18f42e1e63a0b62bbc7a3bb84ed0395bb1e22fa89d313682d959d26535db6",
+    "fetched_utc": "2026-12-29T15:44:40.506742+00:00"
+  },
+  {
+    "file": "phase3_tier_a/lynn_pbc_curve_c.c",
+    "url": "https://raw.githubusercontent.com/blynn/pbc/master/ecc/curve.c",
+    "status": 200,
+    "bytes": 24209,
+    "sha256": "cdaa08eb13aeec180860607cceabb0fdf69506da639fb9361cfb00b0e92c0c87",
+    "fetched_utc": "2026-12-29T15:44:43.751232+00:00"
+  },
+  {
+    "file": "phase3_tier_a/lynn_eprint.html",
+    "url": "https://eprint.iacr.org/search?q=Ben+Lynn",
+    "status": 200,
+    "bytes": 24834,
+    "sha256": "bb17eeeef529d8d6635b1980f6c1c0d1b5bb72318306ffd43a1254bb0f5e07e9",
+    "fetched_utc": "2026-12-29T15:44:46.481397+00:00"
+  },
+  {
+    "file": "phase3_tier_a/damiano_eprint.html",
+    "url": "https://eprint.iacr.org/search?q=Amiano",
+    "status": 200,
+    "bytes": 17428,
+    "sha256": "d6c92f47ef26baedcb272f79c775a3dddd2ba4f36a652b27b33da5739d7e1b2e",
+    "fetched_utc": "2026-12-29T15:44:48.750098+00:00"
+  },
+  {
+    "file": "phase3_tier_a/yang_eprint.html",
+    "url": "https://eprint.iacr.org/search?q=Beverly+Yang",
+    "status": 200,
+    "bytes": 17458,
+    "sha256": "1979d084450d5081a9a76cecf8c1e52ec99c119e4105d1b8dafe24945a2b33c2",
+    "fetched_utc": "2026-12-29T15:44:51.505624+00:00"
+  },
+  {
+    "file": "phase3_tier_a/archer_eprint.html",
+    "url": "https://eprint.iacr.org/search?q=Aaron+Archer",
+    "status": 200,
+    "bytes": 17457,
+    "sha256": "b04fe3ae3438f69c8463e72b2cf5eac04a1842628ec297ddf15f1711c17a22db",
+    "fetched_utc": "2026-12-29T15:44:53.566970+00:00"
+  },
+  {
+    "file": "phase3_tier_a/khamitov_eprint.html",
+    "url": "https://eprint.iacr.org/search?q=Khamitov",
+    "status": 200,
+    "bytes": 17433,
+    "sha256": "0bd7bf91ceff0e8c976ec88d39e17f6cd86ca18bb832c93fb76023aefd99afd2",
+    "fetched_utc": "2026-12-29T15:44:55.620733+00:00"
+  },
+  {
+    "file": "phase3_tier_a/archer_oa.json",
+    "url": "https://api.openalex.org/works?filter=authorships.author.id:A5078879248&per-page=100&select=id,title,publication_year,cited_by_count",
+    "status": 200,
+    "bytes": 1453,
+    "sha256": "9bff10690264f8cf376323c6aca5bc5199c80a4b2fe9788bc0870bab89e6c6e7",
+    "fetched_utc": "2026-12-29T15:44:58.307340+00:00"
+  },
+  {
+    "file": "phase3_tier_a/yang_cr.json",
+    "url": "https://api.crossref.org/works?query.author=Beverly+Yang&query.bibliographic=peer-to-peer+PPay+Stanford+Google&rows=40",
+    "status": 200,
+    "bytes": 344827,
+    "sha256": "0ed06dcd830757c582a6979532e55466cb4ed6cf3703300db0f9e444eb2d5960",
+    "fetched_utc": "2026-12-29T15:45:00.899244+00:00"
+  },
+  {
+    "file": "phase3_tier_a/damiano_cr.json",
+    "url": "https://api.crossref.org/works?query.author=Stefano+D%27Amiano&rows=20",
+    "status": 200,
+    "bytes": 190703,
+    "sha256": "cac0593c7e5e3a1314036aae0cdac64b94931687f0358637cf86f682c990bf94",
+    "fetched_utc": "2026-12-29T15:45:17.776183+00:00"
+  },
+  {
+    "file": "phase3_tier_a/khamitov_cr.json",
+    "url": "https://api.crossref.org/works?query.author=Ildar+Khamitov&rows=20",
+    "status": 200,
+    "bytes": 112017,
+    "sha256": "c6d82ad4a7c9606be4b330f6ec37aa25fa056e71d2ae2a8c3ce10022fd97a0dc",
+    "fetched_utc": "2026-12-29T15:45:32.180957+00:00"
+  }
+]
