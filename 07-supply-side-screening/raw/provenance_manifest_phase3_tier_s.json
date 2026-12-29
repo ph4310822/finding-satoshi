@@ -1,0 +1,154 @@
+[
+  {
+    "file": "phase3_tier_s/goodson_oa_works.json",
+    "url": "https://api.openalex.org/works?search=%22Garth+Goodson%22+OR+%22Garth+R.+Goodson%22&per-page=100&select=id,title,publication_year,cited_by_count,authorships,doi,primary_location",
+    "status": 200,
+    "bytes": 454856,
+    "sha256": "54c335152a9e0d6834d2bf600871e0504249e3c9b83992aa52f46356e96d41c9",
+    "fetched_utc": "2026-12-29T15:39:18.948891+00:00"
+  },
+  {
+    "file": "phase3_tier_s/wylie_oa_works.json",
+    "url": "https://api.openalex.org/works?search=%22Jay+Wylie%22+OR+%22Jay+J.+Wylie%22&per-page=100&select=id,title,publication_year,cited_by_count,authorships,doi,primary_location",
+    "status": 200,
+    "bytes": 431399,
+    "sha256": "234d06fd73bdc84b04474700bf56b6a3e2df14e5703fd31ef734969c139f1adf",
+    "fetched_utc": "2026-12-29T15:39:22.090541+00:00"
+  },
+  {
+    "file": "phase3_tier_s/stadler_oa_works.json",
+    "url": "https://api.openalex.org/works?search=%22Markus+Stadler%22+OR+%22Markus+A.+Stadler%22+cryptography+OR+signature+OR+payment&per-page=100&select=id,title,publication_year,cited_by_count,authorships,doi,primary_location",
+    "status": 200,
+    "bytes": 278608,
+    "sha256": "037090d40caa461eac6d0c1be49b2bc38d08655915adb93c05e72641f5863b23",
+    "fetched_utc": "2026-12-29T15:39:25.379296+00:00"
+  },
+  {
+    "file": "phase3_tier_s/harkavy_oa_works.json",
+    "url": "https://api.openalex.org/works?search=%22Michael+Harkavy%22+OR+%22Michael+Hakavy%22&per-page=50&select=id,title,publication_year,cited_by_count,authorships,doi,primary_location",
+    "status": 200,
+    "bytes": 83653,
+    "sha256": "31e0bfee14ef836c473480249f8d118515260bc0743628fc1961b2c3d8996ad5",
+    "fetched_utc": "2026-12-29T15:39:29.519168+00:00"
+  },
+  {
+    "file": "phase3_tier_s/goodson_cr.json",
+    "url": "https://api.crossref.org/works?query.author=Garth+Goodson&rows=50",
+    "status": "ERROR: HTTP Error 429: Too Many Requests",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T15:39:31.997561+00:00"
+  },
+  {
+    "file": "phase3_tier_s/wylie_cr.json",
+    "url": "https://api.crossref.org/works?query.author=Jay+Wylie&rows=50",
+    "status": 200,
+    "bytes": 202489,
+    "sha256": "2bf54131aadba7d6ab7507697de114e606ed8b94abb05f555adefb9b9cd561df",
+    "fetched_utc": "2026-12-29T15:39:48.595775+00:00"
+  },
+  {
+    "file": "phase3_tier_s/stadler_cr.json",
+    "url": "https://api.crossref.org/works?query.author=Markus+Stadler&query.bibliographic=cryptography+signature+payment&rows=50",
+    "status": "ERROR: HTTP Error 429: Too Many Requests",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T15:39:56.018162+00:00"
+  },
+  {
+    "file": "phase3_tier_s/harkavy_cr.json",
+    "url": "https://api.crossref.org/works?query.author=Michael+Harkavy&rows=50",
+    "status": 200,
+    "bytes": 149333,
+    "sha256": "345cdc1e1ef0bf184d9262fc85fdda1bf0ec9bcb93b435e3bca054ff750a6fd2",
+    "fetched_utc": "2026-12-29T15:40:13.123804+00:00"
+  },
+  {
+    "file": "phase3_tier_s/goodson_eprint.html",
+    "url": "https://eprint.iacr.org/search?q=Goodson",
+    "status": 200,
+    "bytes": 17428,
+    "sha256": "12fa55e5b406efa1b6afef3d8dcdedbfcf8584b87ba9ead7e4031d7ab4158f29",
+    "fetched_utc": "2026-12-29T15:40:22.811807+00:00"
+  },
+  {
+    "file": "phase3_tier_s/wylie_eprint.html",
+    "url": "https://eprint.iacr.org/search?q=Wylie",
+    "status": 200,
+    "bytes": 17418,
+    "sha256": "25d05580c403de539a6ef9acb2730b7c3abf95a41ccf1ba1601cea77ae6d418b",
+    "fetched_utc": "2026-12-29T15:40:26.300832+00:00"
+  },
+  {
+    "file": "phase3_tier_s/stadler_eprint.html",
+    "url": "https://eprint.iacr.org/search?q=Markus+Stadler",
+    "status": 200,
+    "bytes": 17466,
+    "sha256": "369d882e24837e93dabf090944da312f99fc6dd2de2348eb41a77414280cf872",
+    "fetched_utc": "2026-12-29T15:40:28.580586+00:00"
+  },
+  {
+    "file": "phase3_tier_s/harkavy_eprint.html",
+    "url": "https://eprint.iacr.org/search?q=Harkavy",
+    "status": 200,
+    "bytes": 17428,
+    "sha256": "c3337e9e58643c194a9e2ab9d1c069ffee77af0472ab1e596c6e4fd563df4deb",
+    "fetched_utc": "2026-12-29T15:40:30.712756+00:00"
+  },
+  {
+    "file": "phase3_tier_s/harkavy_ec98_auctions.pdf",
+    "url": "https://www.usenix.org/legacy/publications/library/proceedings/ec98/full_papers/harkavy/harkavy.pdf",
+    "status": 200,
+    "bytes": 237165,
+    "sha256": "a59256eefa5ffc05e9930c513873e24c36c0f937d77f20b527c779316547dddb",
+    "fetched_utc": "2026-12-29T15:40:33.048343+00:00"
+  },
+  {
+    "file": "phase3_tier_s/harkavy_ec96_atomic.pdf",
+    "url": "https://www.usenix.org/legacy/publications/library/proceedings/ec96/full_papers/camp/camp.pdf",
+    "status": "ERROR: HTTP Error 404: Not Found",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T15:40:37.096636+00:00"
+  },
+  {
+    "file": "phase3_tier_s/qu_sosp05_goodson_wylie.pdf",
+    "url": "https://www.pdl.cmu.edu/PDL-FTP/Storage/sosp05.pdf",
+    "status": "ERROR: HTTP Error 404: Not Found",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T15:40:39.214261+00:00"
+  },
+  {
+    "file": "phase3_tier_s/goodson_pasis_dsn04.pdf",
+    "url": "https://www.pdl.cmu.edu/PDL-FTP/Storage/dsn04.pdf",
+    "status": "ERROR: HTTP Error 404: Not Found",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T15:40:42.971307+00:00"
+  },
+  {
+    "file": "phase3_tier_s/goodson_phd_thesis_04.pdf",
+    "url": "https://www.pdl.cmu.edu/PDL-FTP/Storage/CMU-PDL-04-103.pdf",
+    "status": "ERROR: HTTP Error 404: Not Found",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T15:40:45.283929+00:00"
+  },
+  {
+    "file": "phase3_tier_s/wylie_phd_thesis_05.pdf",
+    "url": "https://www.pdl.cmu.edu/PDL-FTP/Storage/CMU-PDL-05-103.pdf",
+    "status": "ERROR: HTTP Error 404: Not Found",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T15:40:47.964623+00:00"
+  },
+  {
+    "file": "phase3_tier_s/stadler_eth_tr260.pdf",
+    "url": "https://www.research-collection.ethz.ch/bitstream/handle/20.500.11850/69119/eth-3489-01.pdf",
+    "status": "ERROR: <urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T15:40:50.285139+00:00"
+  }
+]
