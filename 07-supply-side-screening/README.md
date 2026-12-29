@@ -23,7 +23,8 @@
 | [reports/stage3-cross-tagging-and-shortlist.md](reports/stage3-cross-tagging-and-shortlist.md) | **Stage 3 报告**：硬排除/同名撞人清洗与 Top 10 净新增短名单 |
 | [reports/stage4-dossier-verification.md](reports/stage4-dossier-verification.md) | **Stage 4 最终核验报告**：Top 10 一手档案、Tier S/A 分级与后续扩容方向 |
 | [reports/phase2-blind-spot-expansion-report.md](reports/phase2-blind-spot-expansion-report.md) | **Phase 2 盲区扩容报告**：Cambridge `UCAM-CL-TR`（591 份）、UC Berkeley `1990–2008`（2,695 份）、Putnam `1989–1993` 缺失波峰与工业界 ECC/电子现金专利池（合并总池 **4,960 人**，新增 **5 名 Tier S + 7 名 Tier A** 净新增档案） |
-| [data/phase2_expansion_pool.csv](data/phase2_expansion_pool.csv) / [phase2_shortlist.csv](data/phase2_shortlist.csv) | Phase 2 扩容数据池与 15 名一手核验短名单 |
+| [reports/tier-s-deep-forensic-audit.md](reports/tier-s-deep-forensic-audit.md) | **Tier S 9 人深度一手核验报告**：精确出生年、2008–2011 开源代码/RFC/ePrint/会议时间线重叠与硬冲突核查（审后分出 Group 1 Top 3） |
+| [data/phase2_expansion_pool.csv](data/phase2_expansion_pool.csv) / [phase2_shortlist.csv](data/phase2_shortlist.csv) / [tier_s_deep_audit.csv](data/tier_s_deep_audit.csv) | Phase 2 扩容数据池、15 名短名单与 9 名 Tier S 深度核验表 |
 
 ## 执行进度
 
@@ -33,3 +34,4 @@
 - [x] Stage 3：能力交叉打标、同名/硬排除清洗与短名单输出（34 人核验 → Top 10）
 - [x] Stage 4：Top 10 一手档案核验与最终报告（4 名 Tier S + 3 名 Tier A 净新增高契合样本）
 - [x] Phase 2 盲区扩容：剑桥/伯克利技术报告 + Putnam 1989–1993 + 工业界专利集群（总池扩至 **4,960 人**；新增 5 名 Tier S + 7 名 Tier A 净新增样本）
+- [x] Tier S 9 人一手时间线与开源代码深审（35 份一手原始存证；Group 1 Top 3 保留：Michael Szydlo、Bennet S. Yee、Todd C. Parnell）

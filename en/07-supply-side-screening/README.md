@@ -23,7 +23,8 @@ Instead of starting from public e-cash/P2P figures or public writing/code stylom
 | [`reports/stage3-cross-tagging-and-shortlist.md`](reports/stage3-cross-tagging-and-shortlist.md) | **Stage 3 Report**: Hard-exclusion & homonym cleanup and Top 10 net-new shortlist |
 | [`reports/stage4-dossier-verification.md`](reports/stage4-dossier-verification.md) | **Stage 4 Final Verification Report**: Primary-source dossiers for Top 10 candidates, Tier S/A triage, and Phase 2 expansion roadmap |
 | [`reports/phase2-blind-spot-expansion-report.md`](reports/phase2-blind-spot-expansion-report.md) | **Phase 2 Blind-Spot Expansion Report**: Cambridge `UCAM-CL-TR` (591 reports), UC Berkeley `1990–2008` (2,695 reports), Putnam `1989–1993` peak cohort & industrial ECC/e-cash patents (combined pool **4,960 persons**; +5 Tier S / +7 Tier A net-new dossiers) |
-| [`../../07-supply-side-screening/data/phase2_expansion_pool.csv`](../../07-supply-side-screening/data/phase2_expansion_pool.csv) / [`phase2_shortlist.csv`](../../07-supply-side-screening/data/phase2_shortlist.csv) | Phase 2 expansion dataset & 15 verified blind-spot shortlist records |
+| [`reports/tier-s-deep-forensic-audit.md`](reports/tier-s-deep-forensic-audit.md) | **Tier S Deep Forensic Audit (9 Core Candidates)**: Exact birth years, 2008–2011 OSS commit/RFC/ePrint/conference timeline overlaps & hard-conflict checks (Group 1 Top 3 retained) |
+| [`../../07-supply-side-screening/data/phase2_expansion_pool.csv`](../../07-supply-side-screening/data/phase2_expansion_pool.csv) / [`phase2_shortlist.csv`](../../07-supply-side-screening/data/phase2_shortlist.csv) / [`tier_s_deep_audit.csv`](../../07-supply-side-screening/data/tier_s_deep_audit.csv) | Phase 2 expansion pool, 15 verified blind-spot shortlist records & 9 Tier S deep-audit CSV |
 
 ## Execution Progress
 
@@ -33,3 +34,4 @@ Instead of starting from public e-cash/P2P figures or public writing/code stylom
 - [x] Stage 3: Capability & industry cross-tagging, homonym/hard-exclusion cleanup, and Top 10 shortlist
 - [x] Stage 4: Primary-source dossier verification (4 Tier S + 3 Tier A net-new high-fit retained samples)
 - [x] Phase 2 Blind-Spot Expansion: Cambridge/Berkeley Tech Reports + Putnam 1989–1993 + Industrial Patents (combined pool **4,960 persons**; +5 Tier S / +7 Tier A net-new samples)
+- [x] Tier S Deep Forensic Audit across all 9 core candidates (35 SHA-256 primary fetches; Group 1 Top 3 retained: Michael Szydlo, Bennet S. Yee, Todd C. Parnell)

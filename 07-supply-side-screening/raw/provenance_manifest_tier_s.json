@@ -1,0 +1,338 @@
+[
+  {
+    "file": "tier_s/sean_rhea_gc_commits_2008_2011.json",
+    "url": "https://api.github.com/repos/GoldenCheetah/GoldenCheetah/commits?since=2008-01-01T00:00:00Z&until=2011-05-01T00:00:00Z&per_page=100&page=1",
+    "status": 200,
+    "bytes": 363422,
+    "sha256": "fa0a917c22e33defbfa5a8698b2c9777ccb8eeb0c6cf30f867b557add6628546",
+    "fetched_utc": "2026-12-29T09:42:12.592734+00:00"
+  },
+  {
+    "file": "tier_s/sean_rhea_gc_commits_2008_2009.json",
+    "url": "https://api.github.com/repos/GoldenCheetah/GoldenCheetah/commits?since=2008-01-01T00:00:00Z&until=2009-12-31T23:59:59Z&per_page=100&page=1",
+    "status": 200,
+    "bytes": 310823,
+    "sha256": "6404f6d1dcbecc05842d908364336e29d37217bf2b68af5ef1eea54b52320d37",
+    "fetched_utc": "2026-12-29T09:42:14.927341+00:00"
+  },
+  {
+    "file": "tier_s/sean_rhea_site.html",
+    "url": "https://srhea.net/",
+    "status": "ERROR: <urlopen error [SSL: TLSV1_ALERT_PROTOCOL_VERSION] tlsv1 alert protocol version (_ssl.c:1129)>",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T09:42:16.618994+00:00"
+  },
+  {
+    "file": "tier_s/todd_parnell_commons_math_commits.json",
+    "url": "https://api.github.com/repos/apache/commons-math/commits?path=src/java/org/apache/commons/math/distribution/PascalDistributionImpl.java&per_page=30",
+    "status": 200,
+    "bytes": 19400,
+    "sha256": "b3ec274e18d7b0eda571f76c9d7556452d31c33decd116b42bf306a920411004",
+    "fetched_utc": "2026-12-29T09:42:17.796060+00:00"
+  },
+  {
+    "file": "tier_s/todd_parnell_commons_math_commits_v2.json",
+    "url": "https://api.github.com/repos/apache/commons-math/commits?path=src/main/java/org/apache/commons/math/distribution/PascalDistributionImpl.java&per_page=30",
+    "status": 200,
+    "bytes": 34520,
+    "sha256": "3ba7e391e3acd35a9b4cc24a644d062b1b778533b21020c791151b0b5075cbc2",
+    "fetched_utc": "2026-12-29T09:42:19.760153+00:00"
+  },
+  {
+    "file": "tier_s/todd_parnell_jira_math120.json",
+    "url": "https://issues.apache.org/jira/rest/api/2/issue/MATH-120",
+    "status": 200,
+    "bytes": 15693,
+    "sha256": "40fc5060e870749709ac3fe6ca78e32c76d4f3bb9c9c21e264f61ea69a881c3d",
+    "fetched_utc": "2026-12-29T09:42:21.080326+00:00"
+  },
+  {
+    "file": "tier_s/michael_szydlo_home.html",
+    "url": "http://www.szydlo.com/",
+    "status": 200,
+    "bytes": 10938,
+    "sha256": "5ef2170fa15ef7ccdfe25629781e535435c05a92fc9fa1eed3c6bb62432b58cd",
+    "fetched_utc": "2026-12-29T09:42:23.038083+00:00"
+  },
+  {
+    "file": "tier_s/michael_szydlo_bio.html",
+    "url": "http://www.szydlo.com/bio.html",
+    "status": "ERROR: HTTP Error 404: Not Found",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T09:42:24.088975+00:00"
+  },
+  {
+    "file": "tier_s/michael_szydlo_pubs.html",
+    "url": "http://www.szydlo.com/publications.html",
+    "status": "ERROR: HTTP Error 404: Not Found",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T09:42:25.025170+00:00"
+  },
+  {
+    "file": "tier_s/michael_szydlo_resume.html",
+    "url": "http://www.szydlo.com/resume.html",
+    "status": "ERROR: HTTP Error 404: Not Found",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T09:42:25.667699+00:00"
+  },
+  {
+    "file": "tier_s/jonathan_herzog_home.html",
+    "url": "https://jonathanherzog.com/",
+    "status": 200,
+    "bytes": 8333,
+    "sha256": "f9cf334e80b13060eda12a3f64f8dd9daab2e9216d36c5ae0d8f51d5b4fb2282",
+    "fetched_utc": "2026-12-29T09:42:26.300078+00:00"
+  },
+  {
+    "file": "tier_s/jonathan_herzog_cv.html",
+    "url": "https://jonathanherzog.com/cv/",
+    "status": "ERROR: HTTP Error 404: Not Found",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T09:42:27.814973+00:00"
+  },
+  {
+    "file": "tier_s/bennet_yee_home.html",
+    "url": "https://www.bennetyee.org/",
+    "status": 200,
+    "bytes": 9268,
+    "sha256": "c3a8e7e31b262f13f1a35bef0fa69be08a6981679675be17450909505a37a3fb",
+    "fetched_utc": "2026-12-29T09:42:29.012529+00:00"
+  },
+  {
+    "file": "tier_s/bennet_yee_nacl_github.json",
+    "url": "https://api.github.com/search/commits?q=author:bsy+org:chromium&per_page=30",
+    "status": 200,
+    "bytes": 55,
+    "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+    "fetched_utc": "2026-12-29T09:42:31.471094+00:00"
+  },
+  {
+    "file": "tier_s/daniel_brown_rfc5480.json",
+    "url": "https://datatracker.ietf.org/doc/rfc5480/doc.json",
+    "status": 200,
+    "bytes": 3856,
+    "sha256": "0c3615930717d7294273fa82d360921878b1560f38f1329099abdefc29121992",
+    "fetched_utc": "2026-12-29T09:42:32.901649+00:00"
+  },
+  {
+    "file": "tier_s/daniel_brown_rfc5753.json",
+    "url": "https://datatracker.ietf.org/doc/rfc5753/doc.json",
+    "status": 200,
+    "bytes": 3332,
+    "sha256": "4a85f98f77005acd2042760e5fa1fde94fc098f2a23eb3b386cdf499c978bcf8",
+    "fetched_utc": "2026-12-29T09:42:34.573877+00:00"
+  },
+  {
+    "file": "tier_s/daniel_brown_rfc5758.json",
+    "url": "https://datatracker.ietf.org/doc/rfc5758/doc.json",
+    "status": 200,
+    "bytes": 3837,
+    "sha256": "4dda05ef29480fd8cad4164833e9a52f76cac6a03fc6964eaafa0ca7849cd8c6",
+    "fetched_utc": "2026-12-29T09:42:35.819881+00:00"
+  },
+  {
+    "file": "tier_s/daniel_brown_rfc5915.json",
+    "url": "https://datatracker.ietf.org/doc/rfc5915/doc.json",
+    "status": 200,
+    "bytes": 2059,
+    "sha256": "0d01e47cb112e0925d25ef2dd5551a2f7a438e126b56a714bdfc3d14991ab5f5",
+    "fetched_utc": "2026-12-29T09:42:37.063427+00:00"
+  },
+  {
+    "file": "tier_s/eprint_2009_p1.html",
+    "url": "https://eprint.iacr.org/2009/",
+    "status": 200,
+    "bytes": 219585,
+    "sha256": "d87f94c14bdc53d6d16a857f9f1e141da18f5dc959bfac637b41ed46224e1bcf",
+    "fetched_utc": "2026-12-29T09:42:38.367777+00:00"
+  },
+  {
+    "file": "tier_s/eprint_2010_p1.html",
+    "url": "https://eprint.iacr.org/2010/",
+    "status": 200,
+    "bytes": 229324,
+    "sha256": "cbcbbfd5ab01743d3d70e772ce11cdbdfb1d44bbea754166ed5f999406338df2",
+    "fetched_utc": "2026-12-29T09:42:40.080597+00:00"
+  },
+  {
+    "file": "tier_s/eprint_2011_p1.html",
+    "url": "https://eprint.iacr.org/2011/",
+    "status": 200,
+    "bytes": 240715,
+    "sha256": "36dbe01b07ad1b168b745a6a2f10a2fdc0f764e431cdc71fe7102e83f1c96c2f",
+    "fetched_utc": "2026-12-29T09:42:41.281990+00:00"
+  },
+  {
+    "file": "tier_s/serjantov_pets2009.html",
+    "url": "https://petsymposium.org/2009/",
+    "status": 200,
+    "bytes": 4683,
+    "sha256": "0fc14dd3a5114664f2d7b7f551022f2773662a194725b99cfc5373d7bf51c529",
+    "fetched_utc": "2026-12-29T09:42:42.495731+00:00"
+  },
+  {
+    "file": "tier_s/serjantov_hotpets2009.html",
+    "url": "https://petsymposium.org/2009/hotpets/",
+    "status": "ERROR: HTTP Error 404: Not Found",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T09:42:44.012212+00:00"
+  },
+  {
+    "file": "tier_s/serjantov_pets2010.html",
+    "url": "https://petsymposium.org/2010/",
+    "status": 200,
+    "bytes": 5380,
+    "sha256": "dc5ec00d051385ca3acc515e40e4b3c4b4fee66deaa1add3e1bf18de75b2d302",
+    "fetched_utc": "2026-12-29T09:42:45.302756+00:00"
+  },
+  {
+    "file": "tier_s/serjantov_hotpets2010.html",
+    "url": "https://petsymposium.org/2010/hotpets/",
+    "status": "ERROR: HTTP Error 404: Not Found",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T09:42:46.510677+00:00"
+  },
+  {
+    "file": "tier_s/eprint_search_brown.html",
+    "url": "https://eprint.iacr.org/search?q=Daniel+Brown",
+    "status": 200,
+    "bytes": 76698,
+    "sha256": "89673b486c789c20a8e3b08668c64b1cfec92f0fc632f9d12d91558d03570a83",
+    "fetched_utc": "2026-12-29T09:42:47.721575+00:00"
+  },
+  {
+    "file": "tier_s/eprint_search_liskov.html",
+    "url": "https://eprint.iacr.org/search?q=Moses+Liskov",
+    "status": 200,
+    "bytes": 21749,
+    "sha256": "b956f76f0068b11bfb52b49b47a52651eec86c1f27f0fb5f56748040a11e8dfd",
+    "fetched_utc": "2026-12-29T09:42:48.962138+00:00"
+  },
+  {
+    "file": "tier_s/eprint_search_ferguson.html",
+    "url": "https://eprint.iacr.org/search?q=Niels+Ferguson",
+    "status": 200,
+    "bytes": 24004,
+    "sha256": "5e3e82c6b4b06f23011bbffc8962aebec094da95d321c43dce198a6b35745026",
+    "fetched_utc": "2026-12-29T09:42:50.101573+00:00"
+  },
+  {
+    "file": "tier_s/eprint_search_szydlo.html",
+    "url": "https://eprint.iacr.org/search?q=Michael+Szydlo",
+    "status": 200,
+    "bytes": 18718,
+    "sha256": "36e4f58f7906558ac8e44bde6bcb0f9e776b966c83ee8676c27ffbee631c2324",
+    "fetched_utc": "2026-12-29T09:42:51.781501+00:00"
+  },
+  {
+    "file": "tier_s/eprint_search_herzog.html",
+    "url": "https://eprint.iacr.org/search?q=Jonathan+Herzog",
+    "status": 200,
+    "bytes": 19049,
+    "sha256": "46f20a397114f3807c364a590267842412701174dbc6a61ca64c0c288033043a",
+    "fetched_utc": "2026-12-29T09:42:54.568890+00:00"
+  },
+  {
+    "file": "tier_s/eprint_search_serjantov.html",
+    "url": "https://eprint.iacr.org/search?q=Andrei+Serjantov",
+    "status": 200,
+    "bytes": 17474,
+    "sha256": "e68d3317d517b16c9bb174296a39746477a8660571097143cb09d85f3890dd7a",
+    "fetched_utc": "2026-12-29T09:42:56.593746+00:00"
+  },
+  {
+    "file": "tier_s/eprint_search_yee.html",
+    "url": "https://eprint.iacr.org/search?q=Bennet+Yee",
+    "status": 200,
+    "bytes": 20252,
+    "sha256": "55cf05a70bc5761544c6849317264e34a0c4318d0c1b51430c2c2c3c729981c8",
+    "fetched_utc": "2026-12-29T09:42:58.168584+00:00"
+  },
+  {
+    "file": "tier_s/michael_szydlo_resume2025b.pdf",
+    "url": "http://www.szydlo.com/Resume2025b.pdf",
+    "status": 200,
+    "bytes": 54756,
+    "sha256": "5cc9f48c02f8fbb0ae8e85afe41f0e63041e8f871251980cc9b64a326fbc5c0d",
+    "fetched_utc": "2026-12-29T09:45:13.788069+00:00"
+  },
+  {
+    "file": "tier_s/jonathan_herzog_resume.html",
+    "url": "https://jonathanherzog.com/resume/",
+    "status": 200,
+    "bytes": 11286,
+    "sha256": "7842f1f81e20794ef933240e69a65f72925284b5168986ddf615e4dc35e264fb",
+    "fetched_utc": "2026-12-29T09:45:14.622747+00:00"
+  },
+  {
+    "file": "tier_s/jonathan_herzog_programming.html",
+    "url": "https://jonathanherzog.com/programming/",
+    "status": 200,
+    "bytes": 12154,
+    "sha256": "8135fe3df4c93a7a7f992f07fb17c4822a3d920785c137af7d775aeb986a2311",
+    "fetched_utc": "2026-12-29T09:45:15.724806+00:00"
+  },
+  {
+    "file": "tier_s/jonathan_herzog_publications.html",
+    "url": "https://jonathanherzog.com/publications/",
+    "status": 200,
+    "bytes": 45673,
+    "sha256": "179829b32ea28d96868a21107ed7c093dd6debdbb4e9311b9ea1f6e6cc5af5fe",
+    "fetched_utc": "2026-12-29T09:45:16.712222+00:00"
+  },
+  {
+    "file": "tier_s/jonathan_herzog_archives.html",
+    "url": "https://jonathanherzog.com/archives.html",
+    "status": 200,
+    "bytes": 27141,
+    "sha256": "3dfad51183a196ecf282a73aaaf694cfc420f0b6d87469c2a18e446ab982a5e4",
+    "fetched_utc": "2026-12-29T09:45:17.731878+00:00"
+  },
+  {
+    "file": "tier_s/bennet_yee_ucsd.html",
+    "url": "https://www.bennetyee.org/ucsd-pages/index.html",
+    "status": 200,
+    "bytes": 13307,
+    "sha256": "7a41b910d67024a54f475ea27217d02197346a7dbab737e2be65e0724931d32e",
+    "fetched_utc": "2026-12-29T09:45:18.831093+00:00"
+  },
+  {
+    "file": "tier_s/sean_rhea_gc_by_author_p1.json",
+    "url": "https://api.github.com/repos/GoldenCheetah/GoldenCheetah/commits?author=sean.c.rhea@gmail.com&since=2008-01-01T00:00:00Z&until=2011-05-01T00:00:00Z&per_page=100&page=1",
+    "status": 200,
+    "bytes": 332651,
+    "sha256": "8fe9fb96634863b021f17f05cc59d39a5cba85c1e3c41fb7ee629ccc8a24369b",
+    "fetched_utc": "2026-12-29T09:45:20.510314+00:00"
+  },
+  {
+    "file": "tier_s/sean_rhea_gc_by_author_p2.json",
+    "url": "https://api.github.com/repos/GoldenCheetah/GoldenCheetah/commits?author=sean.c.rhea@gmail.com&since=2008-01-01T00:00:00Z&until=2011-05-01T00:00:00Z&per_page=100&page=2",
+    "status": 200,
+    "bytes": 330495,
+    "sha256": "02b207c714c9a8136694e0ef991193a72964c04409ee7678e98e3b989d6748a1",
+    "fetched_utc": "2026-12-29T09:45:22.578340+00:00"
+  },
+  {
+    "file": "tier_s/sean_rhea_gc_by_author_p3.json",
+    "url": "https://api.github.com/repos/GoldenCheetah/GoldenCheetah/commits?author=sean.c.rhea@gmail.com&since=2008-01-01T00:00:00Z&until=2011-05-01T00:00:00Z&per_page=100&page=3",
+    "status": 200,
+    "bytes": 330815,
+    "sha256": "b17b1129d43e7316b9f0c893aadf131a9755c9b429c145c07370dda1d86a35c4",
+    "fetched_utc": "2026-12-29T09:45:23.965881+00:00"
+  },
+  {
+    "file": "tier_s/sean_rhea_gc_2008_sample.json",
+    "url": "https://api.github.com/repos/GoldenCheetah/GoldenCheetah/commits?since=2008-08-01T00:00:00Z&until=2009-03-31T23:59:59Z&per_page=100&page=1",
+    "status": 200,
+    "bytes": 73583,
+    "sha256": "1732487d7902590c21fac6f4ae93818a067b29ed4c4024b47ef3b5f18cbc58ac",
+    "fetched_utc": "2026-12-29T09:45:25.701659+00:00"
+  }
+]

@@ -115,4 +115,5 @@ satoshi/
 - [`reports/stage3-cross-tagging-and-shortlist.md`](07-supply-side-screening/reports/stage3-cross-tagging-and-shortlist.md) — Stage 3 交叉打标、同名/硬排除清洗与 Top 10 短名单
 - [`reports/stage4-dossier-verification.md`](07-supply-side-screening/reports/stage4-dossier-verification.md) — Stage 4 Top 10 一手档案核验（4 Tier S + 3 Tier A）
 - [`reports/phase2-blind-spot-expansion-report.md`](07-supply-side-screening/reports/phase2-blind-spot-expansion-report.md) — **Phase 2 盲区扩容**（剑桥 `UCAM-CL-TR`、伯克利 1990–2008、Putnam 1989–1993 缺失波峰、工业界 ECC/电子现金专利池；+5 Tier S / +7 Tier A）
+- [`reports/tier-s-deep-forensic-audit.md`](07-supply-side-screening/reports/tier-s-deep-forensic-audit.md) — **Tier S 9 人深度一手核验**（精确出生年、2008–2011 开源提交/RFC/ePrint/会议时间线交叉与硬冲突审计）
 - `scripts/`、`raw/`、`data/` — 可复现脚本、SHA-256 溯源清单及结构化 CSV 名单
