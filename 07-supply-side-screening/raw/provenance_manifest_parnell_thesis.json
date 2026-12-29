@@ -1,0 +1,26 @@
+[
+  {
+    "file": "profiles/todd_parnell/44021696-MIT.pdf.txt",
+    "url": "https://dspace.mit.edu/server/api/core/bitstreams/0d41e8d7-c9c9-4d0c-8bb6-d923cb479f6e/content",
+    "status": "ERROR: HTTP Error 401: ",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T13:03:06.426090+00:00"
+  },
+  {
+    "file": "profiles/todd_parnell/44021696-MIT.pdf",
+    "url": "https://dspace.mit.edu/server/api/core/bitstreams/413612f0-943c-47ac-9204-0f8f8775038e/content",
+    "status": 200,
+    "bytes": 2597791,
+    "sha256": "3894bb6be5e4b17f50429e15e5bba01b27115b6b4aeb34a70b6ba0fd83931640",
+    "fetched_utc": "2026-12-29T13:03:08.679978+00:00"
+  },
+  {
+    "file": "profiles/todd_parnell/parnell_fc99_duke_http.html",
+    "url": "http://www.cs.duke.edu/~amink/publications/fc99.html",
+    "status": "ERROR: <urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-29T13:03:16.895402+00:00"
+  }
+]

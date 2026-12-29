@@ -3,7 +3,7 @@
 > **Language / 语言**: [中文](../../../07-supply-side-screening/profiles/03-todd-parnell-profile.md) | English  
 > **Profile Date**: 2026-12-29  
 > **Screening Tier**: Supply-Side Stage 1–4 + Tier S Deep Audit — **Group 1, Rank #3 (Core Retained Sample / Non-PhD Engineering Blind-Spot Archetype)**  
-> **Primary Provenance & Fetch Scripts**: [`provenance_manifest_profile_parnell.json`](../../../07-supply-side-screening/raw/provenance_manifest_profile_parnell.json) · [`provenance_manifest_tier_s.json`](../../../07-supply-side-screening/raw/provenance_manifest_tier_s.json) · [`profile_parnell_fetch.py`](../../../07-supply-side-screening/scripts/profile_parnell_fetch.py)  
+> **Primary Provenance & Fetch Scripts**: [`provenance_manifest_profile_parnell.json`](../../../07-supply-side-screening/raw/provenance_manifest_profile_parnell.json) · [`provenance_manifest_parnell_thesis.json`](../../../07-supply-side-screening/raw/provenance_manifest_parnell_thesis.json) · [`provenance_manifest_tier_s.json`](../../../07-supply-side-screening/raw/provenance_manifest_tier_s.json) · [`profile_parnell_fetch.py`](../../../07-supply-side-screening/scripts/profile_parnell_fetch.py) · [`audit_parnell_thesis.py`](../../../07-supply-side-screening/scripts/audit_parnell_thesis.py)  
 > **Evidentiary Disclaimer**: Built strictly from **publicly accessible, verifiable open-web records**, official MIT Libraries DSpace cataloging, US patent records, and primary Apache JIRA/GitHub archives (zero non-public PII, home addresses, or phone numbers). Strictly separates verified primary facts, open gaps, and soft constraints; **never makes or implies any Satoshi Nakamoto identity attribution**.
 
 ---
@@ -82,35 +82,43 @@ Directly fetched and audited Todd C. Parnell's raw, unmodified **15,809-byte pat
    - Language verified: **Java** (matching Apache Commons Math, MIT CS101, and Trilogy/Vecna enterprise stacks).
    - **Methodological Caution**: Line-by-line inspection reveals that portions of `PascalDistributionImpl.java`'s JavaDoc (including `can not be computed due to convergence` and even a copy-pasted `"Create a binomial distribution with the given number of trials"` constructor comment) were adapted directly from Apache's existing `BinomialDistributionImpl.java` template. Consequently, those boilerplate lines **must NOT be treated as personal prose stylometry**; his clearly original comments are concise and pragmatic (`// use MAX - 1 because MAX causes loop`, `// handle extreme values explicitly`, `// use default bisection impl`, and JIRA summary `"Implementation of the pascal distribution."`).
 
-### 5.2 Explicit C++ / Windows Evidence Gap
-- Public primary records confirm **Java** and mathematical/cryptographic protocol competence, but provide **zero direct primary evidence of C++ or Windows/Win32/MSVC systems programming**—an explicit technical gap noted below.
+### 5.2 Follow-Up Audit: Full-Text Forensics of the 61-Page 1999 MIT Thesis (`44021696-MIT.pdf`) & 23 Pages of Primary Code
+
+Directly fetched and audited Todd C. Parnell's complete 61-page MIT thesis submitted **May 20, 1999** ([`44021696-MIT.pdf`](../../../07-supply-side-screening/raw/provenance_manifest_parnell_thesis.json), 2,597,791 bytes, including 11 full `.java` source files in Appendix B pp. 38–61), yielding four decisive discoveries that open this previously opaque blind spot:
+
+1. **Author's Own Acknowledgments Explicitly Frame His Crypto Involvement (p. 3)**:
+   - *"Working with them in **my first and only foray into original crypto research** was enlightening, challenging, and ultimately a whole lot of fun. ... Thanks to Ron Rivest for encouraging us to turn a **half-baked class project** into publishable material."*
+   - Confirms directly that Financial Cryptography '99 originated as a Ron Rivest class project and represented what Parnell himself called his sole original cryptography research foray.
+2. **23 Pages of Primary Source Code Confirm Consistent Java/K&R Engineering Stack (pp. 38–61)**:
+   - Every `.java` file carries `@author Todd C. Parnell, tparnell@ai.mit.edu`, CVS timestamps `1999/03/31`–`1999/04/21`, and MIT Unix/Athena AFS path `/mit/tparnell/thesis/keys/` (`fop.mit.edu`);
+   - 100% **Java + JCE + RSA BSAFE Crypto-J** (tested Crypto-J's native C engine only via Java wrapper benchmarks), written in **K&R same-line braces** and **clean camelCase** (`secretHash`, `pubKey`, `testKey`) with **zero Hungarian notation and zero C++/Win32**—matching his 2006 Apache Commons Math Java patch seven years later.
+3. **34-Reference Bibliography Profile (pp. 34–36)**:
+   - Cites **Chaum (1981, 1985, 1991)**, **Chaum-Fiat-Naor (1988, *Untraceable electronic cash*) `[8]`**, **Onion Routing `[25]`**, **Crowds `[26]`**, **Schneier (*Applied Cryptography*) `[31]`**, and **Syverson-Stubblebine-Goldschlag (FC '97) `[32]`**;
+   - **Zero** citations to Haber & Stornetta timestamping, Hashcash, Feller (1957), elliptic curves, or Merkle trees.
+4. **Prose Spelling & Lexical Profile**:
+   - **Pure American English** (`favorite`, `behaviors`, `initialize`);
+   - **Recurring phonetic/transposition typos** throughout prose and source comments (`theoritical`, `verifibly`, `manupulated`, `refered`, `explicitely`, `programatic`, `symetric`, `assymetric`, `seperate`, `prinicpal`, `initilizing`)—contrasting noticeably with Satoshi's crisp, nearly typo-free UK-leaning prose (note: because MIT's archival PDF is scanned+OCR'd, automated double-space ratios are intentionally omitted for methodological rigor).
 
 ---
 
 ## 6. Balanced Assessment vs. Satoshi Profile (Zero Identity Attribution)
 
 ### 6.1 Hard Conflict Check
-- **Zero Verified Hard Conflicts**:
-  - **Exact birth year 1977** (age 31 in 2008), dead center of our 1965–1978 peak cohort;
-  - **US East / US Central residence (UTC-5 / UTC-6)**, fully consistent with Western posting time zones;
-  - **2007–2011 public timeline completely clear**: zero conference talks, ePrint papers, or OSS commit collisions.
+- **Zero Physical / Timeline Hard Conflicts**:
+  - **Exact birth year 1977** (age 31 in 2008), dead center of 1965–1978 peak;
+  - **US East / US Central residence (UTC-5 / UTC-6)**;
+  - **Completely blank post-`2006-02-24` public timeline**.
 
 ### 6.2 Major Convergences
-1. **Textbook Archetype of the "MIT Non-PhD Vanishing Industry Engineer" Blind Spot**: Trained in Ron Rivest's MIT cryptography seminar and published at Financial Cryptography '99, exited academia immediately after his 1999 `S.B./M.Eng.`, worked in closed-source industry (Trilogy → Vecna), and disappeared from the public web after February 2006.
-2. **Three-Way Interdisciplinary Intersection**:
-   - Financial cryptography & anonymous group protocols (FC '99, indexed in the 1998 Cypherpunks archive);
-   - Numerical implementation of the **Pascal / Negative Binomial distribution** (classic Feller discrete probability, Apache `MATH-120`, 2006);
-   - Distributed shared-object **peer ownership** patent (`US 6,629,153`).
-3. **Extreme Digital OpSec / Low Visibility**: No personal site, no LinkedIn, no X/Twitter, no GitHub, zero public commentary across 20 years.
+1. **Structural Blind-Spot Archetype**: 1977-born MIT `S.B./M.Eng.` who entered closed-source industry (Trilogy → Vecna) and vanished from the public web after February 2006;
+2. **Three-Way Intersection**: FC '99 anonymous group auth + 2006 Apache Pascal/Negative Binomial distribution patch + peer-ownership patent (`US 6,629,153`).
 
-### 6.3 Concrete Soft Tensions & Counter-Evidence
-1. **No Verified C++ / Windows / Low-Level Systems Track Record**: Unlike Profile #01 (Szydlo: 10K+ lines C/C++ + NTL + Windows XP proof) or Profile #02 (Yee: Google Native Client C/C++ x86 + Microsoft untraceable e-cash patent), Todd Parnell's only verified public code is Java, with **no primary evidence of building large-scale Win32/C++/wxWidgets/OpenSSL P2P software**.
-2. **No Verified Monetary Economics / E-Cash Payment Focus**: While FC '99 is a financial cryptography venue, his thesis addressed dynamic anonymous group membership rather than electronic cash, double-spend prevention, or monetary policy.
-3. **Sparse-Data Illusion Risk**: Low public exposure mechanically produces "zero known conflicts"—under strict evidentiary discipline, **absence of contradiction is never affirmative proof**.
+### 6.3 Concrete Soft Tensions & Counter-Evidence (Substantially Clarified by Full-Text Thesis)
+1. **Self-Described "Only Foray into Original Crypto Research" + Pure Java/K&R Stack**: Across both 1999 (MIT thesis, 23 pp. of Java) and 2006 (Apache Commons Math), Parnell's verified stack is consistently **Java/K&R/camelCase**, with zero C++/Win32/wxWidgets/OpenSSL or deep elliptic-curve evidence;
+2. **Marked Spelling & Prose-Quality Contrast**: Pure American spelling with frequent phonetic typos (`theoritical`, `verifibly`, `seperate`, `symetric`) diverges qualitatively from Satoshi's disciplined prose;
+3. **No Deep E-Cash Double-Spend, Timestamping, or Monetary Economics Record**.
 
 ### 6.4 Open Gaps
-- Post-2006 employment history, cities, and primary languages during 2007–2011 (whether he stayed at Vecna Technologies or transitioned into C++ finance/defense/systems engineering);
-- Full-text stylometric inspection of his 61-leaf 1999 MIT thesis (`44021696-MIT.pdf`) and FC '99 paper (double-space rate, spelling, citation graph);
-- Potential post-2003 patents filed under abbreviated names or unpublished corporate assignments.
+- Post-February 2006 employment history, cities, and languages (unindexed publicly).
 
-> **Overall Standing**: Todd C. Parnell is the **purest structural match in our 4,960-person supply-side pool to the "1977-born, non-PhD elite crypto M.Eng., numerical probability contributor, completely vanished into closed-source industry after 2006" blind-spot profile**—tempered by a major evidentiary gap regarding C++/Windows systems engineering and monetary/e-cash depth. Retained in **Group 1 (High-Uncertainty Blind-Spot Dossier)** with **zero identity attribution**.
+> **Overall Standing (Updated Post-1999 MIT Thesis Full-Text Audit)**: Reading all 61 pages of `44021696-MIT.pdf` resolves the earlier "opaque blind spot"—revealing Parnell's self-description of FC '99 as his *"first and only foray into original crypto research"*, a consistent 1999–2006 **Java/K&R** software profile, and distinct American prose/typo patterns. Objectively adjusted from Group 1 to **Group 2 (Clarified Blind-Spot Watchlist)**, leaving **Profile #01 (Dr. Michael Szydlo)** as our **sole unchallenged Group 1 #1 Core Retained Sample** across all 9 Tier S dossiers, with **zero identity attribution**.

@@ -3,7 +3,7 @@
 > **语言 / Language**：中文 | [English](../../en/07-supply-side-screening/profiles/03-todd-parnell-profile.md)  
 > **建档日期**：2026-12-29  
 > **所属分层**：供给侧 Stage 1–4 + Tier S 深审 **Group 1 排名第 3（核心保留样本 / 非 PhD 工程硕本盲区代表）**  
-> **原始取证与溯源清单**：[`provenance_manifest_profile_parnell.json`](../raw/provenance_manifest_profile_parnell.json) · [`provenance_manifest_tier_s.json`](../raw/provenance_manifest_tier_s.json) · [`profile_parnell_fetch.py`](../scripts/profile_parnell_fetch.py)  
+> **原始取证与溯源清单**：[`provenance_manifest_profile_parnell.json`](../raw/provenance_manifest_profile_parnell.json) · [`provenance_manifest_parnell_thesis.json`](../raw/provenance_manifest_parnell_thesis.json) · [`provenance_manifest_tier_s.json`](../raw/provenance_manifest_tier_s.json) · [`profile_parnell_fetch.py`](../scripts/profile_parnell_fetch.py) · [`audit_parnell_thesis.py`](../scripts/audit_parnell_thesis.py)  
 > **证据声明**：本档案仅基于**完全公开、合规可核查**的互联网信息、MIT 图书馆 DSpace 官方编目、专利与开源社区（Apache JIRA/GitHub）一手记录构建（不含任何非公开个人隐私/住址/电话），严格区分「已核实一手事实」「未核实缺口」与「软约束」，**绝不构成且绝不暗示对中本聪身份的任何指认**。
 
 ---
@@ -82,35 +82,43 @@
    - 该补丁为 **Java**（符合 Apache Commons Math 项目与 Trilogy/Vecna 企业开发栈）；
    - **方法论审慎标注**：逐行比对发现，补丁中 `PascalDistributionImpl.java` 的部分 JavaDoc 模板（如 `can not be computed due to convergence`、甚至构造器注释中残留的 `"Create a binomial distribution with the given number of trials"`）系直接复制 Apache 原有 `BinomialDistributionImpl.java` 改造而来，**不能误将其当作 Parnell 个人自然散文文风指纹**；真正属于其手写的部分体现为极简务实风格（如 `// use MAX - 1 because MAX causes loop`、`// handle extreme values explicitly`、`// use default bisection impl`，以及 JIRA 极简说明 `"Implementation of the pascal distribution."`）。
 
-### 5.2 开源工具链与 C++ 盲区诚实标注
-- 公开一手记录仅直接证实了其 **Java（MIT CS101 / Apache Commons Math / Trilogy）** 与数学/密码协议能力，**尚未找到任何直接证实其精通 C++ 或 Windows/Win32/MSVC 开发的公开一手代码样本**（这是本档案必须明确标注的关键能力缺口）。
+### 5.2 追加深审：61 页 MIT 1999 硕士论文原件（`44021696-MIT.pdf`）与 23 页一手源码实测
+
+本轮通过 MIT DSpace REST 接口直接下载并精读了 Todd C. Parnell 于 **1999 年 5 月 20 日**提交的 61 页原始学位论文 [`44021696-MIT.pdf`](../raw/provenance_manifest_parnell_thesis.json)（2,597,791 字节，含第 38–61 页全部 11 个完整 `.java` 源文件），获得四项彻底消除“盲区黑箱”的一手发现：
+
+1. **本人致谢原话明确界定其密码学定位（第 3 页 *Acknowledgments*）**：
+   - *「Working with them in **my first and only foray into original crypto research** was enlightening, challenging, and ultimately a whole lot of fun. ... Thanks to Ron Rivest for encouraging us to turn a **half-baked class project** into publishable material.」*
+   - 这句话直接证实：Financial Cryptography '99 论文并非其长期深耕密码学研究的起点，而是他在 Ron Rivest 课堂上的一次课程项目延伸与**自述的“唯一一次原创密码研究尝试”**。
+2. **完整一手代码栈与编码指纹（第 38–61 页，11 个 Java 源文件）**：
+   - 所有源文件均署名 **`@author Todd C. Parnell, tparnell@ai.mit.edu`**，CVS 时间戳覆盖 `1999/03/31` 至 `1999/04/21`，运行于 MIT Unix/Athena AFS 环境（`/mit/tparnell/thesis/keys/`，`fop.mit.edu`）；
+   - 技术栈 **100% 为 Java + JCE + RSA BSAFE Crypto-J**（文中虽测试调用了 Crypto-J 的 C 原生库，但仅作 Java 包装层性能对比），采用 **K&R 同行大括号**（`public void encode(...) {`）与**纯驼峰命名**（`secretHash`、`pubKey`、`testKey`），**零匈牙利命名法、零 C++ / Win32 痕迹**——与其 7 年后在 Vecna 提交的 2006 Apache Commons Math Java 补丁高度一致。
+3. **34 篇参考文献图谱（第 34–36 页）**：
+   - 直接引证了 **Chaum (1981, 1985, 1991)**、**Chaum-Fiat-Naor (1988, *Untraceable electronic cash*) `[8]`**、**Onion Routing `[25]`**、**Crowds `[26]`**、**Bruce Schneier (*Applied Cryptography*) `[31]`** 以及 **Syverson-Stubblebine-Goldschlag (FC '97) `[32]`**；
+   - **未引用** Haber & Stornetta 时间戳、Hashcash、Feller 概率论、椭圆曲线（ECC）或 Merkle 树文献。
+4. **一手散文拼写与语言习惯实测**：
+   - **纯美式英语**：`favorite`、`behaviors`、`initialize`；
+   - **高频拼写/音译笔误特征**：原文正文与亲手代码注释中反复出现独特拼写误差（如 `theoritical`、`verifibly`、`manupulated`、`refered`、`explicitely`、`programatic`、`symetric`、`assymetric`、`seperate`、`prinicpal`、`initilizing`）——与中本聪极度严谨、几无低级拼写失误的英式倾向书面语存在明显质感差异（注：因 MIT 论文 PDF 系扫描+OCR 归档件，故不对其句末双空格做无效机器计数）。
 
 ---
 
 ## 六、与中本聪画像的平衡评估（不作身份指认）
 
 ### 6.1 硬冲突核查（Hard Conflicts）
-- **零已知硬冲突**：
+- **无绝对物理/时间线硬冲突**：
   - **精确出生年 1977 年**（2008 年 31 岁），正中本仓库 1965–1978 核心年龄波峰；
-  - **常驻美东/美中（UTC-5 / UTC-6）**，完全落入中本聪发帖作息对应的合法西方时区；
-  - **2007–2011 公开时间线完全干净**：无会议演讲冲突、无 ePrint 论文重叠、无外部开源提交撞车。
+  - **常驻美东/美中（UTC-5 / UTC-6）**，落入合法西方时区；
+  - **2006-02-24 之后公开时间线完全空白**。
 
 ### 6.2 显著高契合点（Convergences）
-1. **教科书级的「MIT 非 PhD 工程硕本 + 闭源工业界完全消失」样本**：完美命中本仓库 Stage 2 提出的结构性盲区假设——具备顶尖名校（MIT Ron Rivest 密码课 + Financial Cryptography '99）跨学科训练，却在 1999 年拿完 `S.B. / M.Eng.` 后直接离开学术界，最终在 2006 年后从公共互联网彻底蒸发。
-2. **「金融密码学匿名协议 + 概率分布数值实现 + 对等所有权架构」三重跨界交集**：
-   - 金融密码学与匿名群认证（FC '99，并在 1998 Cypherpunks 列表出现）；
-   - 亲手实现 **Pascal / 负二项分布（Feller 经典概率分布之一）** 并处理数值收敛边界（Apache Commons Math `MATH-120`，2006）；
-   - 分布式共享对象「对等所有权（peer ownership）」专利（US `6,629,153`）。
-3. **极致的数字低曝光**：无 LinkedIn、无 X/Twitter、无 GitHub、无个人网站，2006 年 2 月后全网零公开发声。
+1. **「1977 年生 + MIT 工程硕本 + 闭源工业界完全消失」结构形态**：1999 年拿完 `S.B./M.Eng.` 即入工业界（Trilogy → Vecna），2006 年后从公共互联网彻底蒸发；
+2. **「FC '99 匿名群认证 + 2006 Pascal 负二项分布实现 + 对等所有权专利」跨界交集**。
 
-### 6.3 显著软张力与反面证据（Soft Tensions）
-1. **缺乏直接的 C++ / Windows / 密码学底层工程实证**：与 Profile #01（Szydlo：10K+ 行 C/C++ + NTL + Windows XP 实证）和 Profile #02（Yee：Google Native Client C/C++ x86 + Microsoft 不可追踪电子现金专利）相比，Todd Parnell 的公开实证代码仅有 Java（Apache Commons Math），**尚无任何公开一手证据证明其具备独立编写 1.4 万行 Win32/C++/wxWidgets/OpenSSL 完整 P2P 系统的实战履历**。
-2. **缺乏直接的货币理论 / 经济史 / 电子现金支付深耕记录**：虽然发表于 Financial Cryptography '99，但其论文核心是**动态匿名群成员认证**而非电子现金/防双花/货币政策，也未见其公开撰写过货币或金融经济分析文章。
-3. **极低样本量带来的“伪高契合风险”**：信息越少、越容易呈现「零冲突」——在证据论上，**缺乏公开矛盾绝不等于正面证据充分**。
+### 6.3 显著软张力与反面证据（经 61 页论文原件审计后大幅增强）
+1. **本人亲口定位为“唯一一次原创密码研究”+ 全栈 Java 工程师画像**：1999 年 MIT 论文（23 页 Java 源码）与 2006 年 Apache 补丁（Java）跨越 7 年均呈现一致的 **Java/K&R/驼峰**工程画像，完全缺乏 C++ / Win32 / wxWidgets / OpenSSL 与深层椭圆曲线密码学实证；
+2. **显著的拼写习惯与文风质感差异**：论文与注释中密集出现纯美式拼写与高频拼写笔误（`theoritical` / `verifibly` / `seperate` / `symetric`），与中本聪高度克制、拼写严谨的文本质感反差鲜明；
+3. **缺乏电子现金防双花、时间戳与货币经济学深度积累**。
 
 ### 6.4 待补缺口（Open Gaps）
-- 2006 年 2 月之后（尤其 2007–2011 年）的雇主变更、常驻城市与技术栈（是否长期留在 Vecna Technologies、或转入 C++ 金融/国防/系统工程公司）；
-- MIT 1999 年 61 页论文原文（`44021696-MIT.pdf`）与 Financial Cryptography '99 论文全文的深度散文文风实测（检验双空格率、拼写习惯与文献引用网络）；
-- 是否存在 2003 年后未以“Todd C. Parnell”全名检索到的其他企业专利。
+- 2006 年 2 月之后的雇主变更、常驻城市与技术栈演进（公开网络暂无索引）。
 
-> **综合定位**：Todd C. Parnell 是本仓库 4,960 人供给侧大池中**结构形态最贴合「1977 年生、非 PhD 顶尖名校密码硕士、精通概率分布数值实现、进入闭源工业界后于 2006 年彻底蒸发」盲区模型**的代表性样本；但其核心短板在于**缺少 C++/Windows 底层系统与电子现金/货币理论的一手实证**。保留为 **Group 1 核心观察档案（信息缺口最大型）**，**不作任何身份归属结论**。
+> **综合定位（经 61 页 MIT 论文原件审计更新）**：本轮全文取证彻底打开了 Todd C. Parnell 的“黑箱盲区”——其 1999 年自述 *「first and only foray into original crypto research」*、跨 1999–2006 高度一致的 **Java/K&R 工程栈**、以及明显不同的美式拼写与笔误特征，大幅降低了其作为密码/C++ 全栈核心候选人的相对权重。客观由原 Group 1 调整为 **Group 2（已核明之盲区观察样本）**，**绝不作任何身份归属结论**。
