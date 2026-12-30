@@ -2,7 +2,7 @@
 
 > **Language / 语言**: English | [中文](../../../07-supply-side-screening/reports/grand-synthesis-supply-side-screening.md)  
 > **Updated Date**: 2026-12-30  
-> **Evidence & Ethics Discipline**: Synthesizes all four supply-side expansion waves and both primary-source forensic audit waves. Every harvest used sanctioned public APIs and institutional archives logged with SHA-256 provenance manifests; strictly adheres to *absence of public evidence of a capability ≠ absence of capability*, zero anti-bot/auth bypasses, zero private PII, and **zero claim or implication of Satoshi Nakamoto identity attribution**.
+> **Evidence & Ethics Discipline**: Synthesizes all four supply-side expansion waves and both primary-source forensic audit waves. Every harvest used sanctioned public APIs and institutional archives logged with SHA-256 provenance manifests; strictly adheres to *absence of public evidence of a capability ≠ absence of capability* (see the full 19-candidate symmetric re-ranking: [`no-missing-evidence-penalty-ranking-19-candidates.md`](no-missing-evidence-penalty-ranking-19-candidates.md)), zero anti-bot/auth bypasses, zero private PII, and **zero claim or implication of Satoshi Nakamoto identity attribution**.
 
 ---
 

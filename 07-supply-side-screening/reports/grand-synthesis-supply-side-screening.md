@@ -2,7 +2,7 @@
 
 > **语言 / Language**：中文 | [English](../../en/07-supply-side-screening/reports/grand-synthesis-supply-side-screening.md)  
 > **更新日期**：2026-12-30  
-> **方法论与证据纪律**：本报告汇总全部四轮供给侧上游扩张与两波一手深度取证结果。所有原始采集均通过公开合规接口/官方归档获取并附 SHA-256 存证清单，严格遵循「缺公开能力实证 ≠ 无该项能力」原则，未绕过任何反爬/认证门、不含私人隐私信息，**绝不作任何中本聪身份归因**。
+> **方法论与证据纪律**：本报告汇总全部四轮供给侧上游扩张与两波一手深度取证结果。所有原始采集均通过公开合规接口/官方归档获取并附 SHA-256 存证清单，严格遵循「缺公开能力实证 ≠ 无该项能力」原则（详见 19 人对称重算榜：[`no-missing-evidence-penalty-ranking-19-candidates.md`](no-missing-evidence-penalty-ranking-19-candidates.md)），未绕过任何反爬/认证门、不含私人隐私信息，**绝不作任何中本聪身份归因**。
 
 ---
 

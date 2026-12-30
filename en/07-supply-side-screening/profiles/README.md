@@ -2,7 +2,7 @@
 
 > **Language / 语言**: [中文](../../../07-supply-side-screening/profiles/README.md) | English  
 > **Last Updated**: 2026-12-30  
-> **Unified Standard**: All **19** bilingual dossiers follow the exact 6-section forensic template (Identity & Homonym Cleanup, Full Social-Media OSINT Sweep, 2007–2011 Exact Timeline, Bibliography & Patents, Primary-Source Technical/Code/Stylometry Forensics, and Balanced Assessment), backed by SHA-256 provenance manifests. Strictly adheres to *absence of public evidence of a capability ≠ absence of capability*, public records only, and **zero Satoshi Nakamoto identity attribution**.
+> **Unified Standard**: All **19** bilingual dossiers follow the exact 6-section forensic template (Identity & Homonym Cleanup, Full Social-Media OSINT Sweep, 2007–2011 Exact Timeline, Bibliography & Patents, Primary-Source Technical/Code/Stylometry Forensics, and Balanced Assessment), backed by SHA-256 provenance manifests. Strictly adheres to *absence of public evidence of a capability ≠ absence of capability* (see [19-Candidate No-Missing-Evidence-Penalty Ranking](../reports/no-missing-evidence-penalty-ranking-19-candidates.md)), public records only, and **zero Satoshi Nakamoto identity attribution**.
 
 | # | Candidate | Birth Year (Age in 2008) | 2008–2011 Time Zone | Social Visibility | Key Primary-Source Forensics | Final Audit Tier | Profile Link |
 |---:|---|---|---|---|---|---|---|
