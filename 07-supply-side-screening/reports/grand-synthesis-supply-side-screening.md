@@ -22,7 +22,7 @@
 
 | 终审梯队 | 排名与候选人 | 档案 | 核心硬匹配优势 | 核心一手制约 / 校准依据 |
 |---|---|---|---|---|
-| **Group 1A（唯一核心保留）** | **1. Dr. Michael Gregory Szydlo** | [`#01`](../profiles/01-michael-szydlo-profile.md) | 约 1968–1971 生、美东 UTC-5、Windows XP `PCTeX` 实证、C/C++ + NTL 量化金融/零知识风险证明、Merkle 树与哈希碰撞、2007 离 RSA Labs 入 Akamai 闭源工程、极低社媒曝光 | 缺 2008–2011 一手公开源码与双空格实测（属信息缺失而非反证） |
+| **Group 1A（唯一核心保留）** | **1. Dr. Michael Gregory Szydlo** | [`#01`](../profiles/01-michael-szydlo-profile.md) · [专项深挖](szydlo-deep-osint-vs-satoshi.md) | 精确锁定 **~1970–1971 生**、35 年美东 UTC-5（10 点一手作息 `0/10` 落谷底）、`szydlo.com` `2002-02-20` GoDaddy 注册且 2006–2011 冻结；复原 2006 旧简历补齐 **1999–2000 比利时鲁汶广播协议（与白皮书文献 [5] 同城同年）、1998 阿姆斯特丹 ABN-AMRO、Aetna Windows GUI/C++/\$4B 按揭违约模型/蒙特卡洛、16 岁邮票商、个人专利 `US 8,156,029`** + 两份 Windows XP `PCTeX` 路径 + 极低社媒与 `Resume2025-no contact` 脱敏习惯 | **深挖锁定 3 项清晰反向约束**：① 贯穿 23 年（连 2 页 2006 简历都出现 10+ 处）的慢性错拼习惯（`mortage`/`quantatative`/`less that`）、100% `can not`、纯美式拼写、0%–27% 双空格与数学论文感叹号；② Microsoft Word 2003 / PCTeX 5.0 工具链（零 OpenOffice 痕迹）；③ 2009–2011 Akamai 晋升 Manager 带 6 名高工并主导 25 人项目的高管理负载 |
 | **Group 1B（高契合强保留）** | **2. Michael J. Wiener** | [`#11`](../profiles/11-michael-wiener-profile.md) | 滑铁卢非博士工业界密码架构师（Entrust PKI + Irdeto C/C++ 白盒）、渥太华 **UTC-5**、哈希碰撞/ECC 密码分析 + **98 篇 2009–2010 博文实测 85.9%–97.6% 双空格 + 天然加拿大英美混拼** + 金融货币写作 | 缺 P2P/BFT/电子现金直接实证；出生约 1963–1964 偏年长临界；2008–2010 兼具 Irdeto 研发与年均约 200 篇博文双重负荷 |
 | **Group 1B（高契合强保留）** | **3. Michael Harkavy** | [`#12`](../profiles/12-michael-harkavy-profile.md) | 约 1972–1976 生、CMU → **1998-09 迁入 UC Berkeley（UTC-8）**；1996 与余仕斌合著 *Anonymous Atomic Transactions*，1998 原件同时融合 **Vickrey 经济学 + `3t < m` 容错 MPC + 匿名数字现金保证金 + 概率误差界**；**1999 后彻底蒸发 27 年** | 缺 1999 年后 C/C++/Windows 系统工程与职业去向实证 |
 | **Group 1B / 2 临界** | **4. Jeffrey Robert Burstein** | [`#10`](../profiles/10-jeffrey-burstein-profile.md) | **1975 年生**、MIT 1998 Ron Rivest 非博士硕士；46 页论文原件实证 **Windows NT 首选、`NPMM32.DLL` + 注册表 + 本地硬盘钱包 + 前缀位哈希铸币机 `CoinMint` + `distributed.net` 联想 + 中介监管风险警告**；1998 后学术归零 | 100% 美式拼写；缺 P2P/BFT 与概率论深度推导实证；与 VeriSign VIP 产品经理 Jeff Burstein 是否同人待核 |
@@ -38,7 +38,8 @@
    - 仅读 Todd Parnell 的 61 页论文致谢页，就发现其亲口声明 FC '99 是“唯一一次原创密码尝试”；
    - 仅拉取 Bennet Yee 的 393 条 NaCl 提交时间戳，就量化出 `10:00–14:59 UTC = 0/393` 的 4–5 小时硬昼夜相位偏移；
    - 仅读 Jeffrey Burstein 的 46 页论文与 Michael Harkavy 的 14 页论文，才发掘出 `NPMM32.DLL` / Windows 注册表 / `distributed.net` 以及 `bif@cs.cmu.edu` 迁往 UC Berkeley 的关键一手事实；
-   - 仅测 Ben Lynn 的 1,120 行 PBC 源码与 Michael Wiener 的 98 篇 2009–2010 博文，就立刻区分了“100% Linux/K&R/2空格/单空格”与“86%–98% 双空格 + 加拿大英美混拼”。
+   - 仅测 Ben Lynn 的 1,120 行 PBC 源码与 Michael Wiener 的 98 篇 2009–2010 博文，就立刻区分了“100% Linux/K&R/2空格/单空格”与“86%–98% 双空格 + 加拿大英美混拼”；
+   - 对排位第一的 Michael Szydlo 做 Wayback 旧简历、RDAP/DNS 与 28 份文件全语料深挖后（见 [`szydlo-deep-osint-vs-satoshi.md`](szydlo-deep-osint-vs-satoshi.md)），既补齐了鲁汶 `1999–2000`、阿姆斯特丹 `1998`、Windows GUI 与按揭违约模型等罕见履历重合，也同步暴露出贯穿 23 年的慢性拼写/校对指纹（`mortage`/`quantatative`/`less that`/`can not`）与 Word/PCTeX 工具链反差，证明深度取证能同时防止“漏看”与“过度归因”。
 2. **「学术消失节点」并非假说，而是真实存在且高密度产出的群体**：本库在 MIT、CMU、ETH Zurich、Cornell、NYU、Oxford 均实证捕获了大量在 1995–2007 年写下电子现金、盲签名、哈希碰撞或 P2P 奠基作品后**彻底退出公开学术/开源索引 20–28 年**的工程师（如 Burstein、Harkavy、Stadler、D'Amiano、Puniya、Leslie）。
 3. **公开学术与专利上游渠道已出现边际收益收敛**：经过 4 轮覆盖全球 **13 所顶级高校 × 5,669 名独立人物**后，Phase 4 虽再添 442 名净增作者，但已未再出现新的 Group 1A/1B 样本。
 4. **结构性剩余盲区透明声明**：本供给侧体系天然受限于“至少留下过一条 1990–2008 公开学术论文、硕士论文、竞赛获奖或专利记录”的门槛——若真实作者系**从未发表过任何论文、硕论或专利的纯自学/闭源工业界或游戏/金融底层程序员**，则仍位于本 5,669 人学术-专利供给侧池之外。这一边界必须与全库结论一并诚实呈现。
