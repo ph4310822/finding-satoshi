@@ -1,0 +1,16 @@
+{
+  "total_merged_unique": 5666,
+  "already_audited_or_known_faculty": 722,
+  "surviving_unverified_rescue_pool": 4639,
+  "track_R4_CRYPTO_PATENT_PUTNAM_SILENT": 972,
+  "rescued_unknown_region": 3804,
+  "rescued_from_old_tier3_reserve": 4182,
+  "track_R1_ECASH_POW_VANISHER": 41,
+  "track_R5_OTHER_SILENT": 3137,
+  "rescued_sparse_1_2_works": 3190,
+  "track_R2_NON_PHD_ENG_VANISHER": 38,
+  "track_R3_TIMESTAMP_P2P_BFT_VANISHER": 451,
+  "bio_noise_filtered": 178,
+  "verified_prolific_academic_or_famous": 121,
+  "hard_excluded_verified_conflict": 6
+}

@@ -112,6 +112,7 @@ satoshi/
 - **旗舰总述长文**：[`reports/from-dead-ends-to-supply-side-screening-investigation-chronicle.md`](07-supply-side-screening/reports/from-dead-ends-to-supply-side-screening-investigation-chronicle.md) — **《寻找中本聪的方法论突围：从传统猜想的死胡同，到供给侧跨学科筛选与「缺失证据」的再审视》**（建议首读）
 - [`reports/grand-synthesis-supply-side-screening.md`](07-supply-side-screening/reports/grand-synthesis-supply-side-screening.md) — 供给侧跨学科筛选全周期总复盘报告（5,669 人 × 13 校 × 19 份档案）
 - [`reports/no-missing-evidence-penalty-ranking-19-candidates.md`](07-supply-side-screening/reports/no-missing-evidence-penalty-ranking-19-candidates.md) — **19 位候选人「缺失证据不扣分」对称重算排行榜**
+- [`reports/rescreen-no-missing-penalty-round2-report.md`](07-supply-side-screening/reports/rescreen-no-missing-penalty-round2-report.md) — **全库 5,669 人「缺失不扣分」二轮回捞重筛报告**（四赛道回捞 4,639 幸存池 + 14 位新候选 OSINT 首轮核验，新发现 6 位高优先节点）
 - [`profiles/README.md`](07-supply-side-screening/profiles/README.md) — 19 份核心候选人双语全景档案总索引（`#01`–`#19`）
 - [`README.md`](07-supply-side-screening/README.md) & [`methodology-and-plan.md`](07-supply-side-screening/methodology-and-plan.md) — 五大供给侧渠道与 Stage 1–4 完整方案
 - [`reports/stage1-pool-construction-report.md`](07-supply-side-screening/reports/stage1-pool-construction-report.md) — Stage 1 多通道建池（4,864 人 / 4,356 净新增）
