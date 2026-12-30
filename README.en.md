@@ -102,10 +102,14 @@ Preserves internal script relative paths (already in English; large re-downloada
 
 ---
 
-## 7. [`en/07-supply-side-screening/`](en/07-supply-side-screening/) — Supply-Side Interdisciplinary Screening (Stage 1–4)
+## 7. [`en/07-supply-side-screening/`](en/07-supply-side-screening/) — Supply-Side Interdisciplinary Screening & 19 Full Profiles (Stage 1–4 & Phase 2–4)
 
-Shifts from Archive-First public stylometry to **upstream supply-side capability screening** (pre-2008 cryptography + probability + monetary/payment capability × 1965–1978 birth cohort × Western time zones UTC-8 to UTC+0), targeting **industry-pivot and non-PhD academic vanishing nodes**:
+Shifts from Archive-First public stylometry to **upstream supply-side capability screening** across **13 top global universities and 5,669 unique persons**, producing **19 standardized 6-section bilingual forensic dossiers** (`#01`–`#19`):
 
+- **Flagship Investigation Chronicle**: [`reports/from-dead-ends-to-supply-side-screening-investigation-chronicle.md`](en/07-supply-side-screening/reports/from-dead-ends-to-supply-side-screening-investigation-chronicle.md) — *Breaking Out of the Dead Ends in the Search for Satoshi Nakamoto* (**Recommended Start**)
+- [`reports/grand-synthesis-supply-side-screening.md`](en/07-supply-side-screening/reports/grand-synthesis-supply-side-screening.md) — Grand Synthesis Report (5,669 Persons × 13 Universities × 19 Profiles)
+- [`reports/no-missing-evidence-penalty-ranking-19-candidates.md`](en/07-supply-side-screening/reports/no-missing-evidence-penalty-ranking-19-candidates.md) — **Symmetric Re-Ranking of All 19 Profiled Candidates Under the "No Missing-Evidence Penalty" Rule**
+- [`profiles/README.md`](en/07-supply-side-screening/profiles/README.md) — Master Index of All 19 Core Candidate Profiles (`#01`–`#19`)
 - [`README.md`](en/07-supply-side-screening/README.md) & [`methodology-and-plan.md`](en/07-supply-side-screening/methodology-and-plan.md) — 5-channel supply-side methodology and Stage 1–4 funnel
 - [`reports/stage1-pool-construction-report.md`](en/07-supply-side-screening/reports/stage1-pool-construction-report.md) — Stage 1 pool construction (**4,864 unique persons / 4,356 net-new** across 93 SHA-256 archived primary sources)
 - [`reports/stage2-hard-filter-and-vanishing-nodes.md`](en/07-supply-side-screening/reports/stage2-hard-filter-and-vanishing-nodes.md) — Stage 2 hard-field filtering (**444 priority pool**: 92 net-new multi-channel vanishing nodes + 45 MIT non-PhD engineering blind spots)

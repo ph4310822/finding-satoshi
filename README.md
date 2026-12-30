@@ -105,10 +105,14 @@ satoshi/
 
 ---
 
-## 7. `07-supply-side-screening/` — 供给侧跨学科初筛与盲区扩容（Stage 1–4 + Phase 2）
+## 7. `07-supply-side-screening/` — 供给侧跨学科初筛、盲区扩容与 19 位全景档案（Stage 1–4 + Phase 2–4）
 
-从“密码学 + 概率论 + 货币/支付文献跨学科能力 + 1965–1978 世代 + 欧美时区”出发，执行 Stage 1–4 与 Phase 2 盲区扩容（合并独立人物库 **4,960 人**，累计 **9 名 Tier S** 净新增高契合样本）：
+从“密码学 + 概率论 + 货币/支付文献跨学科能力 + 1965–1978 世代 + 欧美时区”出发，执行四轮供给侧筛选与两波一手深度取证（覆盖全球 **13 所顶级高校 × 5,669 名独立人物**，建成 **19 份** 6 板块双语全景档案）：
 
+- **旗舰总述长文**：[`reports/from-dead-ends-to-supply-side-screening-investigation-chronicle.md`](07-supply-side-screening/reports/from-dead-ends-to-supply-side-screening-investigation-chronicle.md) — **《寻找中本聪的方法论突围：从传统猜想的死胡同，到供给侧跨学科筛选与「缺失证据」的再审视》**（建议首读）
+- [`reports/grand-synthesis-supply-side-screening.md`](07-supply-side-screening/reports/grand-synthesis-supply-side-screening.md) — 供给侧跨学科筛选全周期总复盘报告（5,669 人 × 13 校 × 19 份档案）
+- [`reports/no-missing-evidence-penalty-ranking-19-candidates.md`](07-supply-side-screening/reports/no-missing-evidence-penalty-ranking-19-candidates.md) — **19 位候选人「缺失证据不扣分」对称重算排行榜**
+- [`profiles/README.md`](07-supply-side-screening/profiles/README.md) — 19 份核心候选人双语全景档案总索引（`#01`–`#19`）
 - [`README.md`](07-supply-side-screening/README.md) & [`methodology-and-plan.md`](07-supply-side-screening/methodology-and-plan.md) — 五大供给侧渠道与 Stage 1–4 完整方案
 - [`reports/stage1-pool-construction-report.md`](07-supply-side-screening/reports/stage1-pool-construction-report.md) — Stage 1 多通道建池（4,864 人 / 4,356 净新增）
 - [`reports/stage2-hard-filter-and-vanishing-nodes.md`](07-supply-side-screening/reports/stage2-hard-filter-and-vanishing-nodes.md) — Stage 2 硬边界过滤与学术消失节点分层（444 核心优先池 / 45 MIT 非博士盲区）
