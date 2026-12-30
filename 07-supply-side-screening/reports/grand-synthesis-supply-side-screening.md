@@ -1,8 +1,8 @@
-# 供给侧跨学科筛选总复盘报告（Stage 1–4 + Phase 2–4 全周期 · 5,669 人 × 13 校 × 13 份深度全景档案）
+# 供给侧跨学科筛选总复盘报告（Stage 1–4 + Phase 2–4 全周期 · 5,669 人 × 13 校 × 19 份深度全景档案）
 
 > **语言 / Language**：中文 | [English](../../en/07-supply-side-screening/reports/grand-synthesis-supply-side-screening.md)  
-> **结项日期**：2026-12-29  
-> **方法论与证据纪律**：本报告汇总全部四轮供给侧上游扩张与一手深度取证结果。所有原始采集均通过公开合规接口/官方归档获取并附 SHA-256 存证清单，未绕过任何反爬/认证门、不含私人隐私信息，**绝不作任何中本聪身份归因**。
+> **更新日期**：2026-12-30  
+> **方法论与证据纪律**：本报告汇总全部四轮供给侧上游扩张与两波一手深度取证结果。所有原始采集均通过公开合规接口/官方归档获取并附 SHA-256 存证清单，严格遵循「缺公开能力实证 ≠ 无该项能力」原则，未绕过任何反爬/认证门、不含私人隐私信息，**绝不作任何中本聪身份归因**。
 
 ---
 
@@ -14,7 +14,7 @@
 | **Phase 2 盲区扩容** | 剑桥 `UCAM-CL-TR`（591 份）+ 伯克利 1990–2008（2,695 份）+ Putnam 1989–1993 缺失波峰 + 工业界 ECC/电子现金专利池 | +172（精准） | **4,960 / 4,960** | 新增 **5 名 Tier S + 7 名 Tier A** |
 | **Phase 3 四校扩容** | **Stanford + CMU + ETH Zurich + Cornell**（1990–2008 双主题 16 份快照，15.88 MB） | +173（精准） | **5,123 / 5,227** | 新增 **4 名 Phase 3 Tier S + 5 名 Tier A** |
 | **Phase 4 六校收官** | **Oxford + UCL + Princeton + Toronto + NYU + UIUC**（1990–2008 双主题 12 份快照，9.31 MB） | +312（精准） | **5,423 / 5,669** | 新增 **2 名 Phase 4 Tier S（Group 2）+ 3 名 Tier A**，呈现明显边际收益收敛 |
-| **一手深度取证合计** | **36 名**跨阶段高信号候选人完成一手 PDF / 源码 / Git / 博文 / 专利 / OSINT 核验，**13 名**建成完整 6 章节双语全景档案（`#01`–`#13`） | — | **5,669 名总库 / 13 份完整档案** | 最终沉淀 **1 名 Group 1A + 4 名 Group 1B/临界 + 8 名 Group 2/3 对照样本** |
+| **一手深度取证合计** | **36 名**跨阶段高信号候选人完成一手 PDF / 源码 / Git / 博文 / 专利 / OSINT 核验，**19 名**建成完整 6 章节双语全景档案（`#01`–`#19`） | — | **5,669 名总库 / 19 份完整档案** | 最终沉淀 **1 名 Group 1A + 4 名 Group 1B/临界 + 14 名 Group 2/3 对照样本** |
 
 ---
 
@@ -27,7 +27,7 @@
 | **Group 1B（高契合强保留）** | **3. Michael Harkavy** | [`#12`](../profiles/12-michael-harkavy-profile.md) · [专项深挖](harkavy-deep-osint-vs-satoshi.md) | 约 1972–1976 生、CMU → **1998-09 迁入 UC Berkeley（UTC-8）**；Wayback 钉死离开伯克利窗 **`2000-08` 至 `2001-04`**（`~harkavy` 0 字节空壳 → 404）；1996 与余仕斌合著 *Anonymous Atomic Transactions*，四域齐备；**2001 后彻底蒸发 25 年** | 缺 2001 年后 C/C++/Windows 系统工程与职业去向实证（属高隐私可观测性真空，不作能力否决） |
 | **Group 1B / 2 临界** | **4. Jeffrey Robert Burstein** | [`#10`](../profiles/10-jeffrey-burstein-profile.md) · [合集深挖](group1b-and-group2-deep-forensics.md) | **1975 年生**、MIT 1998 Ron Rivest 非博士硕士；46 页论文原件实证 **Windows NT 首选、`NPMM32.DLL` + 注册表 + 本地硬盘钱包 + 前缀位哈希铸币机 `CoinMint` + `distributed.net` 联想 + 中介监管风险警告**；1998 后学术归零 | 100% 美式拼写；缺公开 P2P/概率推导实证（记作缺口）；`RFC 6287` 核实 VeriSign VIP `Jeff Burstein` 致谢 |
 | **Group 1B / 2 临界** | **5. Dr. Bennet S. Yee（余仕斌）** | [`#02`](../profiles/02-bennet-yee-profile.md) · [合集深挖](group1b-and-group2-deep-forensics.md) | **1996 匿名原子交易 + USPS IBIP 邮资 + `US 5,781,723` + 1997 引证 Haber & Stornetta + `2005-08-09` 反银行随笔 + 94%–100% 双空格**（注：已纠偏 `US 5,768,385` 系 Daniel R. Simon 独创） | **393 条 Google NaCl 提交（`10–14 UTC = 0/393`）+ 38 篇个人博客（`05–10 UTC = 21.1%`）双线坐实较中本聪晚 4–5 小时相位偏移** + 2009–2011 212 条全职提交 + 约 1962–1963 生 |
-| **Group 2（次级观察与标杆对照）** | **Dr. Markus A. Stadler (`#13`)**、**Todd C. Parnell (`#03`)**、**Dr. Moses D. Liskov (`#04`)**、**Dr. Daniel R. L. Brown (`#05`)**、**Dr. Andrei Serjantov (`#06`)**、**Stefano D'Amiano**、**Dr. Prashant Puniya**、**Dr. Chris Hall**、**Kai Wei**、**Stuart G. Stubblebine**、**Robert Gallant / Lambert** | [`#03`–`#06`, `#13`](../profiles/README.md) · [合集深挖](group1b-and-group2-deep-forensics.md) | 各自具备强单域/双域能力与行业背景（补证 Stadler 1999 `Payserv AG`、Liskov 原始 `.tex` 讲义、Serjantov 2005 HTML `17.6%` 双空格等） | 分别在时区（UTC+1）、17.6% 双空格与高管人格、2008–2010 高频公开负荷（39 次 IETF RFC）、MITRE 联邦路径或 Java/笔误特征上存在明确一手制约 |
+| **Group 2（次级观察与标杆对照）** | **Dr. Markus A. Stadler (`#13`)**、**Todd C. Parnell (`#03`)**、**Dr. Moses D. Liskov (`#04`)**、**Dr. Daniel R. L. Brown (`#05`)**、**Dr. Andrei Serjantov (`#06`)**、**Kai Wei (`#14`)**、**Stefano D'Amiano (`#15`)**、**Dr. Prashant Puniya (`#16`)**、**Dr. Chris Hall (`#17`)**、**Dr. Stuart G. Stubblebine (`#18`, 2/3 临界)**、**Dr. Sattam S. Al-Riyami (`#19`, 2/3 临界)** 等 | [`#03`–`#06`, `#13`–`#19`](../profiles/README.md) · [第一波合集](group1b-and-group2-deep-forensics.md) · [第二波合集](group2-wave2-6-candidates-deep-forensics.md) | 各自具备强单域/双域能力与消失节点特征（补证 Stadler 1999 `Payserv AG`、Serjantov `17.6%` 双空格、Kai Wei *WhoPay* 公钥硬币/泊松建模、D'Amiano BofA MD、Puniya *Stuck with SHA*、Chris Hall Twofish 同名消歧、Stubblebine `DoCoMo USA` 客户表） | 分别在时区（瑞士 UTC+1、**Al-Riyami 阿曼 UTC+4 核明破案**）、非母语语法痕迹（Wei / Puniya）、年代偏早与商业专利/专家证人负载（Stubblebine ~1961）、17.6% 双空格与高管人格（Serjantov）、39 次 IETF RFC（Brown）、纯算术几何转向（Hall）或 MITRE/Java 特征上存在客观一手制约 |
 | **Group 3（已实证降权）** | **Dr. Sean Rhea (`#07`)**、**Niels Ferguson (`#08`)**、**Dr. Jonathan Herzog (`#09`)**、**Dr. Ben Lynn**、**Tim Deegan**、**Joe Leslie-Hurd**、**Garth Goodson / Jay Wylie**、**Philippe Golle**、**Michael Hamburg**、**Ildar Khamitov**、**Douglas Stebila** 等 | [`#07`–`#09`](../profiles/README.md) | 早期筛选看似高度匹配（如 DigiCash、OpenDHT、PBC C 库、Xen、BFT 存储） | 一手 Git 提交/源码/时间线取证揭示硬性或四维联合背离（如 Rhea 300 条 Qt 提交、Ferguson `2008-10-31` 同日 Skein 提交、Herzog 独缺 C++、Ben Lynn 100% K&R/2空格/Linux/Haskell、Goodson/Wylie 纯磁盘存储、Khamitov 圣彼得堡 UTC+3、Stebila 澳洲 UTC+10） |
 
 ---
