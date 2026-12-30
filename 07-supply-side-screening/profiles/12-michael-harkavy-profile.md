@@ -1,9 +1,9 @@
 # 候选人全景档案 #12：Michael Harkavy
 
 > **语言 / Language**：中文 | [English](../../en/07-supply-side-screening/profiles/12-michael-harkavy-profile.md)  
-> **建档日期**：2026-12-29  
+> **建档日期**：2026-12-29（**2026-12-30 专项深挖增补**，详见 [`harkavy-deep-osint-vs-satoshi.md`](../reports/harkavy-deep-osint-vs-satoshi.md)）  
 > **样本来源**：Phase 3 上游扩容（CMU）→ Phase 3 Tier S 4 人一手深审新晋 **Group 1B**  
-> **一手存证清单**：[`provenance_manifest_phase3_tier_s.json`](../raw/provenance_manifest_phase3_tier_s.json)（含 14 页 USENIX EC '98 最佳学生论文原件 `harkavy_ec98_auctions.pdf`、Crossref/OpenAlex/ePrint 零命中存证）  
+> **一手存证清单**：[`provenance_manifest_phase3_tier_s.json`](../raw/provenance_manifest_phase3_tier_s.json)、[`provenance_manifest_harkavy_deep.json`](../raw/profiles/michael_harkavy_deep/provenance_manifest_harkavy_deep.json)（含 Wayback `cs.berkeley.edu/~harkavy` 54 条 CDX 考古、USENIX EC '96 索引原件、`harkavy.com` RDAP 与 14 页原件审计）  
 > **证据纪律声明**：本档案严格依据公开 USENIX 论文原件、OpenAlex、Crossref 与 IACR ePrint 公开记录整理，不含任何私人地址/电话等隐私信息，**绝不构成任何中本聪身份归因**。
 
 ---
@@ -78,4 +78,4 @@
 | **反伪装与消失节点特征** | **极高（27 年彻底蒸发）** | 1999 年后全网学术、开源与社媒归零，2007–2011 无公开时间线冲突 |
 | **主要信息缺口** | **缺乏 1999 后 C/C++ 与系统实现证据** | 公开文献停留在 1999 年协议设计阶段，缺乏其后 10 年工程技术栈与真实职业去向实证 |
 
-**综合定级**：**Group 1B（Phase 3 最高优先级净增保留样本）**。Michael Harkavy 凭借 **1996–1998 年即同时打通「匿名数字现金 + 微观经济博弈 + `3t < m` 容错分布式协议 + 概率界」+ 与 Bennet Yee 直连 + 1998 迁往 UC Berkeley + 1999 后彻底蒸发 27 年**的罕见组合，成为 Phase 3 扩容中含金量最高的净增发现；因缺乏 1999 年后 C/C++/Windows 工程实证与现代文风样本，审慎定位于 **Group 1B**。
+**综合定级**：**Group 1B（Phase 3 最高优先级净增保留样本 · 2026-12-30 专项深挖补全）**。新增 Wayback CDX 考古首次将其离开 UC Berkeley 计算机系（`~harkavy` 从 `2000-08-15` 0 字节空壳主页变为 `2001-05-01` 永久 404）的窗口钉死在 **`2000-08` 至 `2001-04`**，并新发现其作为第一署名者参与撰写的 USENIX EC '96 技术报告 *Reports on the Technical Presentations*（详见 [`harkavy-deep-osint-vs-satoshi.md`](../reports/harkavy-deep-osint-vs-satoshi.md)）。严格贯彻「缺公开能力实证 ≠ 无该项能力」原则，其 2001 年后零公开 C++/Windows 足迹属极致隐匿下的**可观测性真空**而非能力否决；因无 2001–2011 年可验证工程/时区/文风样本，审慎稳居 **Group 1B**。

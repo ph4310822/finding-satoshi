@@ -35,7 +35,7 @@
 | 时间段 | 经核验职业与公开产出 | 证据来源 |
 |---|---|---|
 | **1994–1996** | 就读 **ETH Zurich** 攻读密码学博士（导师 **Ueli Maurer**），与 **Jan Camenisch、Jean-Marc Piveteau** 在 EUROCRYPT '95、CRYPTO '96、IEEE S&P 等顶级会议密集发表 **5 篇**奠基性论文（累计被引 **1,362 次**），开创**公平盲签名（Fair Blind Signatures）**、**可撤回隐私数字支付系统**、**公开可验证秘密共享（PVSS）**与高效群签名。 | ETH Zurich / DBLP / OpenAlex |
-| **1997** | 加入位于苏黎世的**瑞士联合银行信息技术实验室（UBS UBILAB）**，与 Markus Michels 继续研究银行级电子支付系统与可转换不可否认签名（ETH TR-260 / 1997）。 | UBILAB / ETH TR-260 |
+| **1997–1999** | 加入位于苏黎世的**瑞士联合银行信息技术实验室（UBS UBILAB）**研究银行级电子支付（ETH TR-260 / 1997）；**2026-12-30 Wayback 考古新补证**：`1999-02-24` ETH 个人归档页显示其于 1999 年初转任瑞士苏黎世银行电子支付处理公司 **`Payserv AG`**（`markus.stadler@acm.org`），主页置顶德语原文布莱希特《伽利略传》名言（详见 [`group1b-and-group2-deep-forensics.md`](../reports/group1b-and-group2-deep-forensics.md)）。 | UBILAB / ETH Wayback `1999-02-24` |
 | **1999–2018（涵盖 2007–2011 核心窗）** | **彻底离开公开学界**，加入总部位于瑞士楚格的著名加密设备商 **Crypto AG**，近二十年间一路晋升为**研发与产品管理总监（Head of Development and Product Management）**，曾率队**从零设计专有高安全加密芯片**。2008–2011 年间全职深耕闭源加密硬件/固件管理与瑞士企业研发体系。 | Confare / Inside-IT |
 | **2018–至今** | Crypto AG 清算重组期间参与管理层收购，成为 **CyOne Security AG** 联合所有者、董事会成员兼 **CTO**，并任 **InfoGuard AG** 联合所有者/私人投资者（后期逐步卸任 CyOne 执行职务，专注专项密码学事务）。 | Inside-IT / CyOne 官方公告 |
 

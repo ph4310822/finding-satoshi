@@ -1,9 +1,9 @@
 # 候选人全景档案 #11：Michael J. Wiener
 
 > **语言 / Language**：中文 | [English](../../en/07-supply-side-screening/profiles/11-michael-wiener-profile.md)  
-> **建档日期**：2026-12-29  
+> **建档日期**：2026-12-29（**2026-12-30 专项深挖增补**，详见 [`wiener-deep-osint-vs-satoshi.md`](../reports/wiener-deep-osint-vs-satoshi.md)）  
 > **样本来源**：供给侧 Stage 1–4 工业界密码学池 → Stage 4 Tier A → Tier A 10 人一手取证深审新晋 **Group 1B**  
-> **一手存证清单**：[`provenance_manifest_tier_a.json`](../raw/provenance_manifest_tier_a.json)、[`provenance_manifest_tier_a_supp.json`](../raw/provenance_manifest_tier_a_supp.json)（含 `michaeljamesonmoney.com` 2009–2010 年归档原文、`wiener_eprint.html` 与 `wiener_crossref.json`）  
+> **一手存证清单**：[`provenance_manifest_tier_a.json`](../raw/provenance_manifest_tier_a.json)、[`provenance_manifest_tier_a_supp.json`](../raw/provenance_manifest_tier_a_supp.json)、[`provenance_manifest_wiener_deep.json`](../raw/profiles/michael_wiener_deep/provenance_manifest_wiener_deep.json)（745 篇 2007–2011 博文 / 242,578 词、187 条本人实时评论回复、3 篇比特币随笔全文、RDAP 与 Windows PDF 原件）  
 > **证据纪律声明**：本档案严格依据公开学术发表、USPTO 公开专利、公开个人博客 `michaeljamesonmoney.com` 及会议官方履历整理，不含任何私人地址/电话等隐私信息，**绝不构成任何中本聪身份归因**。
 
 ---
@@ -100,4 +100,4 @@
 | **软信号（句末双空格 + 英联邦混拼）** | **全库罕见双重合** | 2009–2010 一手博文实测 **85.9%–97.6% 句末双空格** + 天然加拿大英美混拼 |
 | **2008–2010 公开时间负载** | **显著软约束** | 全职 Irdeto 白盒密码研发 + 年均约 200 篇高密度理财博文写作，并行时间窗口较紧张 |
 
-**综合定级**：**Group 1B（高契合跨学科工业界样本保留）**。Michael J. Wiener 是整个供给侧筛选中**文风软信号（86%–98% 双空格 + 加拿大英美混拼）× 非博士工业界密码架构（滑铁卢本科 + Entrust PKI + Irdeto 白盒）× 哈希碰撞/ECC 数学 × 2007–2010 金融货币写作**叠加最罕见的样本之一；将其置于 **Group 1B**（位于 Michael Szydlo 之下）的客观原因在于：① 公开履历中缺乏分布式 P2P / 拜占庭容错 / 电子现金系统直连；② 出生年略早于核心窗（~1963–1964）；③ 2008–2010 期间兼具 Irdeto 全职研发与高频理财博客双重公开负载。
+**综合定级**：**Group 1B（高契合跨学科工业界样本保留 · 2026-12-30 专项深挖补全）**。经 745 篇 2007–2011 博文（242,578 词）、187 条本人实时评论回复、3 篇比特币全文随笔及 Windows PDF 元数据深挖（详见 [`wiener-deep-osint-vs-satoshi.md`](../reports/wiener-deep-osint-vs-satoshi.md)），Wiener 进一步展现出全库罕见的正向组合：① **187 条实时回复实测 `05:00–10:59 UTC = 1.1%`（2/187）**，几乎逐小时吻合中本聪睡眠谷底；② **242,578 词零非语法双词重复 + 100% `cannot`（19:0）+ 91.0% 双空格 + 天然加拿大英美混拼**；③ **Windows PDF 实证（`Acrobat Distiller 2.1 for Windows`）**与 `leading zero bits` 碰撞搜索；④ 自述终生刻意拒绝管理岗以保自由工时与技术专注。严格按「缺公开能力实证 ≠ 无该项能力」原则，其未见公开 P2P/BFT 论文仅作信息缺口记录而非能力否决；将其继续定位于 **Group 1B** 的主要客观制约在于：① 2008–2011 每月不断更产出 18–27 篇博文 + Irdeto 全职研发的双重时间负载（仅 2011-04 降至 12 篇）；② 出生年略早于核心窗（~1963–1964）；③ 2018–2026 三篇比特币长文保持一贯的保守指数派旁观怀疑立场（软先验）。

@@ -51,7 +51,7 @@
 |---|---|---|
 | **1979 – 1985** | **Tektronix Corp.**（俄勒冈州，**UTC-8**）<br>*（1979–1981 顾问；1981–1985 与 OSU 本科并行）* | **Software Assurance Engineer**（Automated Instrument Compatibility Evaluation 组）：设计并开发 `TESTPAK` 自动化兼容测试系统，以及**网络协议故障注入系统（network protocol fault injection system）** |
 | **1986-06 – 1994-12** | **Carnegie Mellon University**（匹兹堡，**UTC-5**）<br>*（1991/1997 夏 IBM 顾问；1993–1994 USPS 顾问）* | **Ph.D. 研究助理 & 博士后（导师 J. Doug Tygar，合作 R. Rashid / A. Spector）**：参与 **`StrongBox`、`CAMELOT`（分布式事务设施）、`Mach` 微内核与 `Dyad` 安全协处理器系统**；主导美国邮政署（USPS）**密码学邮资凭证（IBIP / 电子邮票）**设计 |
-| **1994-12 – 1996-01** | **Microsoft Corp.**（华盛顿州 Redmond，**UTC-8**） | **Cryptographer / Software Design Engineer**（Cryptography Group）：① 与 **Josh Benaloh、Butler Lampson、Dan Simon** 等共同设计 **PCT 协议**（后与 SSL v3 合并成为 **IETF TLS**）；② 与 **Daniel R. Simon**、Matthew W. Thomlinson 共同发明 **Microsoft「不可追踪电子现金」专利（US 5,768,385）**及无偏伪随机数生成器专利（US 5,778,069） |
+| **1994-12 – 1996-01** | **Microsoft Corp.**（华盛顿州 Redmond，**UTC-8**） | **Cryptographer / Software Design Engineer**（Cryptography Group）：① 与 **Josh Benaloh、Butler Lampson、Dan Simon** 等共同设计 **PCT 协议**（后与 SSL v3 合并成为 **IETF TLS**）；② 与 **Josh Benaloh** 共同发明便携设备自认证专利 **`US 5,781,723`**（注：2026-12-30 一手专利核查纠偏——微软 `US 5,768,385` *Untraceable electronic cash* 唯一署名发明人为同事 Daniel R. Simon，非 Bennet Yee） |
 | **1996-01 – 2003** | **UC San Diego（UCSD CSE 系）**（加州 La Jolla，**UTC-8**）<br>*（1998–2000 任 Microsoft/Qualcomm/Vadem 顾问；**1999–2001 任电子支付初创公司 `EmailFund, Inc.` 顾问**）* | **Assistant Professor**（密码与安全组核心成员，与 **Mihir Bellare** 长期合作）：获 1998 NSF CAREER 奖；主持 **Sanctuary 移动代码安全项目**；提出**前向完整性（Forward Integrity）与前向安全对称密码（Forward-Security）**；担任 **USENIX Electronic Commerce 1998 程序主席**、**Financial Cryptography '99** / ACM CCS / NDSS / USENIX Security 委员；教授操作系统（CSE 121/221）、系统编程（CSE 30）、Unix 编程与计算机安全，指导学生开发 Windows 平台开源 SSH 客户端 **FiSSH** |
 | **2003 – ~2016（近 13 年）** | **Google Inc.**（加州 Mountain View，**UTC-8**） | **Staff / Senior Software Engineer（Security & Systems）**：**离开学术教职转入工业界**，成为 Google 两大底层安全系统的核心架构师与作者：<br>① **Native Client（NaCl）**：面向 Windows/Linux/macOS 浏览器运行不可信 x86 原生代码的 **C/C++ 软件故障隔离（SFI）沙箱**；<br>② **Google ALTS（原 LOAS）**：Google 全球云数据中心内部 RPC/IPC 应用层传输加密认证基础设施 |
 | **2008 – 2011（精确重叠核查）** | **Google Inc.（Mountain View，UTC-8）** | ① **2008-03-18**：在个人博客发帖评论 Wired 基因新闻；<br>② **2008-12（12 月上旬）**：Google 正式开源发布 **Native Client（NaCl）**（与中本聪 2008-10-31 发白皮书、2009-01-03 创世区块高度重叠）；<br>③ **2008-12-15**：在个人博客发布单行 Python 骑士巡游求解器《Fun with python》，**此后博客完全停更近 10 年**；<br>④ **2009-05-17 至 20**：以**第一作者**身份在加州奥克兰 **2009 IEEE Symposium on Security and Privacy（IEEE S&P / Oakland '09）** 发表并报告 ***Native Client: A Sandbox for Portable, Untrusted x86 Native Code***（合著者含后来任 MIT 数字货币计划主任的 **Neha Narula** 及 Tavis Ormandy 等）；<br>⑤ **2010-01**：NaCl 论文发表于 *Communications of the ACM*；<br>⑥ **2010-08-11 至 13**：合著 ***Adapting Software Fault Isolation to Contemporary CPU Architectures*** 发表并报告于华盛顿特区 **19th USENIX Security Symposium（2010）**；<br>⑦ **2008–2011 年 IACR ePrint 发文为 0 篇** |
@@ -89,12 +89,11 @@
 | **2010** | *Adapting Software Fault Isolation to Contemporary CPU Architectures* | **19th USENIX Security 2010** | David Sehr, Robert Muth, Cliff Biffle 等 | x86-64 / ARM 底层架构 |
 | 2021 | ***SoK: Validating Bridges as a Scaling Solution for Blockchains*** / *Shades of Finality and Layer 2 Scaling* | IACR ePrint `2021/1589` / arXiv | Patrick McCorry, Chris Buckland, **Dawn Song** | **区块链共识最终性与 Layer 2 跨链桥** |
 
-### 4.2 已核实美国专利（核心精选）
-- **US 5,768,385**（1998-06-16，Microsoft Corp.）：***Untraceable electronic cash***（与 **Daniel R. Simon**、Matthew W. Thomlinson 共同发明）—— **一手核实其亲手设计并持有不可追踪电子现金协议专利！**
-- **US 5,778,069**（1998，Microsoft Corp.）：*Non-biased pseudo random number generator*（无偏伪随机数生成器）
-- **US 5,781,723**（1998，Microsoft Corp.）：*System and method for self-identifying a portable information device to a computing unit*（与 **Josh Benaloh** 合作）
+### 4.2 已核实美国专利（2026-12-30 一手纠偏版）
+- **US 5,781,723**（1998，Microsoft Corp.）：*System and method for self-identifying a portable information device to a computing unit*（与 **Josh Benaloh** 合作，经本人 2003 年 `cv.pdf` 第 7 页一手核实）
 - **UCSD Case SD 99-115**（with Noriya Kobayashi）：*System and Method for Delivering and Examining Digital Tickets*（电子票务防双花，获 NEC 与德国初创授权）
 - **US 8,424,082** / **US 8,997,225**（Google Inc.）：Native Client（NaCl）跨平台不可信原生代码验证与沙箱执行系列专利
+- *⚠️ 一手事实纠偏记录*：本档案初版曾依据二手索引将微软 `US 5,768,385`（*Untraceable electronic cash*）归于 Bennet Yee 名下；2026-12-30 拉取 Google Patents 完整原件与本人 CV 第 7 页核验后确认，该专利唯一署名发明人为同组同事 **Daniel R. Simon**（详见 [`group1b-and-group2-deep-forensics.md`](../reports/group1b-and-group2-deep-forensics.md)）。Yee 本人的电子现金/支付一线实证依然来自 1996 *Anonymous Atomic Transactions*、USPS IBIP 密码学邮资及 1999–2001 `EmailFund, Inc.` 顾问履历，并新补证 **`2005-08-09` 博客《Economic Disintermediation and Banks》**与 **`bennetyee.org` `2003-08-28` RDAP / `2009-01-03` 创世区块当日快照**；同时其全量 38 篇博客发帖小时分布（`05–10 UTC = 8/38 = 21.1%`）与 393 条 NaCl 提交（`10–14 UTC = 0/393`）双线互证其 4–5 小时硅谷夜猫子相位偏移。
 
 ---
 

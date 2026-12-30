@@ -84,8 +84,9 @@ Directly downloaded and audited his 162-page Cambridge thesis [`ucam_cl_tr_604.p
 2. **Strikingly Authentic "British Base + Mixed `-ize` US Spelling" Prose**:
    - Pages 11–18 display unmistakable **British English**: **`organisations`**, **`travelling`**, **`analyse`**, **`analysing`**, **`summarised`**, **`specialised`**, **`Generalising`**, alongside unmistakably British cultural idioms (**`making a phone call from a telephone box`** and an opening **Winston Churchill** epigraph);
    - **Simultaneously mixes American `-ize` forms within the exact same document**: **`anonymize`** (p. 12), **`Anonymizing`** (p. 18), **`Randomization`** (§5.3)—closely echoing Satoshi's UK-leaning hybrid spelling profile.
-3. **Code & Systems Engineering Gap**:
-   - Verified early work touches **Haskell/FRP**, formal socket semantics (*UDP Calculus*), and simulations, followed by credit-quant finance; **no public primary evidence of standalone Win32/C++/wxWidgets desktop software or OpenSSL cryptographic engineering**.
+3. **Code Gap & 2026-12-30 Wayback Double-Space Measurement**:
+   - Verified early work touches **Haskell/FRP**, formal socket semantics (*UDP Calculus*), and simulations, followed by credit-quant finance; lack of public C++/Win32 code is recorded strictly as an observability gap (credit quants frequently use C++).
+   - **2026-12-30 Deep-Dive Update**: Auditing his archived `2005-03-07` hand-coded Cambridge homepage `~aas23` (80 Wayback captures; see [`group1b-and-group2-deep-forensics.md`](../reports/group1b-and-group2-deep-forensics.md)) measures **only `17.6%` (`3 / 17`) sentence-end double spacing (82.4% single-spaced)**, and p. 13 of his thesis includes the Russian cultural example `"Meet at 10am on Red Square"`.
 
 ---
 

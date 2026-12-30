@@ -84,8 +84,9 @@
 2. **极其罕见的「英式英语基底 + 混入少量 `-ize` 美式拼写」自然文风**：
    - 第 11–18 页一手原文大量使用纯正**英国英语拼写与词汇**：**`organisations`**、**`travelling`**、**`analyse`**、**`analysing`**、**`summarised`**、**`specialised`**、**`Generalising`**，以及地道英国文化表达：**`making a phone call from a telephone box`**（英式电话亭）、开篇引用 **Winston Churchill** 名言；
    - **同时在同一篇文档中自然混用 `-ize` 拼写**：第 12 页 **`anonymize`**、第 18 页 **`Anonymizing`**、目录 §5.3 **`Randomization`**——与中本聪文本中“英式基底偶混美式”的现象高度相似（反映长期受英国教育、同时阅读美国计算机/密码学文献的典型剑桥学者特征）。
-3. **代码与工程栈缺口**：
-   - 早期论文涉足 **Haskell / 函数式编程**、**形式化网络语义（UDP Calculus）** 与 Python/仿真实验，后转入投行信贷量化与管理；**公开一手记录中缺乏其独立编写大型 Win32/C++/wxWidgets 桌面客户端与 OpenSSL 底层密码库的实证**。
+3. **代码与工程栈缺口（及 2026-12-30 Wayback 双空格新实测）**：
+   - 早期论文涉足 **Haskell / 函数式编程**、**形式化网络语义（UDP Calculus）** 与仿真实验，后转入投行信贷量化与管理；公开一手记录未见 Win32/C++ 代码（严格按「缺实证 ≠ 无能力」原则列为可观测性缺口，因投行信贷量化常使用 C++）；
+   - **2026-12-30 新实测**：拉取 `2005-03-07` 剑桥手写个人主页 `~aas23`（Wayback 80 条归档，详见 [`group1b-and-group2-deep-forensics.md`](../reports/group1b-and-group2-deep-forensics.md)），实测**句末双空格率仅 `17.6%`（`3 / 17`，82.4% 单空格）**，且博士论文第 13 页含俄语文化彩蛋示例 `"Meet at 10am on Red Square"`。
 
 ---
 

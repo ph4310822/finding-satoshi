@@ -1,9 +1,9 @@
 # Candidate Comprehensive Profile #12: Michael Harkavy
 
 > **Language / 语言**: English | [中文](../../../07-supply-side-screening/profiles/12-michael-harkavy-profile.md)  
-> **Profile Date**: 2026-12-29  
+> **Profile Date**: 2026-12-29 (**2026-12-30 Deep Forensic Expansion**, see [`harkavy-deep-osint-vs-satoshi.md`](../reports/harkavy-deep-osint-vs-satoshi.md))  
 > **Source Channel**: Phase 3 Upstream Expansion (CMU) → Phase 3 Tier S 4-Candidate Forensic Audit (**Upgraded to Group 1B**)  
-> **Primary Provenance Manifest**: [`provenance_manifest_phase3_tier_s.json`](../../../07-supply-side-screening/raw/provenance_manifest_phase3_tier_s.json) (includes complete 14-page USENIX EC '98 Best Student Paper `harkavy_ec98_auctions.pdf` + OpenAlex/Crossref/ePrint zero-hit verification)  
+> **Primary Provenance Manifest**: [`provenance_manifest_phase3_tier_s.json`](../../../07-supply-side-screening/raw/provenance_manifest_phase3_tier_s.json), [`provenance_manifest_harkavy_deep.json`](../../../07-supply-side-screening/raw/profiles/michael_harkavy_deep/provenance_manifest_harkavy_deep.json) (Wayback CDX for `cs.berkeley.edu/~harkavy`, USENIX EC '96 index, `harkavy.com` RDAP, full 14-page audit)  
 > **Evidence & Ethics Discipline**: Compiled strictly from public USENIX proceedings, OpenAlex, Crossref, and IACR ePrint records. Zero private PII, and **zero claim or implication of Satoshi Nakamoto identity attribution**.
 
 ---
@@ -78,4 +78,4 @@ Page-by-page analysis of `harkavy_ec98_auctions.pdf` (14 pp., August 1998) revea
 | **Vanishing-Node Signal** | **Very High (27-Year Silence)** | Zero indexed publications, patents, or OSS activity after 1999; zero 2007–2011 timeline conflicts |
 | **Primary Evidence Gap** | **No Post-1999 Systems / C++ Trace** | Public record ends at 1999 protocol papers; post-1999 coding stack and employer remain unverified |
 
-**Overall Classification**: **Group 1B (Top Net-New Phase 3 Retained Candidate)**. Michael Harkavy is the highest-signal net-new vanishing node uncovered in Phase 3, uniting e-cash atomicity (directly alongside Bennet S. Yee), mechanism-design economics, `3t < m` fault-tolerant MPC, a 1998 move to UC Berkeley, and a 27-year disappearance after 1999. He is placed in **Group 1B** rather than Group 1A strictly because his post-1999 C/C++/Windows engineering stack and career remain unobserved.
+**Overall Classification**: **Group 1B (Top Net-New Phase 3 Retained Candidate · 2026-12-30 Deep Forensic Update)**. Wayback CDX archaeology pinned his UC Berkeley CS departure (`~harkavy` blank 0-byte `2000-08-15` page → permanent `404` by `2001-05-01`) to **August 2000 – April 2001** and surfaced an additional USENIX EC '96 co-authored technical report (*Reports on the Technical Presentations*; see [`harkavy-deep-osint-vs-satoshi.md`](../reports/harkavy-deep-osint-vs-satoshi.md)). Strictly honoring *absence of evidence ≠ evidence of absence*, his post-2001 silence represents an observability vacuum rather than proof of lacking engineering skills; retained firmly in **Group 1B**.
