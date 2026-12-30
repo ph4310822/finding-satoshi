@@ -84,10 +84,10 @@ Among all 5,669 screened individuals, one candidate initially stood head and sho
    - Exact age (**~1970–1971**, age ~37–38 in 2008), 35 years in US East UTC-5 (`0/10` primary UTC timestamps inside Satoshi's `05–10 UTC` trough);
    - Complete cross-domain mastery: Harvard math/elliptic-curve Ph.D. + RSA Labs cryptographer (Merkle-tree traversal, hashes, ring signatures, zero-knowledge risk proofs) + 1990s Aetna **Windows GUI / C++ desktop engineering, \$4B mortgage-default modeling & quasi-Monte Carlo simulation** + 1998 ABN-AMRO Amsterdam bond pricing + **teenage rare-stamp dealership with custom PC billing software**;
    - Minimal social visibility, a personal domain (`szydlo.com`) frozen from late 2006 through early 2011, and strict privacy hygiene (`Resume2025-no contact`).
-2. **The Eerie "1999 Leuven Coincidence"**:
-   - Bitcoin's whitepaper cites only **8 references**. **Reference `[5]`** is an obscure 1999 Belgian timestamping paper (*H. Massias, X. S. Avila & J.-J. Quisquater, 1999*) from the **Louvain / Leuven** cryptography circle.
-   - That paper was not authored by Szydlo. Yet when we recovered his long-removed **2006 CV** via the Wayback Machine, we discovered that **in 1999–2000 — the exact year of Reference `[5]`, right around his Harvard Ph.D. — Michael Szydlo lived and worked for a full year in Leuven, Belgium** (designing statistically reliable broadcast protocols at SmartMove, and lecturing at KU Leuven in 2001).
-   - Seeing an extraordinarily broad candidate intersect the exact year and tiny Belgian cryptography ecosystem of Bitcoin's most obscure citation came perilously close to feeling like a breakthrough.
+2. **A Romantic "1999 Leuven Coincidence"**:
+   - Bitcoin's whitepaper cites only **8 references**. **Reference `[2]`** is a relatively obscure 1999 Belgian timestamping paper (*H. Massias, X. S. Avila & J.-J. Quisquater, "Design of a secure timestamping service with minimal trust requirements," 1999*) from the **Louvain / Leuven** cryptography circle.
+   - That paper was not authored by Szydlo — and by 2007 it was already openly indexed on CiteSeer, meaning nobody needed to live in Belgium to discover it. Yet when we recovered his long-removed **2006 CV** via the Wayback Machine, we stumbled upon a strikingly poetic intersection: **in 1999–2000 — the very year that paper appeared, right around his Harvard Ph.D. — Michael Szydlo lived and worked for a full year in Leuven, Belgium** (designing statistically reliable broadcast protocols at SmartMove, and lecturing at KU Leuven in 2001).
+   - Seeing an extraordinarily broad candidate pass through the exact same quiet European university town and cryptography circle in the exact year of Bitcoin's most obscure citation was less a smoking gun than a **romantic coincidence** — the kind of archival serendipity that briefly makes an investigator wonder if the mystery is about to yield.
 
 ### 4.2 Why Rigorous Logic Compels Us to Exclude Him
 
