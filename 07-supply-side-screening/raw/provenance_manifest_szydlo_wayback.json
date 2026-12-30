@@ -1,0 +1,50 @@
+[
+  {
+    "file": "profiles/michael_szydlo_deep/wb_20020531_home.html",
+    "url": "https://web.archive.org/web/20020531022340id_/http://szydlo.com:80/",
+    "status": 200,
+    "bytes": 5357,
+    "sha256": "dde10419f216dc49bfb7a6db896564768c24522ec5c576b87a377482a36e385a",
+    "fetched_utc": "2026-12-30T00:09:26.900090+00:00"
+  },
+  {
+    "file": "profiles/michael_szydlo_deep/wb_20040519_home.html",
+    "url": "https://web.archive.org/web/20040519182403id_/http://szydlo.com:80/",
+    "status": 200,
+    "bytes": 7105,
+    "sha256": "47045a69eafc598e5127c06d128fc18c2af1bce1a524178dd35fd55d7e4bf0ca",
+    "fetched_utc": "2026-12-30T00:09:30.943842+00:00"
+  },
+  {
+    "file": "profiles/michael_szydlo_deep/wb_20070218_home.html",
+    "url": "https://web.archive.org/web/20070218162547id_/http://www.szydlo.com:80/index.html",
+    "status": 200,
+    "bytes": 29064,
+    "sha256": "f9f082bc29475d7fd4c179a1f27de733f0f919ba7f250d68ea14aafa6b034f0f",
+    "fetched_utc": "2026-12-30T00:09:33.369567+00:00"
+  },
+  {
+    "file": "profiles/michael_szydlo_deep/wb_20101219_home.html",
+    "url": "https://web.archive.org/web/20101219223502id_/http://szydlo.com:80/",
+    "status": 200,
+    "bytes": 29040,
+    "sha256": "76ac4153ccbf4810fa52c647e5eea92a36121887e317bdfef87bc10f186e35a9",
+    "fetched_utc": "2026-12-30T00:09:40.119865+00:00"
+  },
+  {
+    "file": "profiles/michael_szydlo_deep/wb_20131209_cvszydlo.pdf",
+    "url": "https://web.archive.org/web/20131209093446id_/http://www.szydlo.com/cvszydlo.pdf",
+    "status": 200,
+    "bytes": 801931,
+    "sha256": "b80cb715393e952b8066f36e07337fd64e3ae82f7ef7f8b6ba1bd3e956fe8915",
+    "fetched_utc": "2026-12-30T00:09:43.048426+00:00"
+  },
+  {
+    "file": "profiles/michael_szydlo_deep/wb_20131209_cddhnote.pdf",
+    "url": "https://web.archive.org/web/20131209100045id_/http://www.szydlo.com/cddhnote.pdf",
+    "status": 200,
+    "bytes": 106956,
+    "sha256": "10434d495491ed5ee0328f258732226f69831b7839f963f98a94bdb397132b5d",
+    "fetched_utc": "2026-12-30T00:09:53.009336+00:00"
+  }
+]

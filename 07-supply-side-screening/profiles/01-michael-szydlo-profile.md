@@ -1,9 +1,9 @@
 # 候选人全景档案 #01：Dr. Michael Gregory Szydlo（迈克尔·格雷戈里·希德洛）
 
 > **语言 / Language**：中文 | [English](../../en/07-supply-side-screening/profiles/01-michael-szydlo-profile.md)  
-> **建档日期**：2026-12-29  
-> **所属分层**：供给侧 Stage 1–4 + Tier S 深审 **Group 1 排名第 1（核心保留样本）**  
-> **原始取证与溯源清单**：[`provenance_manifest_profile_szydlo.json`](../raw/provenance_manifest_profile_szydlo.json) · [`provenance_manifest_tier_s.json`](../raw/provenance_manifest_tier_s.json) · [`profile_szydlo_fetch.py`](../scripts/profile_szydlo_fetch.py)  
+> **建档日期**：2026-12-29（**2026-12-30 深度扩容增补**：新增 RDAP/DNS 域名取证、Wayback 2006 旧简历复原、28 份文件元数据与 23 年全语料文风实测，详见专项深挖报告 [`szydlo-deep-osint-vs-satoshi.md`](../reports/szydlo-deep-osint-vs-satoshi.md)）  
+> **所属分层**：供给侧 Stage 1–4 + Tier S 深审 **Group 1A 排名第 1（唯一核心保留样本）**  
+> **原始取证与溯源清单**：[`provenance_manifest_profile_szydlo.json`](../raw/provenance_manifest_profile_szydlo.json) · [`provenance_manifest_tier_s.json`](../raw/provenance_manifest_tier_s.json) · [`provenance_manifest_szydlo_deep.json`](../raw/provenance_manifest_szydlo_deep.json) · [`provenance_manifest_szydlo_wayback.json`](../raw/provenance_manifest_szydlo_wayback.json)  
 > **证据声明**：本档案仅基于**完全公开、合规可核查**的互联网信息、学术与专利档案、一手 PDF 与官网元数据构建（不含任何非公开个人隐私/住址/电话），严格区分「已核实一手事实」「未核实缺口」与「软约束」，**绝不构成且绝不暗示对中本聪身份的任何指认**。
 
 ---
@@ -13,7 +13,9 @@
 | 字段 | 核实结果 | 证据来源与状态 |
 |---|---|---|
 | **完整姓名** | **Michael Gregory Szydlo**（常用名 Mike Szydlo） | Wikidata [`Q102193761`](https://www.wikidata.org/wiki/Q102193761)、Harvard 博士档案、Mathematics Genealogy Project [已核实] |
-| **推算出生年代** | **约 1968–1971 年**（精确出生日未公开） | 1989 年同步本科开始在 Aetna 任 C 语言定量金融开发；1999 年获 Harvard 数学博士 [合理推算；精确生年待核] |
+| **推算出生年代与成长地** | **约 1970–1971 年**（成长于康州 Burlington；1989–1993 读 BU 本科、1993–1999 读 Harvard 博士） | `wb_20020531_home.html` + `wb_20131209_cvszydlo.pdf` [已核实精确学制] |
+| **域名与基础设施** | **`szydlo.com` 注册于 `2002-02-20T15:52:11Z`**（GoDaddy IANA 146，共享主机 `107.180.58.40`，邮箱现经 Microsoft 365 路由）；2002 年曾用更早域名 `mike@szydlo.net` | Verisign RDAP + Google DoH + Wayback [已核实] |
+| **关键增补履历（2006 旧简历）** | `1987–1993` 少年珍稀邮票商（自编 PC 计费库存软件）；`1989–1997` Aetna（`VB/C/C++/Java/SQL/GUI/DOS/Windows/Unix/Linux`、\$4B 按揭违约模型、CMO、蒙特卡洛拟随机抽样）；`1998` 阿姆斯特丹 **ABN-AMRO** 欧洲债券量化；**`1999–2000` 比利时鲁汶（Leuven）SmartMove** 广播协议工程师（与白皮书冷门文献 [5] 同城同年！）；`2006` Weiss Asset Management 顾问与个人专利 **`US 8,156,029`** | Wayback `mikeszydloresume5dec06.doc`（已严格脱敏地址电话）[已核实] |
 | **常驻地域与时区（1989–2024）** | **美国东北部 / 美东 UTC-5**（Hartford CT / Boston / Bedford / Cambridge, MA） | `szydlo.com` 官网与一手 `Resume2025b.pdf` [已核实] |
 | **常用邮箱 / 句柄** | `mike@szydlo.com`（个人）、`mszydlo@rsasecurity.com`（RSA 时期）、`mszydlo`（LinkedIn / Windows 用户名） | `szydlo.com`、`logspacetime03.pdf`、`sha1fix.pdf` 原始元数据 [已核实] |
 | **本科教育** | **Boston University** — 数学专业学士（B.A.），**全校毕业代表（Valedictorian）** | `Resume2025b.pdf` 第 3 页 [已核实；具体毕业年份未公开] |

@@ -1,0 +1,634 @@
+[
+  {
+    "file": "profiles/michael_szydlo_deep/rdap_szydlo_com.json",
+    "url": "https://rdap.verisign.com/com/v1/domain/szydlo.com",
+    "status": 200,
+    "bytes": 2631,
+    "sha256": "f07ec94f87e2b153149e25a7430b28c8deac745e7cbfe92a682512ff2d70c01e",
+    "fetched_utc": "2026-12-30T00:06:22.541647+00:00"
+  },
+  {
+    "file": "profiles/michael_szydlo_deep/dns_szydlo_A.json",
+    "url": "https://dns.google/resolve?name=szydlo.com&type=A",
+    "status": 200,
+    "bytes": 228,
+    "sha256": "1de0042c5ec28108fc6b0706d39ca5dc8517f42046d2b7df83b8c2cf0c41ddcb",
+    "fetched_utc": "2026-12-30T00:06:23.819090+00:00"
+  },
+  {
+    "file": "profiles/michael_szydlo_deep/dns_szydlo_AAAA.json",
+    "url": "https://dns.google/resolve?name=szydlo.com&type=AAAA",
+    "status": 200,
+    "bytes": 290,
+    "sha256": "c15f953aebff9b730bb853e9b7d18884e2b27449b8eca0c17f8609e9b83e48e7",
+    "fetched_utc": "2026-12-30T00:06:24.940506+00:00"
+  },
+  {
+    "file": "profiles/michael_szydlo_deep/dns_szydlo_MX.json",
+    "url": "https://dns.google/resolve?name=szydlo.com&type=MX",
+    "status": 200,
+    "bytes": 258,
+    "sha256": "d98cd54b1cc4ec8001dae910b97dd088304896205fc3bf5c7f557624a411147d",
+    "fetched_utc": "2026-12-30T00:06:26.278813+00:00"
+  },
+  {
+    "file": "profiles/michael_szydlo_deep/dns_szydlo_TXT.json",
+    "url": "https://dns.google/resolve?name=szydlo.com&type=TXT",
+    "status": 200,
+    "bytes": 338,
+    "sha256": "efae78829febe53bb39f1b7626a135af26ba49f95e733443525c93ad0f190d21",
+    "fetched_utc": "2026-12-30T00:06:27.382622+00:00"
+  },
+  {
+    "file": "profiles/michael_szydlo_deep/dns_szydlo_NS.json",
+    "url": "https://dns.google/resolve?name=szydlo.com&type=NS",
+    "status": 200,
+    "bytes": 313,
+    "sha256": "107583645538e02ad6a5382bdddc406648a3e67e89116f9103d5f05d4ebbf406",
+    "fetched_utc": "2026-12-30T00:06:28.334433+00:00"
+  },
+  {
+    "file": "profiles/michael_szydlo_deep/dns_szydlo_SOA.json",
+    "url": "https://dns.google/resolve?name=szydlo.com&type=SOA",
+    "status": 200,
+    "bytes": 286,
+    "sha256": "8076b885171a674f8c71835d685974bcd27c40498ce47e478c17cca8ecde40de",
+    "fetched_utc": "2026-12-30T00:06:29.411961+00:00"
+  },
+  {
+    "file": "profiles/michael_szydlo_deep/dns_www_szydlo_A.json",
+    "url": "https://dns.google/resolve?name=www.szydlo.com&type=A",
+    "status": 200,
+    "bytes": 301,
+    "sha256": "f6c67ab924226f69142a374afb4daf8ca385cf7a9ea6955fdfd6bf836ced8b35",
+    "fetched_utc": "2026-12-30T00:06:30.549172+00:00"
+  },
+  {
+    "file": "profiles/michael_szydlo_deep/dns_mail_szydlo_A.json",
+    "url": "https://dns.google/resolve?name=mail.szydlo.com&type=A",
+    "status": 200,
+    "bytes": 648,
+    "sha256": "e46e2e3ecf0af100835194a5e63b2bcf75feb81cf15ac1cf7134fc243e9dd895",
+    "fetched_utc": "2026-12-30T00:06:31.719540+00:00"
+  },
+  {
+    "file": "profiles/michael_szydlo_deep/arin_ip_107_180_58_40.json",
+    "url": "https://rdap.arin.net/registry/ip/107.180.58.40",
+    "status": 200,
+    "bytes": 8530,
+    "sha256": "412d26369b8da4e95c09773e16474bb809306adea5a0577e348d3ff0bd25c18b",
+    "fetched_utc": "2026-12-30T00:06:32.796332+00:00"
+  },
+  {
+    "file": "profiles/michael_szydlo_deep/crtsh_szydlo.json",
+    "url": "https://crt.sh/?q=%25.szydlo.com&output=json",
+    "status": "ERROR: HTTP Error 502: Bad Gateway",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-30T00:06:34.000146+00:00"
+  },
+  {
+    "file": "profiles/michael_szydlo_deep/wayback_cdx_szydlo.json",
+    "url": "https://web.archive.org/cdx/search/cdx?url=szydlo.com/*&output=json&fl=timestamp,original,statuscode,mimetype,digest,length&limit=500",
+    "status": 200,
+    "bytes": 60277,
+    "sha256": "f511184ce501fb91c581c5a3fc783dc2f3ea78d2c25f4e6e7447a656187a945b",
+    "fetched_utc": "2026-12-30T00:06:36.068541+00:00"
+  },
+  {
+    "file": "profiles/michael_szydlo_deep/wayback_earliest_20110128233341.html",
+    "url": "https://web.archive.org/web/20110128233341id_/http://szydlo.com/",
+    "status": 200,
+    "bytes": 29040,
+    "sha256": "76ac4153ccbf4810fa52c647e5eea92a36121887e317bdfef87bc10f186e35a9",
+    "fetched_utc": "2026-12-30T00:06:56.903182+00:00"
+  },
+  {
+    "file": "profiles/michael_szydlo_deep/wayback_y2009_2011_20110128233341.html",
+    "url": "https://web.archive.org/web/20110128233341id_/http://szydlo.com/",
+    "status": 200,
+    "bytes": 29040,
+    "sha256": "76ac4153ccbf4810fa52c647e5eea92a36121887e317bdfef87bc10f186e35a9",
+    "fetched_utc": "2026-12-30T00:06:59.373323+00:00"
+  },
+  {
+    "file": "profiles/michael_szydlo_deep/wayback_later_20151011094409.html",
+    "url": "https://web.archive.org/web/20151011094409id_/http://szydlo.com/",
+    "status": 200,
+    "bytes": 29040,
+    "sha256": "76ac4153ccbf4810fa52c647e5eea92a36121887e317bdfef87bc10f186e35a9",
+    "fetched_utc": "2026-12-30T00:07:02.732781+00:00"
+  },
+  {
+    "file": "profiles/michael_szydlo_deep/szydlo_home.html",
+    "url": "http://www.szydlo.com/",
+    "status": 200,
+    "bytes": 10938,
+    "sha256": "5ef2170fa15ef7ccdfe25629781e535435c05a92fc9fa1eed3c6bb62432b58cd",
+    "fetched_utc": "2026-12-30T00:07:06.059619+00:00",
+    "http_headers": {
+      "Content-Length": "10938",
+      "Content-Type": "text/html",
+      "Date": "Wed, 30 Dec 2026 00:07:07 GMT",
+      "Etag": "\"78e0dc9-2aba-63b089145e3d4\"",
+      "Last-Modified": "Tue, 29 Jul 2025 02:57:23 GMT",
+      "Server": "Apache"
+    }
+  },
+  {
+    "file": "profiles/michael_szydlo_deep/site_BreSteSzy02.pdf",
+    "url": "http://www.szydlo.com/BreSteSzy02.pdf",
+    "status": 200,
+    "bytes": 298743,
+    "sha256": "0fcfab861df15d5d6f641d823bb4a5e1d4e0a90c4f952c638b26a10c06f5ea4a",
+    "fetched_utc": "2026-12-30T00:07:07.002044+00:00",
+    "http_headers": {
+      "Content-Length": "298743",
+      "Content-Type": "application/pdf",
+      "Date": "Wed, 30 Dec 2026 00:07:08 GMT",
+      "Etag": "\"78e2405-48ef7-5340429c378ed\"",
+      "Last-Modified": "Mon, 30 May 2016 00:16:08 GMT",
+      "Server": "Apache"
+    }
+  },
+  {
+    "file": "profiles/michael_szydlo_deep/site_Resume2025b.pdf",
+    "url": "http://www.szydlo.com/Resume2025b.pdf",
+    "status": 200,
+    "bytes": 54756,
+    "sha256": "5cc9f48c02f8fbb0ae8e85afe41f0e63041e8f871251980cc9b64a326fbc5c0d",
+    "fetched_utc": "2026-12-30T00:07:08.203063+00:00",
+    "http_headers": {
+      "Content-Length": "54756",
+      "Content-Type": "application/pdf",
+      "Date": "Wed, 30 Dec 2026 00:07:09 GMT",
+      "Etag": "\"78e07d7-d5e4-639fd2acd8217\"",
+      "Last-Modified": "Tue, 15 Jul 2025 19:56:07 GMT",
+      "Server": "Apache"
+    }
+  },
+  {
+    "file": "profiles/michael_szydlo_deep/site_blocker.pdf",
+    "url": "http://www.szydlo.com/blocker.pdf",
+    "status": 200,
+    "bytes": 144700,
+    "sha256": "e59e6a2f5aa0bc14e66cf7b08fe9727c78901f08d017a2bdcd98049ea7b6940e",
+    "fetched_utc": "2026-12-30T00:07:08.941739+00:00",
+    "http_headers": {
+      "Content-Length": "144700",
+      "Content-Type": "application/pdf",
+      "Date": "Wed, 30 Dec 2026 00:07:09 GMT",
+      "Etag": "\"78e2408-2353c-5340412e19869\"",
+      "Last-Modified": "Mon, 30 May 2016 00:09:44 GMT",
+      "Server": "Apache"
+    }
+  },
+  {
+    "file": "profiles/michael_szydlo_deep/site_char0only.pdf",
+    "url": "http://www.szydlo.com/char0only.pdf",
+    "status": 200,
+    "bytes": 82134,
+    "sha256": "ab7b6ecd13d06236c60f013ed5e718409f9098e455da888e6fec1d226d0454c0",
+    "fetched_utc": "2026-12-30T00:07:09.716040+00:00",
+    "http_headers": {
+      "Content-Length": "82134",
+      "Content-Type": "application/pdf",
+      "Date": "Wed, 30 Dec 2026 00:07:10 GMT",
+      "Etag": "\"78e240a-140d6-534042af80cfc\"",
+      "Last-Modified": "Mon, 30 May 2016 00:16:28 GMT",
+      "Server": "Apache"
+    }
+  },
+  {
+    "file": "profiles/michael_szydlo_deep/site_fourthfactor.pdf",
+    "url": "http://www.szydlo.com/fourthfactor.pdf",
+    "status": "ERROR: HTTP Error 502: Bad Gateway",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-30T00:07:10.756060+00:00"
+  },
+  {
+    "file": "profiles/michael_szydlo_deep/site_fractal-jmls.pdf",
+    "url": "http://www.szydlo.com/fractal-jmls.pdf",
+    "status": 200,
+    "bytes": 180689,
+    "sha256": "28007080efbd274187e9a720ef97033eec70040dfa1e03af2081ab7d952d6cad",
+    "fetched_utc": "2026-12-30T00:07:14.165367+00:00",
+    "http_headers": {
+      "Content-Length": "180689",
+      "Content-Type": "application/pdf",
+      "Date": "Wed, 30 Dec 2026 00:07:15 GMT",
+      "Etag": "\"78e2450-2c1d1-534043b3a6b10\"",
+      "Last-Modified": "Mon, 30 May 2016 00:21:01 GMT",
+      "Server": "Apache"
+    }
+  },
+  {
+    "file": "profiles/michael_szydlo_deep/site_hs-ffrev.pdf",
+    "url": "http://www.szydlo.com/hs-ffrev.pdf",
+    "status": 200,
+    "bytes": 125182,
+    "sha256": "ce55d0c36cda4c26d563d79204339fe95355303b5dd4f618203125e7cbcf0d4a",
+    "fetched_utc": "2026-12-30T00:07:16.631005+00:00",
+    "http_headers": {
+      "Content-Length": "125182",
+      "Content-Type": "application/pdf",
+      "Date": "Wed, 30 Dec 2026 00:07:17 GMT",
+      "Etag": "\"78e2455-1e8fe-534043baf06c5\"",
+      "Last-Modified": "Mon, 30 May 2016 00:21:09 GMT",
+      "Server": "Apache"
+    }
+  },
+  {
+    "file": "profiles/michael_szydlo_deep/site_hypercube-szydlo03.pdf",
+    "url": "http://www.szydlo.com/hypercube-szydlo03.pdf",
+    "status": 200,
+    "bytes": 168468,
+    "sha256": "cb286ffd8ea86115af673761704d93d49c67f99c3540f6ff1989e7a8d817ca1b",
+    "fetched_utc": "2026-12-30T00:07:17.398071+00:00",
+    "http_headers": {
+      "Content-Length": "168468",
+      "Content-Type": "application/pdf",
+      "Date": "Wed, 30 Dec 2026 00:07:18 GMT",
+      "Etag": "\"78e2457-29214-53404486a4b83\"",
+      "Last-Modified": "Mon, 30 May 2016 00:24:42 GMT",
+      "Server": "Apache"
+    }
+  },
+  {
+    "file": "profiles/michael_szydlo_deep/site_imperfect92803.pdf",
+    "url": "http://www.szydlo.com/imperfect92803.pdf",
+    "status": 200,
+    "bytes": 223240,
+    "sha256": "688e075a51d9f9a9e1dae77184e87ffa7d6ec2ca6e592960c698477f0df78c9f",
+    "fetched_utc": "2026-12-30T00:07:18.267334+00:00",
+    "http_headers": {
+      "Content-Length": "223240",
+      "Content-Type": "application/pdf",
+      "Date": "Wed, 30 Dec 2026 00:07:19 GMT",
+      "Etag": "\"78e2459-36808-534043cc68db5\"",
+      "Last-Modified": "Mon, 30 May 2016 00:21:27 GMT",
+      "Server": "Apache"
+    }
+  },
+  {
+    "file": "profiles/michael_szydlo_deep/site_logspacetime03.pdf",
+    "url": "http://www.szydlo.com/logspacetime03.pdf",
+    "status": 200,
+    "bytes": 146018,
+    "sha256": "fe397557b7d8d738e24a07242fcce68d09e0a54b5ba180c7ae9891b06d4b8593",
+    "fetched_utc": "2026-12-30T00:07:19.166150+00:00",
+    "http_headers": {
+      "Content-Length": "146018",
+      "Content-Type": "application/pdf",
+      "Date": "Wed, 30 Dec 2026 00:07:20 GMT",
+      "Etag": "\"78e245d-23a62-534043d626c3e\"",
+      "Last-Modified": "Mon, 30 May 2016 00:21:37 GMT",
+      "Server": "Apache"
+    }
+  },
+  {
+    "file": "profiles/michael_szydlo_deep/site_mergenss.ppt",
+    "url": "http://www.szydlo.com/mergenss.ppt",
+    "status": 200,
+    "bytes": 59904,
+    "sha256": "07916d183bb4cbd0efbc90c58f59f15b7c5c74b103f4d8452d31778c10b75427",
+    "fetched_utc": "2026-12-30T00:07:20.619289+00:00",
+    "http_headers": {
+      "Content-Length": "59904",
+      "Content-Type": "application/vnd.ms-powerpoint",
+      "Date": "Wed, 30 Dec 2026 00:07:21 GMT",
+      "Etag": "\"78e245f-ea00-534043e254370\"",
+      "Last-Modified": "Mon, 30 May 2016 00:21:50 GMT",
+      "Server": "Apache"
+    }
+  },
+  {
+    "file": "profiles/michael_szydlo_deep/site_mixchar.pdf",
+    "url": "http://www.szydlo.com/mixchar.pdf",
+    "status": 200,
+    "bytes": 723774,
+    "sha256": "c9eecc6bb519231611c617ba6fdea3dfb1de41d2a337dc93da82e1442be583ea",
+    "fetched_utc": "2026-12-30T00:07:21.812911+00:00",
+    "http_headers": {
+      "Content-Length": "723774",
+      "Content-Type": "application/pdf",
+      "Date": "Wed, 30 Dec 2026 00:07:23 GMT",
+      "Etag": "\"78e2461-b0b3e-534043e586948\"",
+      "Last-Modified": "Mon, 30 May 2016 00:21:54 GMT",
+      "Server": "Apache"
+    }
+  },
+  {
+    "file": "profiles/michael_szydlo_deep/site_ng-bjks02.pdf",
+    "url": "http://www.szydlo.com/ng-bjks02.pdf",
+    "status": 200,
+    "bytes": 124076,
+    "sha256": "c71b3e9415ed7033c870b7dc3567398da223c48a4ee885d9494f22b9de2534c3",
+    "fetched_utc": "2026-12-30T00:07:23.650231+00:00",
+    "http_headers": {
+      "Content-Length": "124076",
+      "Content-Type": "application/pdf",
+      "Date": "Wed, 30 Dec 2026 00:07:24 GMT",
+      "Etag": "\"78e2463-1e4ac-534043f1aac1b\"",
+      "Last-Modified": "Mon, 30 May 2016 00:22:06 GMT",
+      "Server": "Apache"
+    }
+  },
+  {
+    "file": "profiles/michael_szydlo_deep/site_nss-break.pdf",
+    "url": "http://www.szydlo.com/nss-break.pdf",
+    "status": 200,
+    "bytes": 179023,
+    "sha256": "32012c0e4ea4af62d37260355ddbcd27609e7c4f80ce333c2c4ae9e9914de659",
+    "fetched_utc": "2026-12-30T00:07:24.400343+00:00",
+    "http_headers": {
+      "Content-Length": "179023",
+      "Content-Type": "application/pdf",
+      "Date": "Wed, 30 Dec 2026 00:07:25 GMT",
+      "Etag": "\"78e2465-2bb4f-534043f7318fc\"",
+      "Last-Modified": "Mon, 30 May 2016 00:22:12 GMT",
+      "Server": "Apache"
+    }
+  },
+  {
+    "file": "profiles/michael_szydlo_deep/site_nss5.ppt",
+    "url": "http://www.szydlo.com/nss5.ppt",
+    "status": 200,
+    "bytes": 193024,
+    "sha256": "7d14897f0620c5d400e9bbe3e0dab998aba2613163edb547c54d8c847cb9bd40",
+    "fetched_utc": "2026-12-30T00:07:25.231423+00:00",
+    "http_headers": {
+      "Content-Length": "193024",
+      "Content-Type": "application/vnd.ms-powerpoint",
+      "Date": "Wed, 30 Dec 2026 00:07:26 GMT",
+      "Etag": "\"78e2467-2f200-534044e593606\"",
+      "Last-Modified": "Mon, 30 May 2016 00:26:22 GMT",
+      "Server": "Apache"
+    }
+  },
+  {
+    "file": "profiles/michael_szydlo_deep/site_nsscrypto.pdf",
+    "url": "http://www.szydlo.com/nsscrypto.pdf",
+    "status": 200,
+    "bytes": 63786,
+    "sha256": "fee37c15a1b4cdaaa1166affe84cf8b80ea187b5dc27a24eebf136fd92522401",
+    "fetched_utc": "2026-12-30T00:07:26.727757+00:00",
+    "http_headers": {
+      "Content-Length": "63786",
+      "Content-Type": "application/pdf",
+      "Date": "Wed, 30 Dec 2026 00:07:27 GMT",
+      "Etag": "\"78e2468-f92a-5340440a6425b\"",
+      "Last-Modified": "Mon, 30 May 2016 00:22:32 GMT",
+      "Server": "Apache"
+    }
+  },
+  {
+    "file": "profiles/michael_szydlo_deep/site_nsscrypto.ps",
+    "url": "http://www.szydlo.com/nsscrypto.ps",
+    "status": 200,
+    "bytes": 48945,
+    "sha256": "b74fc7941347841a3fc9dca6fd6a707136a94138d9f96c5c0d08df0c13d2dcfc",
+    "fetched_utc": "2026-12-30T00:07:27.498146+00:00",
+    "http_headers": {
+      "Content-Length": "48945",
+      "Content-Type": "application/postscript",
+      "Date": "Wed, 30 Dec 2026 00:07:28 GMT",
+      "Etag": "\"78e2469-bf31-5340450306bbf\"",
+      "Last-Modified": "Mon, 30 May 2016 00:26:53 GMT",
+      "Server": "Apache"
+    }
+  },
+  {
+    "file": "profiles/michael_szydlo_deep/site_ntru-revised-full02.pdf",
+    "url": "http://www.szydlo.com/ntru-revised-full02.pdf",
+    "status": 200,
+    "bytes": 284023,
+    "sha256": "f4848e01f8b73d097edc13119c4f6d1d6333af7129229fd2be3d12c36f20ae38",
+    "fetched_utc": "2026-12-30T00:07:28.708976+00:00",
+    "http_headers": {
+      "Content-Length": "284023",
+      "Content-Type": "application/pdf",
+      "Date": "Wed, 30 Dec 2026 00:07:29 GMT",
+      "Etag": "\"78e246a-45577-53404412acc49\"",
+      "Last-Modified": "Mon, 30 May 2016 00:22:41 GMT",
+      "Server": "Apache"
+    }
+  },
+  {
+    "file": "profiles/michael_szydlo_deep/site_ntru-revised-short02.pdf",
+    "url": "http://www.szydlo.com/ntru-revised-short02.pdf",
+    "status": 200,
+    "bytes": 220290,
+    "sha256": "7ed31d8d2f136e6b5e28e54a47f696f5a553b15e17d9d05a5a07fda930ab7fcf",
+    "fetched_utc": "2026-12-30T00:07:29.802252+00:00",
+    "http_headers": {
+      "Content-Length": "220290",
+      "Content-Type": "application/pdf",
+      "Date": "Wed, 30 Dec 2026 00:07:30 GMT",
+      "Etag": "\"78e246c-35c82-5340441b3b750\"",
+      "Last-Modified": "Mon, 30 May 2016 00:22:50 GMT",
+      "Server": "Apache"
+    }
+  },
+  {
+    "file": "profiles/michael_szydlo_deep/site_rfidbreak.pdf",
+    "url": "http://www.szydlo.com/rfidbreak.pdf",
+    "status": 200,
+    "bytes": 535373,
+    "sha256": "7e58e334394590fedb8a18c15cf774a11a05d13cc4174ddffdd156227b22b024",
+    "fetched_utc": "2026-12-30T00:07:30.593541+00:00",
+    "http_headers": {
+      "Content-Length": "535373",
+      "Content-Type": "application/pdf",
+      "Date": "Wed, 30 Dec 2026 00:07:31 GMT",
+      "Etag": "\"78e246e-82b4d-5340eab2aebd8\"",
+      "Last-Modified": "Mon, 30 May 2016 12:48:09 GMT",
+      "Server": "Apache"
+    }
+  },
+  {
+    "file": "profiles/michael_szydlo_deep/site_rsa_tate_talk.pdf",
+    "url": "http://www.szydlo.com/rsa_tate_talk.pdf",
+    "status": 200,
+    "bytes": 167333,
+    "sha256": "57ad5322732d8bfb404ebed4ffedd5a20de1c4e53e1cb49361f5bdbe184b5347",
+    "fetched_utc": "2026-12-30T00:07:31.485781+00:00",
+    "http_headers": {
+      "Content-Length": "167333",
+      "Content-Type": "application/pdf",
+      "Date": "Wed, 30 Dec 2026 00:07:32 GMT",
+      "Etag": "\"78e2470-28da5-5340442a1a1fe\"",
+      "Last-Modified": "Mon, 30 May 2016 00:23:05 GMT",
+      "Server": "Apache"
+    }
+  },
+  {
+    "file": "profiles/michael_szydlo_deep/site_rsa_tate_talk.ps",
+    "url": "http://www.szydlo.com/rsa_tate_talk.ps",
+    "status": 200,
+    "bytes": 156247,
+    "sha256": "87a51aaac65f724cfbea670c8ce2fac12c43439dfb747bae1186ef4904b8e568",
+    "fetched_utc": "2026-12-30T00:07:32.266048+00:00",
+    "http_headers": {
+      "Content-Length": "156247",
+      "Content-Type": "application/postscript",
+      "Date": "Wed, 30 Dec 2026 00:07:33 GMT",
+      "Etag": "\"78e2471-26257-5340442cf64eb\"",
+      "Last-Modified": "Mon, 30 May 2016 00:23:08 GMT",
+      "Server": "Apache"
+    }
+  },
+  {
+    "file": "profiles/michael_szydlo_deep/site_sha1fix.pdf",
+    "url": "http://www.szydlo.com/sha1fix.pdf",
+    "status": 200,
+    "bytes": 226602,
+    "sha256": "6280ba9c59558b2127436d6c93f477fb4107f03688a5425ba97e0592baa7913b",
+    "fetched_utc": "2026-12-30T00:07:33.005817+00:00",
+    "http_headers": {
+      "Content-Length": "226602",
+      "Content-Type": "application/pdf",
+      "Date": "Wed, 30 Dec 2026 00:07:34 GMT",
+      "Etag": "\"78e2472-3752a-5340eabc635c1\"",
+      "Last-Modified": "Mon, 30 May 2016 12:48:19 GMT",
+      "Server": "Apache"
+    }
+  },
+  {
+    "file": "profiles/michael_szydlo_deep/site_simplesum.pdf",
+    "url": "http://www.szydlo.com/simplesum.pdf",
+    "status": 200,
+    "bytes": 93039,
+    "sha256": "80c8351790554162070fbdb2591608a41b08ec9ac1ed15a058452ff757d637a8",
+    "fetched_utc": "2026-12-30T00:07:34.514543+00:00",
+    "http_headers": {
+      "Content-Length": "93039",
+      "Content-Type": "application/pdf",
+      "Date": "Wed, 30 Dec 2026 00:07:35 GMT",
+      "Etag": "\"78e2473-16b6f-5340442fc7040\"",
+      "Last-Modified": "Mon, 30 May 2016 00:23:11 GMT",
+      "Server": "Apache"
+    }
+  },
+  {
+    "file": "profiles/michael_szydlo_deep/site_szydlo-loglog.pdf",
+    "url": "http://www.szydlo.com/szydlo-loglog.pdf",
+    "status": 200,
+    "bytes": 141346,
+    "sha256": "a91808dc97208feb3279d30111aa3d8d7871f57a41d4bfbdb07f25a69966824e",
+    "fetched_utc": "2026-12-30T00:07:35.257070+00:00",
+    "http_headers": {
+      "Content-Length": "141346",
+      "Content-Type": "application/pdf",
+      "Date": "Wed, 30 Dec 2026 00:07:36 GMT",
+      "Etag": "\"78e2474-22822-5340443375293\"",
+      "Last-Modified": "Mon, 30 May 2016 00:23:15 GMT",
+      "Server": "Apache"
+    }
+  },
+  {
+    "file": "profiles/michael_szydlo_deep/site_szydlo05risk.pdf",
+    "url": "http://www.szydlo.com/szydlo05risk.pdf",
+    "status": 200,
+    "bytes": 151536,
+    "sha256": "141bbc61ec25c824ae8b27d323eac6aa94f2a5fe7ab4cdbf83ae3a6fb73b1e8a",
+    "fetched_utc": "2026-12-30T00:07:36.023427+00:00",
+    "http_headers": {
+      "Content-Length": "151536",
+      "Content-Type": "application/pdf",
+      "Date": "Wed, 30 Dec 2026 00:07:37 GMT",
+      "Etag": "\"78e2476-24ff0-5340eab551ca1\"",
+      "Last-Modified": "Mon, 30 May 2016 12:48:12 GMT",
+      "Server": "Apache"
+    }
+  },
+  {
+    "file": "profiles/michael_szydlo_deep/site_szydlo2partypass.pdf",
+    "url": "http://www.szydlo.com/szydlo2partypass.pdf",
+    "status": 200,
+    "bytes": 200640,
+    "sha256": "97dd4e3fa775d1ff19993a9352f14e056b3c9e5096b0af5fbfa2a5531cb4b01a",
+    "fetched_utc": "2026-12-30T00:07:36.792736+00:00",
+    "http_headers": {
+      "Content-Length": "200640",
+      "Content-Type": "application/pdf",
+      "Date": "Wed, 30 Dec 2026 00:07:37 GMT",
+      "Etag": "\"78e2477-30fc0-5340443ec4336\"",
+      "Last-Modified": "Mon, 30 May 2016 00:23:27 GMT",
+      "Server": "Apache"
+    }
+  },
+  {
+    "file": "profiles/michael_szydlo_deep/site_vpot-fc02.pdf",
+    "url": "http://www.szydlo.com/vpot-fc02.pdf",
+    "status": 200,
+    "bytes": 180294,
+    "sha256": "b4db2a4d58a412f03d18429515f80edd15edd82ec269bc58638a4bfaa467e85b",
+    "fetched_utc": "2026-12-30T00:07:37.580943+00:00",
+    "http_headers": {
+      "Content-Length": "180294",
+      "Content-Type": "application/pdf",
+      "Date": "Wed, 30 Dec 2026 00:07:38 GMT",
+      "Etag": "\"78e2479-2c046-53404448606c5\"",
+      "Last-Modified": "Mon, 30 May 2016 00:23:37 GMT",
+      "Server": "Apache"
+    }
+  },
+  {
+    "file": "profiles/michael_szydlo_deep/dblp_szydlo.json",
+    "url": "https://dblp.org/search/publ/api?q=Michael+Szydlo&h=100&format=json",
+    "status": 202,
+    "bytes": 7492,
+    "sha256": "c863456492517ee4b2a40d37ec0e43713cbbdf71a6bea935b5edb94c86e9528a",
+    "fetched_utc": "2026-12-30T00:07:39.029358+00:00"
+  },
+  {
+    "file": "profiles/michael_szydlo_deep/eprint_szydlo.html",
+    "url": "https://eprint.iacr.org/search?q=Szydlo",
+    "status": 200,
+    "bytes": 31200,
+    "sha256": "dc0664449231ff5a705e3ea4237627cb7369135d69af8e323af089924506801a",
+    "fetched_utc": "2026-12-30T00:07:41.055487+00:00"
+  },
+  {
+    "file": "profiles/michael_szydlo_deep/patent_US8156029B2.html",
+    "url": "https://patents.google.com/patent/US8156029B2/en",
+    "status": "ERROR: HTTP Error 503: Service Unavailable",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-30T00:07:42.380547+00:00"
+  },
+  {
+    "file": "profiles/michael_szydlo_deep/patent_US7219368B2.html",
+    "url": "https://patents.google.com/patent/US7219368B2/en",
+    "status": "ERROR: HTTP Error 503: Service Unavailable",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-30T00:07:44.198652+00:00"
+  },
+  {
+    "file": "profiles/michael_szydlo_deep/patent_US6970070B2.html",
+    "url": "https://patents.google.com/patent/US6970070B2/en",
+    "status": "ERROR: HTTP Error 503: Service Unavailable",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-30T00:07:45.941242+00:00"
+  },
+  {
+    "file": "profiles/michael_szydlo_deep/patent_US8346742B2.html",
+    "url": "https://patents.google.com/patent/US8346742B2/en",
+    "status": "ERROR: HTTP Error 503: Service Unavailable",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-30T00:07:47.964256+00:00"
+  },
+  {
+    "file": "profiles/michael_szydlo_deep/patent_US8605590B2.html",
+    "url": "https://patents.google.com/patent/US8605590B2/en",
+    "status": "ERROR: HTTP Error 503: Service Unavailable",
+    "bytes": 0,
+    "sha256": null,
+    "fetched_utc": "2026-12-30T00:07:50.128348+00:00"
+  }
+]

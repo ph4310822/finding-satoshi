@@ -30,6 +30,7 @@
 | [reports/phase3-tier-a-5-candidate-forensic-audit.md](reports/phase3-tier-a-5-candidate-forensic-audit.md) | **Phase 3 Tier A 5 人一手深审报告**：Ben Lynn（1,120 行 PBC C 源码实测）、Stefano D'Amiano、Beverly Yang、Aaron Archer、Ildar Khamitov |
 | [reports/phase4-upstream-expansion-report.md](reports/phase4-upstream-expansion-report.md) | **Phase 4 终极上游盲区扩容报告**：Oxford / UCL / Princeton / Toronto / NYU / UIUC 6 校 312 篇核心文献（总池扩至 **5,423 名直接隶属 / 5,669 名全量独立人物**，观测到边际收益收敛） |
 | [reports/grand-synthesis-supply-side-screening.md](reports/grand-synthesis-supply-side-screening.md) | **全周期总复盘报告**：横跨 Stage 1–4 + Phase 2–4（13 校 × 5,669 人 × 36 人深审 × 13 份全景档案）的最终 Group 1A/1B/2/3 总榜单与方法论复盘 |
+| [reports/szydlo-deep-osint-vs-satoshi.md](reports/szydlo-deep-osint-vs-satoshi.md) | **Dr. Michael Szydlo 专项全维度深挖报告**：`szydlo.com` GoDaddy RDAP/DNS、Wayback 2006 旧简历复原（鲁汶 1999–2000 / 阿姆斯特丹 ABN-AMRO / Aetna GUI 与按揭违约模型 / 邮票商 / `US 8,156,029`）、28 份文件元数据、10 点昼夜图谱与 23 年全语料文风双向对照 |
 | [profiles/README.md](profiles/README.md) | **核心候选人全景档案总索引（`#01`–`#13` 全部建档完毕）** |
 | [profiles/01-michael-szydlo-profile.md](profiles/01-michael-szydlo-profile.md) | **候选人全景档案 #01：Dr. Michael Gregory Szydlo**（全网社媒 OSINT、同名消歧、履历/专利/发表全集、Windows XP 元数据与一手文风实测） |
 | [profiles/02-bennet-yee-profile.md](profiles/02-bennet-yee-profile.md) | **候选人全景档案 #02：Dr. Bennet S. Yee（余仕斌）**（GitHub/Mastodon/博客 10 年静默窗、微软不可追踪电子现金专利、1997 Haber & Stornetta 直连与 94%–100% 句末双空格实测） |

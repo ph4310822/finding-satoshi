@@ -1,9 +1,9 @@
 # Candidate Comprehensive Profile #01: Dr. Michael Gregory Szydlo
 
 > **Language / 语言**: English | [中文](../../../07-supply-side-screening/profiles/01-michael-szydlo-profile.md)  
-> **Date**: 2026-12-29  
-> **Tier**: Supply-Side Stage 1–4 + Tier S Deep Audit **Group 1, Rank #1 (Core Retained Sample)**  
-> **Provenance & Scripts**: [`provenance_manifest_profile_szydlo.json`](../../../07-supply-side-screening/raw/provenance_manifest_profile_szydlo.json) · [`provenance_manifest_tier_s.json`](../../../07-supply-side-screening/raw/provenance_manifest_tier_s.json) · [`profile_szydlo_fetch.py`](../../../07-supply-side-screening/scripts/profile_szydlo_fetch.py)  
+> **Date**: 2026-12-29 (**2026-12-30 Deep Forensic Update**: added GoDaddy RDAP/DNS forensics, recovered 2006 historical CV, 28-file metadata, 10-point circadian profile & 23-yr stylometry — see full report [`szydlo-deep-osint-vs-satoshi.md`](../reports/szydlo-deep-osint-vs-satoshi.md))  
+> **Tier**: Supply-Side Stage 1–4 + Tier S Deep Audit **Group 1A, Rank #1 (Sole Core Retained Sample)**  
+> **Provenance & Scripts**: [`provenance_manifest_profile_szydlo.json`](../../../07-supply-side-screening/raw/provenance_manifest_profile_szydlo.json) · [`provenance_manifest_tier_s.json`](../../../07-supply-side-screening/raw/provenance_manifest_tier_s.json) · [`provenance_manifest_szydlo_deep.json`](../../../07-supply-side-screening/raw/provenance_manifest_szydlo_deep.json) · [`provenance_manifest_szydlo_wayback.json`](../../../07-supply-side-screening/raw/provenance_manifest_szydlo_wayback.json)  
 > **Evidence Discipline**: Built strictly from publicly accessible open-web, academic, patent, and primary PDF/HTML metadata (excluding private PII such as home addresses or phone numbers). Strictly separates verified facts, open gaps, and soft constraints. **Makes no claim or implication of Satoshi Nakamoto identity attribution.**
 
 ---
@@ -13,7 +13,9 @@
 | Field | Verified Finding | Source & Status |
 |---|---|---|
 | **Full Name** | **Michael Gregory Szydlo** (commonly Mike Szydlo) | Wikidata [`Q102193761`](https://www.wikidata.org/wiki/Q102193761), Harvard PhD catalog, Mathematics Genealogy Project [Verified] |
-| **Estimated Birth Window** | **~1968–1971** (exact birth date unverified publicly) | Started quantitative finance C work at Aetna in 1989 concurrent with BU Math B.A.; Harvard Ph.D. 1999 [Inferred; exact birth year open] |
+| **Birth Cohort & Hometown** | **~1970–1971** (grew up in Burlington, CT; BU Math B.A. `1989–1993`, Harvard Ph.D. `1993–1999`) | `wb_20020531_home.html` + `wb_20131209_cvszydlo.pdf` [Verified degree dates] |
+| **Domain & Infrastructure** | **`szydlo.com` registered `2002-02-20T15:52:11Z`** (GoDaddy IANA 146, shared host `107.180.58.40`, email via Microsoft 365); earlier 2002 email `mike@szydlo.net` | Verisign RDAP + Google DoH + Wayback [Verified] |
+| **Key Recovered 2006 CV Chapters** | `1987–1993` rare US stamp dealership (PC inventory/billing software); `1989–1997` Aetna (`VB/C/C++/Java/SQL/GUI/DOS/Windows/Unix/Linux`, \$4B mortgage-default & CMO models, quasi-Monte Carlo); `1998` **ABN-AMRO Amsterdam** European bond quant; **`1999–2000` SmartMove, Leuven, Belgium** broadcast protocol (exact city & year of whitepaper Ref. [5]!); `2006` Weiss Asset Management + personal ZKP patent **`US 8,156,029`** | Wayback `mikeszydloresume5dec06.doc` (legacy street address/phone redacted) [Verified] |
 | **Region & Timezone (1989–2024)** | **US Northeast / US East UTC-5** (Hartford CT; Boston / Bedford / Cambridge, MA) | `szydlo.com` & primary `Resume2025b.pdf` [Verified] |
 | **Email / Handles** | `mike@szydlo.com` (personal), `mszydlo@rsasecurity.com` (RSA era), `mszydlo` (LinkedIn slug & 2005 Windows XP username) | `szydlo.com`, `logspacetime03.pdf`, `sha1fix.pdf` raw PDF metadata [Verified] |
 | **Undergraduate** | **Boston University** — B.A. Mathematics, **Valedictorian** | `Resume2025b.pdf` p. 3 [Verified; exact graduation year open] |
