@@ -2,7 +2,7 @@
 
 **Language**: [中文](README.md) | English
 
-This repository organizes all research into six logical modules. Original Chinese documents remain intact in the root module directories (`01`–`04`, `06`), and complete English translations of all 195 Chinese Markdown documents are mirrored under [`en/`](en/) (plus this root [`README.en.md`](README.en.md)). Documents that were already written in English (`05-experiments-and-data/` provenance records and `06-external-references/references/01`–`10`) remain in their original paths and are linked directly.
+This repository organizes all research into six logical modules. Original Chinese documents remain intact in the root module directories (`01`–`04`, `06`), and complete English translations of all 240 Chinese Markdown documents are mirrored under [`en/`](en/) (plus this root [`README.en.md`](README.en.md)). Documents that were already written in English (`05-experiments-and-data/` provenance records and `06-external-references/references/01`–`10`) remain in their original paths and are linked directly.
 
 ## Directory Overview
 
@@ -32,6 +32,7 @@ Recommended starting point for reading; contains the baseline profile, synthesis
 
 - [`satoshi-profile.md`](en/01-profile-and-synthesis/satoshi-profile.md) — Satoshi Nakamoto baseline profile (writing fingerprint, communication persona, code style)
 - [`satoshi-confidence-synthesis-and-pool-estimation.md`](en/01-profile-and-synthesis/satoshi-confidence-synthesis-and-pool-estimation.md) — Project-wide high-confidence synthesis, Fermi estimation algorithm for target population size, and reassessment of active style obfuscation
+- [`satoshi-full-stack-engineering-capability-audit.md`](en/01-profile-and-synthesis/satoshi-full-stack-engineering-capability-audit.md) — Satoshi Nakamoto full-stack engineering capability audit (all 6 Bitcoin v0.1.0 subsystems × 10 contemporaneous 2000–2008 OSS benchmarks & prior-work index)
 - [`satoshi-fingerprint-comparison.md`](en/01-profile-and-synthesis/satoshi-fingerprint-comparison.md) — Three-axis comparison: code fingerprint × text fingerprint × cypherpunk participation
 - [`profile-vs-candidates.md`](en/01-profile-and-synthesis/profile-vs-candidates.md) — Axis-by-axis comparison between the profile and candidate list
 - [`candidate-scorecard.md`](en/01-profile-and-synthesis/candidate-scorecard.md) — Quantitative candidate scorecard
@@ -48,6 +49,7 @@ Recommended starting point for reading; contains the baseline profile, synthesis
 ## 2. [`en/02-p2p-candidates/`](en/02-p2p-candidates/) — Item-by-Item Verification of Pre-2008 P2P Projects and Developers
 
 - [`p2p-code-audit-round1.md`](en/02-p2p-candidates/p2p-code-audit-round1.md) — P2P code/dossier audit Round 1 summary
+- [`bitcoin-vs-p2p-engineering-capability-audit.md`](en/02-p2p-candidates/bitcoin-vs-p2p-engineering-capability-audit.md) — Source-code-level P2P engineering capability audit: Bitcoin v0.1.0 vs. Shareaza, aMule 2.1.3, DC++, and libtorrent `RC_0_14`
 - [`deep-dives/`](en/02-p2p-candidates/deep-dives/) — Multi-file topical dossiers on key candidates and core ecosystems:
   - [`winmx-kevin-hearn/`](en/02-p2p-candidates/deep-dives/winmx-kevin-hearn/) — Kevin Hearn / WinMX / Frontcode / Tixati (10 files)
   - [`gnutella-ecosystem/`](en/02-p2p-candidates/deep-dives/gnutella-ecosystem/) — Gnutella core, LimeWire, Gnucleus, WASTE, and related developers (18 files)

@@ -17,7 +17,7 @@ satoshi/
 ├── 05-experiments-and-data/           # 实验脚本、原始邮件语料与开源源码样本
 ├── 06-external-references/            # 外部文章与一手参考资料全文归档
 ├── 07-supply-side-screening/          # 供给侧跨学科初筛方案、脚本、证据与 Stage 1–4 报告
-└── en/                                # 全仓库中文文档的完整英文镜像译文（194 份）
+└── en/                                # 全仓库中文文档的完整英文镜像译文（240 份）
 ```
 
 ---
@@ -28,6 +28,7 @@ satoshi/
 
 - `satoshi-profile.md` — 中本聪基准画像（书写指纹、沟通人格、代码风格）
 - `satoshi-confidence-synthesis-and-pool-estimation.md` — 全项目高把握信息综合、目标人群规模费米估算算法与「主动风格伪装」再审视
+- `satoshi-full-stack-engineering-capability-audit.md` — 中本聪全栈工程能力源码级解剖报告（Bitcoin v0.1.0 六大子系统 × 10 个 2000–2008 同期开源项目横向对比与前人研究索引）
 - `satoshi-fingerprint-comparison.md` — 代码指纹 × 文字指纹 × 密码朋克参与度三轴对照
 - `profile-vs-candidates.md` — 画像与候选名单逐轴比对
 - `candidate-scorecard.md` — 候选人量化评分卡
@@ -44,6 +45,7 @@ satoshi/
 ## 2. `02-p2p-candidates/` — P2P 项目与开发者逐项复核
 
 - `p2p-code-audit-round1.md` — P2P 代码/档案审计第一轮汇总
+- `bitcoin-vs-p2p-engineering-capability-audit.md` — 比特币 v0.1.0 与同期 P2P 开源项目（Shareaza / aMule 2.1.3 / DC++ / libtorrent）网络层源码级工程能力对比报告
 - `deep-dives/` — 重点候选人与核心生态的多文件专题档案：
   - `winmx-kevin-hearn/` — Kevin Hearn / WinMX / Frontcode / Tixati（10 份）
   - `gnutella-ecosystem/` — Gnutella 核心、LimeWire、Gnucleus、WASTE 及相关开发者（18 份）
