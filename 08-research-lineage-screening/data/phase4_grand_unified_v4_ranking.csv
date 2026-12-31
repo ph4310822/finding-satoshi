@@ -1,0 +1,22 @@
+v45_rank,candidate,origin_wave,hard_20,research_prim_25,solo_eng_14,proto_env_6,fp_lowexp_35,pos_total,verified_neg_only,v45_net_score,status,profile_path
+1,Michael J. Wiener,07_Round3,16,16,6,2,31,71,-22,49,ACTIVE_TOP6,08-research-lineage-screening/reports/five-round-adversarial-audit-wave2-wiener-harkavy-soldera-howgrave-graham.md
+2,Jeffrey Robert Burstein,07_Round3,18,14,10,6,10,58,-13,45,ACTIVE_TOP6,08-research-lineage-screening/reports/five-round-adversarial-audit-top4-burstein-chi-lambert-figueroa.md
+3,Dr. Robert J. Lambert,07_Round3,20,16,4,2,18,60,-17,43,ACTIVE_TOP6,08-research-lineage-screening/reports/five-round-adversarial-audit-top4-burstein-chi-lambert-figueroa.md
+4,Dr. Nicholas Howgrave-Graham,08_V4_NEW,20,16,4,2,12,54,-14,40,ACTIVE_TOP6,08-research-lineage-screening/reports/five-round-adversarial-audit-wave2-wiener-harkavy-soldera-howgrave-graham.md
+4,Dr. Tomas Sander,07_Round3,20,22,0,6,8,56,-16,40,ACTIVE_TOP6,07-supply-side-screening/reports/top4-deep-forensics-sander-lambert-gallant-traupman.md
+6,Dr. Robert P. Gallant,07_Round3,20,16,4,2,11,53,-15,38,ACTIVE_TOP6,07-supply-side-screening/reports/top4-deep-forensics-sander-lambert-gallant-traupman.md
+7,Dr. John R. Douceur,08_V4_CONTROL,18,20,10,2,11,61,-24,37,TIER_B_CONTROL,08-research-lineage-screening/profiles/v4-01-john-r-douceur-profile.md
+8,Michael R. Harkavy,07_Round3,18,24,0,6,7,55,-20,35,TIER_B_BORDERLINE,08-research-lineage-screening/reports/five-round-adversarial-audit-wave2-wiener-harkavy-soldera-howgrave-graham.md
+8,Dr. David Jao,08_V4_CONTROL,20,16,2,4,7,49,-14,35,TIER_B_CONTROL,08-research-lineage-screening/profiles/v4-06-david-jao-profile.md
+8,Dr. Yair Frankel,08_V4_CONTROL,18,19,0,2,12,51,-16,35,TIER_B_CONTROL,08-research-lineage-screening/reports/phase4-v4-grand-synthesis-and-final-ranking.md
+11,Stefano D'Amiano,07_Round3,19,20,0,4,8,51,-17,34,TIER_B_BORDERLINE,08-research-lineage-screening/reports/five-round-adversarial-audit-wave3-damiano-malone-lee.md
+12,Dr. Ilya Mironov,08_Phase0_Rescue,18,20,0,4,8,50,-20,30,TIER_B_CONTROL,08-research-lineage-screening/reports/phase0-evergreen-faculty-rescue.md
+12,Zheng Yang,07_Round3,18,12,10,6,10,56,-26,30,GROUP3_ELIMINATED,07-supply-side-screening/reports/zero-deduction-4-candidates-deep-forensics.md
+14,Daniel Evans Stine,07_Round3,18,12,0,6,10,46,-18,28,GROUP3_ELIMINATED,07-supply-side-screening/reports/zero-deduction-4-candidates-deep-forensics.md
+15,Dr. John Charles Malone-Lee,08_V4_NEW,19,14,0,4,12,49,-22,27,GROUP3_ELIMINATED,08-research-lineage-screening/reports/five-round-adversarial-audit-wave3-damiano-malone-lee.md
+16,Ellis Y. Chi,07_Round3,18,18,4,6,10,56,-30,26,GROUP3_ELIMINATED,08-research-lineage-screening/reports/five-round-adversarial-audit-top4-burstein-chi-lambert-figueroa.md
+16,David Soldera,08_V4_NEW,18,12,10,4,7,51,-25,26,GROUP3_ELIMINATED,08-research-lineage-screening/reports/five-round-adversarial-audit-wave2-wiener-harkavy-soldera-howgrave-graham.md
+18,Dr. Kevin Lai,08_V4_SOFT_FALSIFIED,18,18,2,4,4,46,-24,22,SOFT_FALSIFIED,08-research-lineage-screening/reports/phase4-v4-grand-synthesis-and-final-ranking.md
+19,Dr. Jonathan David Traupman,07_Round3,18,20,6,4,8,56,-35,21,GROUP3_ELIMINATED,07-supply-side-screening/reports/top4-deep-forensics-sander-lambert-gallant-traupman.md
+20,Dr. Peter Stewart Gemmell,08_V4_CAREER_EXIT,18,19,0,4,0,41,-22,19,CAREER_EXIT_CONTROL,08-research-lineage-screening/profiles/v4-02-peter-s-gemmell-profile.md
+21,Joseph N. Figueroa,07_Round3,18,15,0,6,10,49,-36,13,GROUP3_ELIMINATED,08-research-lineage-screening/reports/five-round-adversarial-audit-top4-burstein-chi-lambert-figueroa.md

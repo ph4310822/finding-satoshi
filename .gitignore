@@ -52,3 +52,6 @@ __pycache__/
 07-supply-side-screening/data/stage2_filtered.json
 07-supply-side-screening/data/phase2_expansion_pool.json
 07-supply-side-screening/data/tier_s_forensic_audit.json
+
+# Re-downloadable third-party raw PDFs & HTTP snapshots in 08-research-lineage-screening
+08-research-lineage-screening/raw/

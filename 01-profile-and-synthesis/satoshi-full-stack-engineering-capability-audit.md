@@ -329,7 +329,7 @@
 > **一句话定级**：中本聪的学术训练层级相当于欧美研究型大学的**研究型硕士（M.S./M.Eng.）至博士（PhD）/ 企业研究院资深科学家**；其学术血统属于**应用数学 / 物理 / 电子工程（EE）/ 系统原型研究派**，而**明显不是 CRYPTO / STOC / PODC 式的纯形式化证明顶会派**。
 
 #### 1. 文献素养、建模直觉与跨学科抽象（资深研究者 / 开宗立派级）
-- **极高密度的跨学科文献裁剪**：白皮书正文仅列出 8 条参考文献，却精准桥接了三条彼此独立的学术与工程谱系——密码学时间戳链（Merkle 1980、Haber–Stornetta 1991/93/97、以及比利时 KU Leuven 极为冷门的 Massias–Avila–Quisquater 1999）、密码朋克电子现金与工作量证明（Wei Dai 1998、Adam Back 2002），以及经典研究生概率论教材 **William Feller (1957)** *An Introduction to Probability Theory and Its Applications*。
+- **极高密度的跨学科文献裁剪**：白皮书正文仅列出 8 条参考文献，却精准桥接了三条彼此独立的学术与工程谱系——密码学时间戳链（Merkle 1980、Haber–Stornetta 1991/93/97、以及比利时 UCLouvain 密码组较为冷门的 Massias–Avila–Quisquater 1999）、密码朋克电子现金与工作量证明（Wei Dai 1998、Adam Back 2002），以及经典研究生概率论教材 **William Feller (1957)** *An Introduction to Probability Theory and Its Applications*。
 - **概率论已内化为工程本能**：白皮书第 11 节自然运用赌徒破产模型与泊松近似量化双花攻击概率；源码 `net.cpp:253-257` 注释中随手推演生日悖论 pub/sub 碰撞概率 $1 - 0.99^{1000} = 99.995\%$；`util.cpp:286` 严格写出无模偏拒绝采样 `GetRand()`，而非草率取模。
 - **熟练的双语域学术写作能力**：白皮书（3,420 词、0 缩略词、10 次学术复数 `we`、0 次 `I`）与 BitcoinTalk 工程讨论（539 帖、平均 17.1 词/句、每千词 28.3 次缩略词、513 次 `I`）之间切换毫无违和感，符合长期接受正规科研写作训练者的语言肌肉记忆。
 
@@ -341,6 +341,7 @@
 #### 3. 学术工具链与学科圈层惯例（显著偏离纯 CS 理论系主流）
 - **OpenOffice Writer 而非 LaTeX**：WizSec/COPA 与 Zigher `[Ref-6]` 独立核验三版原始白皮书 PDF 均导出自 Windows XP 上的 **OpenOffice.org 2.4 Writer**——与欧美高校 CS/数学理论系几乎清一色使用 LaTeX 撰写含公式论文的惯例形成尖锐反差。
 - **问题驱动的 BFT 圈外人**：白皮书正文完全未引用分布式共识理论的奠基文献（Lamport–Shostak–Pease 1982、Castro–Liskov PBFT 1999），直到邮件列表上被 James A. Donald 质询后才借用“拜占庭将军问题”回应，表明其并非长期活跃于 PODC/DISC 分布式理论顶会圈的体制内专家。
+- **微妙的「开放获取（Open Access）」文献信号**：白皮书全部 8 条参考文献呈现出一个耐人寻味的共性——几乎全部为 2007–2008 年在公网上**无需高校图书馆付费墙即可直接免费读到全文**的资料（`weidai.com` 网页、**CiteSeer 免费收录的 Massias–Avila–Quisquater 1999**、公网流传的 Haber–Stornetta 与 Merkle 经典稿、`hashcash.org` 以及经典教材 Feller 1957），而 2000–2008 年间大量位于 IEEE / ACM / Springer 付费墙后的分布式共识与时间戳新论文一篇未引。此项虽不构成硬排除证据，但进一步倾向于**已离开高校图书馆订阅体系、习惯通过 CiteSeer / Google Scholar 等开放学术索引自查文献的独立研究者或工业界研发人员**。
 
 #### 4. 问题定义与系统级原创力（世界级 / 范式突破级）
 - 学术“训练层级”与历史“原创贡献”并不等价：在许可制 BFT 与中心化盲签名电子现金停滞近二十年的背景下，中本聪独立将工作量证明、最长链共识、动态难度调整、UTXO、非图灵完备脚本、经济激励与极简 P2P 耦合为开放准入（Permissionless）拜占庭共识系统，在**问题定义与系统原创力**维度无疑达到世界级、开宗立派的水准。

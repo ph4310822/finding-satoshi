@@ -1,0 +1,204 @@
+{
+  "total_pool_size": 5664,
+  "rescued_pool_v2_size": 5040,
+  "top10_count": 10,
+  "top10_new_rescues_or_elevations": 2,
+  "top10_existing_profiles": 5,
+  "top10_zero_negative_count": 1,
+  "top10": [
+    {
+      "rank": 1,
+      "name": "Michael J. Wiener",
+      "origin": "Existing Profile #11 (Stage 1/3)",
+      "pos": 84,
+      "neg": -13,
+      "net": 71
+    },
+    {
+      "rank": 2,
+      "name": "Michael R. Harkavy",
+      "origin": "Existing Profile #12 (Phase 3 CMU/UCB)",
+      "pos": 67,
+      "neg": -6,
+      "net": 61
+    },
+    {
+      "rank": 3,
+      "name": "Jeffrey Robert Burstein",
+      "origin": "Existing Profile #10 (Stage 1/4 MIT)",
+      "pos": 64,
+      "neg": -7,
+      "net": 57
+    },
+    {
+      "rank": 4,
+      "name": "Stefano D'Amiano",
+      "origin": "Existing Profile #15 (Phase 3 Cornell)",
+      "pos": 61,
+      "neg": -9,
+      "net": 52
+    },
+    {
+      "rank": 5,
+      "name": "Dr. Robert J. Lambert",
+      "origin": "Audited Top-4 Deep-Dive + Critic #3 (Waterloo/Certicom)",
+      "pos": 57,
+      "neg": -7,
+      "net": 50
+    },
+    {
+      "rank": 6,
+      "name": "Dr. Chris Hall",
+      "origin": "Existing Profile #17 (Phase 4 Princeton)",
+      "pos": 52,
+      "neg": -11,
+      "net": 41
+    },
+    {
+      "rank": 7,
+      "name": "Dr. Tomas Sander",
+      "origin": "Audited Top-4 Deep-Dive + Critic #3 (Track R1 E-Cash)",
+      "pos": 56,
+      "neg": -16,
+      "net": 40
+    },
+    {
+      "rank": 8,
+      "name": "William Robert Schneider",
+      "origin": "NEW WAVE 2 (Provisional Hold — DSpace WAF Gated)",
+      "pos": 40,
+      "neg": 0,
+      "net": 40
+    },
+    {
+      "rank": 9,
+      "name": "James Stewart Robertson",
+      "origin": "NEW WAVE 2 (Full 49p Solo Thesis Audited + Critic #2)",
+      "pos": 47,
+      "neg": -9,
+      "net": 38
+    },
+    {
+      "rank": 10,
+      "name": "Dr. Robert P. Gallant",
+      "origin": "Audited Top-4 Deep-Dive + Critic #3 (Waterloo -> MUN NL)",
+      "pos": 45,
+      "neg": -7,
+      "net": 38
+    }
+  ],
+  "tied_10b_and_watchlist": [
+    {
+      "rank": 11,
+      "name": "Dr. Adam M. Costello",
+      "origin": "NEW RESCUE (Round 3 v2, Restored Berkeley PhD)",
+      "pos": 44,
+      "neg": -6,
+      "net": 38
+    },
+    {
+      "rank": 12,
+      "name": "Dr. Mathieu Ciet",
+      "origin": "NEW RESCUE (Round 2/3, Track R4 ECC)",
+      "pos": 45,
+      "neg": -9,
+      "net": 36
+    },
+    {
+      "rank": 13,
+      "name": "May K. Tse",
+      "origin": "NEW WAVE 2 (DSpace WAF Gated, Non-Competitive)",
+      "pos": 36,
+      "neg": 0,
+      "net": 36
+    },
+    {
+      "rank": 14,
+      "name": "David Chi-Shing Chau",
+      "origin": "NEW WAVE 2 (SCN '06 Audited + Critic #2 Cohort Fix)",
+      "pos": 39,
+      "neg": -4,
+      "net": 35
+    },
+    {
+      "rank": 15,
+      "name": "Dr. Thomas J. (T. J.) Giuli",
+      "origin": "NEW RESCUE (Round 2/3, Track R3 P2P)",
+      "pos": 42,
+      "neg": -8,
+      "net": 34
+    },
+    {
+      "rank": 16,
+      "name": "Dr. Matthew John Leslie",
+      "origin": "NEW ELEVATION (Phase 4 Tier A Oxford)",
+      "pos": 38,
+      "neg": -4,
+      "net": 34
+    },
+    {
+      "rank": 17,
+      "name": "Reuben Marbell Sterling",
+      "origin": "NEW RESCUE (Round 2/3, Track R2 MIT)",
+      "pos": 35,
+      "neg": -4,
+      "net": 31
+    },
+    {
+      "rank": 18,
+      "name": "Zheng Yang",
+      "origin": "Audited Wave 1 (Deep-Dive + Critic #1, Track R2 MIT)",
+      "pos": 45,
+      "neg": -15,
+      "net": 30
+    },
+    {
+      "rank": 19,
+      "name": "Daniel Evans Stine",
+      "origin": "Audited Wave 1 (Deep-Dive + Critic #1 Breakthrough)",
+      "pos": 38,
+      "neg": -10,
+      "net": 28
+    },
+    {
+      "rank": 20,
+      "name": "Ellis Y. Chi",
+      "origin": "Audited Wave 1 (Deep-Dive + 2 Critics, Track R2 MIT)",
+      "pos": 46,
+      "neg": -20,
+      "net": 26
+    },
+    {
+      "rank": 21,
+      "name": "Jeffrey Steven Cohen",
+      "origin": "Audited Wave 2 (NSDI '07 + Critic #2 Non-Vanisher)",
+      "pos": 32,
+      "neg": -10,
+      "net": 22
+    },
+    {
+      "rank": 22,
+      "name": "Dr. Jonathan David Traupman",
+      "origin": "Audited Top-4 Deep-Dive + Critic #3 (Hard-Trough Warning)",
+      "pos": 45,
+      "neg": -24,
+      "net": 21
+    },
+    {
+      "rank": 23,
+      "name": "Shih-Yu Wang",
+      "origin": "Audited Wave 1 (Deep-Dive + Critic #1, Track R2 MIT)",
+      "pos": 35,
+      "neg": -15,
+      "net": 20
+    },
+    {
+      "rank": 24,
+      "name": "Joseph N. Figueroa",
+      "origin": "Audited Wave 1 (Deep-Dive + Critic #1, Track R2 MIT)",
+      "pos": 34,
+      "neg": -21,
+      "net": 13
+    }
+  ]
+}

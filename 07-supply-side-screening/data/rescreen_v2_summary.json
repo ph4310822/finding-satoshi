@@ -1,0 +1,16 @@
+{
+  "total_merged_unique": 5664,
+  "bucket_PROFILED_19": 19,
+  "bucket_PRIOR_AUDITED_TIER_A_P2P": 34,
+  "bucket_FAMOUS_FACULTY_OR_CELEB": 254,
+  "bucket_RESCUED_POOL_V2": 5040,
+  "v2_track_R4_CRYPTO_PATENT_PUTNAM_SILENT": 1399,
+  "v2_track_R1_ECASH_POW_VANISHER": 48,
+  "v2_track_R5_OTHER_SILENT": 3018,
+  "v2_restored_from_old_phd_dir": 448,
+  "v2_track_R2_NON_PHD_ENG_VANISHER": 57,
+  "bucket_PROLIFIC_CONTROL": 132,
+  "v2_track_R3_TIMESTAMP_P2P_BFT_VANISHER": 518,
+  "bio_noise_filtered": 180,
+  "bucket_HARD_EXCLUDED": 5
+}
